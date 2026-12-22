@@ -74,7 +74,7 @@ input.selectionStart = input.selectionEnd = input.value.length;
   });
 </script>
 
-<h1>Göktürkçe Çeviri</h1>
+<h1>Göktürkçe Çeviri <span style="float:right;font-size:1rem;"><a href="/gokturkce/">Klavyeli</a></span></h1>
 
 <!--ceviri baslar-->
 <div><textarea class="latin" rows="2" maxlength="8000" placeholder="buna yaz..." id="latin" spellcheck="false"></textarea></div>
@@ -103,7 +103,7 @@ input.addEventListener('input', function() {this.value = this.value.replace(/[Ww
 <td><button id="btnDown">&nbsp;&nbsp;▼&nbsp;&nbsp;</button></td>
 <td><button id="btnUp">&nbsp;&nbsp;▲&nbsp;&nbsp;</button></td>
 
-<td nowrap colspan="4" style="padding-bottom:2px;">
+<td nowrap colspan="3" style="padding-bottom:2px;">
 <select id="fontPicker" name="fonts">
   <option value="tbldamga2" selected>Altyazılı</option>
   <option value="bilgekagan">Bilge Kağan</option>
@@ -167,7 +167,6 @@ input.addEventListener('input', function() {this.value = this.value.replace(/[Ww
 <hr>
 
 <ol style="font-size:1rem;">
-<b>Notlar:</b>
     <li>Yazı biçimi: (Yeni) tüm ünlüleri yazar, (Orhun) Orhun Yazıtları gibi ara hecede ünlü yazılmaz..</li>
     <li>Doğru çeviri için birleşik kelimeleri ayırın; Karabörü > Kara Börü, Metehan > Mete Han, vs..</li>
     <li>Eski öz Türkçede c,f,h,j,v sesleri içeren kelime olmadığı için alfabede bu harfler yoktur.</li>

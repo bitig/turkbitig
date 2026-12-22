@@ -1,5 +1,5 @@
 html * {
-    max-height: 999999px;
+  max-height: 999999px;
 }
 
 body {
@@ -16,28 +16,22 @@ body, input, textarea {
   font-size: 1.3rem;
 }
 
-button, input, textarea, .colorPicker, .nav a, .path a, .menulink {border-radius:4px;}
+button, input, textarea, .colorPicker, .nav a, .path a, .menulink {
+  border-radius: 4px;
+}
 
 select, option {
   font-size: 1rem;
 }
 
-a:active {
-  filter: brightness(106%);
-  text-decoration: none;
-  color: #039;
-}
-
 .key {
-  line-height:1;
+  line-height: 1;
   width: 100%;
   font-family: 'tbkeys';
   cursor: pointer;
   font-size: 1.7rem;
   font-weight: normal;
-  padding: 2px;
-  padding-left: 1px;
-  padding-right: 1px;
+  padding: 2px 1px;
 }
 
 canvas {
@@ -71,30 +65,21 @@ input[type="color"] {
 }
 
 .fontselect {
-  padding:4px;
+  padding: 4px;
 }
 
-#strokeColorPicker {
-  width:33px;
-  height:35px;
-}
-
-#fontColor {
-  width:33px;
-  height:35px;
-}
-
+#strokeColorPicker,
+#fontColor,
 #bgColor {
-  width:33px;
-  height:35px;
+  width: 33px;
+  height: 35px;
 }
 
 .uuu {
-  font-family:tbldamga2;
+  font-family: tbldamga2;
   background-color: transparent;
   resize: vertical;
-  padding-top:8px;
-  line-height:1;
+  line-height: 1;
   border: 2px solid #999;
   text-align: right;
   overflow-wrap: break-word;
@@ -102,12 +87,10 @@ input[type="color"] {
   min-height: 80px;
   width: 100%;
   font-size: 60px;
-  padding:0.12em;
+  padding: 0.12em;
   box-sizing: border-box;
   -webkit-text-stroke-color: #000000;
-  text-stroke-color: #000000;
   -webkit-text-stroke-width: 0px;
-  text-stroke-width: 0px;
   paint-order: stroke fill;
 }
 
@@ -115,52 +98,47 @@ input[type="color"] {
   resize: vertical;
   color: #333;
   background-color: #FCFCFC;
-  padding-top:8px;
-  line-height:1;
+  line-height: 1;
   border: 2px solid #999;
-  direction:rtl;
+  direction: rtl;
   unicode-bidi: bidi-override;
   text-align: right;
   font-size: 36px;
   overflow-wrap: break-word;
   min-height: 110px;
   width: 100%;
-  padding:0.12em;
+  padding: 0.12em;
   box-sizing: border-box;
   -webkit-text-stroke-color: #000000;
-  text-stroke-color: #000000;
   -webkit-text-stroke-width: 0px;
-  text-stroke-width: 0px;
   paint-order: stroke fill;
 }
 
 .uuuu {
   background-color: transparent;
   resize: vertical;
-  padding-top:8px;
-  line-height:1;
+  line-height: 1;
   border: 2px solid #999;
   text-align: right;
   font-size: 52px;
   height: 399px;
   min-height: 160px;
   width: 100%;
-  padding:0.12em;
+  padding: 0.12em;
   box-sizing: border-box;
   -webkit-text-stroke-color: #000000;
-  text-stroke-color: #000000;
   -webkit-text-stroke-width: 0px;
-  text-stroke-width: 0px;
+  paint-order: stroke fill;
 }
 
 .fonttable {
-  line-height:1.3;
+  line-height: 1.3;
   max-width: 510px;
-  margin-bottom:8px;
+  margin-bottom: 8px;
 }
 
 .colortable {
-  line-height:1;
+  line-height: 1;
   max-width: 510px;
   margin-top: 12px;
   border-spacing: 0px;
@@ -168,8 +146,8 @@ input[type="color"] {
 }
 
 .keytable {
-  font-size:90%;
-  line-height:1.2;
+  font-size: 90%;
+  line-height: 1.2;
   margin-top: 10px;
   max-width: 510px;
 }
@@ -250,7 +228,7 @@ td {
   font-size: 90%;
   padding-top: 0.1em;
   padding-bottom: 1em;
-  cursor:pointer;
+  cursor: pointer;
 }
 
 .trans {
@@ -318,7 +296,7 @@ ul li {
   direction: rtl;
   unicode-bidi: bidi-override;
   text-align: right;
-  font-family: 'irkbitig', 'turkic';
+  font-family: 'irkbitig', 'damga';
   font-size: 110%;
   cursor: pointer;
   background: #EEE;
@@ -341,7 +319,7 @@ ul li {
   direction: rtl;
   unicode-bidi: bidi-override;
   font-family: 'tbldamga';
-  text-align:right;
+  text-align: right;
   padding: 2px 4px;
   border-radius: 3px;
 }
@@ -349,7 +327,7 @@ ul li {
 .tamga {
   direction: rtl;
   unicode-bidi: bidi-override;
-  font-family: 'tamga';
+  font-family: 'tbldamga0', 'damga';
   text-align: right;
   border: 1px solid #999;
   padding: 1px 5px;
@@ -357,27 +335,27 @@ ul li {
 }
 
 #isim {
-  background-color:#FFF;
+  background-color: #FFF;
   white-space: nowrap;
   font-family: 'kultigink';
   border: 1px solid #ccc;
-  line-height:1.1;
+  line-height: 1.1;
 }
 
 button {
   font-size: 1rem;
-  font-weight:bold;
+  font-weight: bold;
   padding: 5px;
   box-shadow: 1px 1px 2px #BBB;
   cursor: pointer;
   color: #333;
   background-color: #EEE;
   border: 1px solid #999;
-  user-select: none;
   -webkit-touch-callout: none;
   -webkit-user-select: none;
- -webkit-tap-highlight-color: transparent;
- touch-action: manipulation;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
 }
 
 button:active {
@@ -387,16 +365,14 @@ button:active {
 
 #accessbuttons button {
   font-weight: bold;
-  padding: 6px;
-  padding-left: 12px;
-  padding-right: 12px;
+  padding: 6px 12px;
   margin: 6px;
   min-width: 1.6em;
 }
 
 .content {
-  margin-top:0px;
-  border-top:6px solid #EEE;
+  margin-top: 0px;
+  border-top: 6px solid #EEE;
   max-width: 700px;
   padding-left: 2%;
   padding-right: 2%;
@@ -404,15 +380,12 @@ button:active {
 }
 
 .footer {
-  text-align:center;
-  font-size:1.2rem;
+  text-align: center;
+  font-size: 1.2rem;
   border-top: 1px solid #ddd;
   padding-top: 2em;
   padding-bottom: 1em;
   background-color: #EEE;
-}
-
-#prevnext {
 }
 
 red {
@@ -423,11 +396,12 @@ red {
   position: sticky;
   top: 0;
   z-index: 1000;
-  line-height:1;
+  line-height: 1;
   width: 100%;
-  background-color: #E6E6E6f6; 
+  background-color: #E6E6E6f6;
   border-bottom: 1px solid #666;
-  box-shadow: 0 2px 3px 0px #00000060;}
+  box-shadow: 0 2px 3px 0px #00000060;
+}
 
 .logo {
   width: 200px;
@@ -438,7 +412,7 @@ red {
 }
 
 .menu {
-  width:50%;
+  width: 50%;
   text-align: right;
   padding: 10px;
   padding-right: 3%;
@@ -458,8 +432,7 @@ red {
 
 .path a {
   text-decoration: none;
-  padding: 6px 0px;
-  padding-bottom: 8px;
+  padding: 6px 0px 8px;
   color: #333;
 }
 
@@ -468,7 +441,7 @@ red {
 }
 
 .nav {
-  white-space: nowrap;  
+  white-space: nowrap;
 }
 
 .nav a {
@@ -485,7 +458,7 @@ red {
 
 .ar {
   text-align: right;
-  width: 46;
+  width: 46%;
   font-size: 110%;
   font-family: 'kuran', serif;
   line-height: 2;
@@ -522,13 +495,12 @@ red {
 }
 
 @media only screen and (min-width: 600px) {
-
-body, input, textarea {
-  font-size: 1.2rem;
-}
+  body, input, textarea {
+    font-size: 1.2rem;
+  }
 
   .keytable {
-    font-size:110%;
+    font-size: 110%;
   }
 
   .uu {
@@ -540,39 +512,28 @@ body, input, textarea {
     min-height: 160px;
     font-size: 96px;
   }
+
   .uuuu {
     font-size: 72px;
     height: 530px;
   }
-
-  #strokeColorPicker {
-    height:35px;
-  }
-  #fontColor {
-    width:33px;
-    height:35px;
-  }
-  #bgColor {
-    width:33px;
-    height:35px;
-  }
 }
 
 green {
-  font-weight:bold;
-  color:#070;
+  font-weight: bold;
+  color: #070;
 }
 
 .redback {
-  background-color:#faa;
+  background-color: #faa;
 }
 
 .yellowback {
-  background-color:#fd6;
+  background-color: #fd6;
 }
 
 .blueback {
-  background-color:#ade;
+  background-color: #ade;
 }
 
 a:link {
@@ -585,6 +546,12 @@ a:visited {
 
 a:hover {
   color: #C66;
+}
+
+a:active {
+  filter: brightness(106%);
+  text-decoration: none;
+  color: #039;
 }
 
 .invert {
@@ -613,21 +580,11 @@ a:hover {
 }
 
 .ae {
-  background: linear-gradient(to right,
-#eee,
-#eee 0%,
-#def 0%,
-#def 50%,
-#fdd 0%);
+  background: linear-gradient(to right, #def 50%, #fdd 50%);
 }
 
 .ii {
-  background: linear-gradient(to right,
-#eee,
-#eee 0%,
-#def 0%,
-#def 50%,
-#fdd 0%);
+  background: linear-gradient(to right, #def 50%, #fdd 50%);
 }
 
 .hover-highlight {
@@ -641,8 +598,6 @@ a:hover {
 .hover-highlight.clicked-highlight {
   background-color: #FD0;
 }
-
-
 
 @font-face {
   font-family: 'turkbitig';
@@ -848,4 +803,3 @@ a:hover {
   font-family: 'baskurt';
   src: url('/assets/fonts/baskurt.woff2') format('woff2');
 }
-
