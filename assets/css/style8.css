@@ -407,8 +407,8 @@ button:active {
   text-align:center;
   font-size:1.2rem;
   border-top: 1px solid #ddd;
-  padding-top: 3em;
-  padding-bottom: 3em;
+  padding-top: 2em;
+  padding-bottom: 1em;
   background-color: #EEE;
 }
 
