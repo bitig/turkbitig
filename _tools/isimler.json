@@ -1,0 +1,6053 @@
+[
+  {
+    "url": "acelya.html",
+    "name": "AÇELYA",
+    "gokturk": "𐰀𐰲𐰠𐰖𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "adil.html",
+    "name": "ADİL",
+    "gokturk": "𐰀𐰑𐰃𐰠",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "adnan.html",
+    "name": "ADNAN",
+    "gokturk": "𐰀𐰑𐰣𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ahmet.html",
+    "name": "AHMET",
+    "gokturk": "𐰀𐰀𐰢𐱃 - 𐰀𐰴𐰢𐱅",
+    "lists": [
+      "erkek"
+    ],
+    "h1": "Göktürkçe AHMET - AAMAT",
+    "note": "Not: Göktürk alfabesinde H harfi yoktur, bunu ancak AAMAT veya AKMET olarak yazabiliyoruz."
+  },
+  {
+    "url": "akay.html",
+    "name": "AKAY",
+    "gokturk": "𐰀𐰴𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "aker.html",
+    "name": "AKER",
+    "gokturk": "𐰀𐰴𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "akin.html",
+    "name": "AKIN",
+    "gokturk": "𐰀𐰴𐰃𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "akiner.html",
+    "name": "AKINER",
+    "gokturk": "𐰀𐰴𐰃𐰣𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "akil.html",
+    "name": "AKİL",
+    "gokturk": "𐰀𐰴𐰃𐰠",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "akman.html",
+    "name": "AKMAN",
+    "gokturk": "𐰀𐰴𐰢𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "aksu.html",
+    "name": "AKSU",
+    "gokturk": "𐰀𐰴𐰽𐰆",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "aksun.html",
+    "name": "AKSUN",
+    "gokturk": "𐰀𐰴𐰽𐰆𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ali.html",
+    "name": "ALİ",
+    "gokturk": "𐰀𐰞𐰠𐰃",
+    "lists": [
+      "erkek"
+    ],
+    "note": "Göktürkçe 'ALİ' yazmak mümkün değildir, bu ses ancak 'ALLİ' olarak yazılabilir."
+  },
+  {
+    "url": "alkan.html",
+    "name": "ALKAN",
+    "gokturk": "𐰀𐰞𐰴𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "alp.html",
+    "name": "ALP",
+    "gokturk": "𐰀𐰞𐰯",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "alpamis.html",
+    "name": "ALPAMIŞ",
+    "gokturk": "𐰀𐰞𐰯𐰢𐰃𐱁",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "alparslan.html",
+    "name": "ALPARSLAN",
+    "gokturk": "𐰀𐰞𐰯𐰀𐰺𐰽𐰞𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "alpaslan.html",
+    "name": "ALPASLAN",
+    "gokturk": "𐰀𐰞𐰯𐰀𐰽𐰞𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "alpay.html",
+    "name": "ALPAY",
+    "gokturk": "𐰀𐰞𐰯𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "alper.html",
+    "name": "ALPER",
+    "gokturk": "𐰀𐰞𐰯𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "alperen.html",
+    "name": "ALPEREN",
+    "gokturk": "𐰀𐰞𐰯𐰼𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "altan.html",
+    "name": "ALTAN",
+    "gokturk": "𐰀𐰞𐱃𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "altar.html",
+    "name": "ALTAR",
+    "gokturk": "𐰀𐰞𐱃𐰺",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "altay.html",
+    "name": "ALTAY",
+    "gokturk": "𐰀𐰞𐱃𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "anil.html",
+    "name": "ANIL",
+    "gokturk": "𐰀𐰣𐰃𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ansel.html",
+    "name": "ANSEL",
+    "gokturk": "𐰀𐰣𐰾𐰠",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "aral.html",
+    "name": "ARAL",
+    "gokturk": "𐰀𐰺𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "aras.html",
+    "name": "ARAS",
+    "gokturk": "𐰀𐰺𐰽",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "arcin.html",
+    "name": "ARÇIN",
+    "gokturk": "𐰀𐰺𐰲𐰃𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "arda.html",
+    "name": "ARDA",
+    "gokturk": "𐰀𐰺𐰑𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "arikan.html",
+    "name": "ARIKAN",
+    "gokturk": "𐰀𐰺𐰃𐰴𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "arkin.html",
+    "name": "ARKIN",
+    "gokturk": "𐰀𐰺𐰴𐰃𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "armagan.html",
+    "name": "ARMAĞAN",
+    "gokturk": "𐰀𐰺𐰢𐰍𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "arman.html",
+    "name": "ARMAN",
+    "gokturk": "𐰀𐰺𐰢𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "arsel.html",
+    "name": "ARSEL",
+    "gokturk": "𐰀𐰺𐰾𐰠",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "arslan.html",
+    "name": "ARSLAN",
+    "gokturk": "𐰀𐰺𐰽𐰞𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "arzu.html",
+    "name": "ARZU",
+    "gokturk": "𐰀𐰺𐰔𐰆",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "asel.html",
+    "name": "ASEL",
+    "gokturk": "𐰀𐰽𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "asena.html",
+    "name": "ASENA",
+    "gokturk": "𐰀𐰽𐰾𐰣𐰀 - 𐰀𐰽𐰤𐰣𐰀",
+    "lists": [
+      "kiz"
+    ],
+    "h1": "Göktürkçe ASENA - ASENNA",
+    "note": "Not: Göktürk Alfabesi ile tam olarak \"Asena\" yazmak mümkün değildir, bunu ancak Asenna veya Assena şeklinde yazabiliyoruz."
+  },
+  {
+    "url": "aslan.html",
+    "name": "ASLAN",
+    "gokturk": "𐰀𐰽𐰞𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "asli.html",
+    "name": "ASLI",
+    "gokturk": "𐰀𐰽𐰞𐰃",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "aslihan.html",
+    "name": "ASLIHAN",
+    "gokturk": "𐰀𐰽𐰞𐰃𐰴𐰀𐰣",
+    "lists": [
+      "kiz"
+    ],
+    "h1": "Göktürkçe ASLIHAN - ASLIKAN"
+  },
+  {
+    "url": "asude.html",
+    "name": "ASUDE",
+    "gokturk": "𐰀𐰽𐰆𐰓𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "asuman.html",
+    "name": "ASUMAN",
+    "gokturk": "𐰀𐰽𐰆𐰢𐰀𐰣",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "asya.html",
+    "name": "ASYA",
+    "gokturk": "𐰀𐰽𐰖𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "askin.html",
+    "name": "AŞKIN",
+    "gokturk": "𐰀𐱁𐰴𐰃𐰣",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "ata.html",
+    "name": "ATA",
+    "gokturk": "𐰀𐱃𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "atabey.html",
+    "name": "ATABEY",
+    "gokturk": "𐰀𐱃𐰀𐰋𐰘",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "atacan.html",
+    "name": "ATACAN",
+    "gokturk": "𐰀𐱃𐰀𐰲𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "atakan.html",
+    "name": "ATAKAN",
+    "gokturk": "𐰀𐱃𐰀𐰴𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "atalay.html",
+    "name": "ATALAY",
+    "gokturk": "𐰀𐱃𐰀𐰞𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ataturk.html",
+    "name": "ATATÜRK",
+    "gokturk": "𐰀𐱃𐰀𐱅𐰇𐰼𐰜",
+    "lists": [
+      "erkek"
+    ],
+    "note": "<b>\"T\"</b> harfine dikkat edin, ATA yazarken kalın <span class=\"damga\">𐱃</span>, TÜRK yazarken ise ince <span class=\"damga\">𐱅</span> kullanılır. Bu Göktürk alfabesinin kalın-ince harf kuralına güzel bir örnektir."
+  },
+  {
+    "url": "atilla.html",
+    "name": "ATİLLA",
+    "gokturk": "𐰀𐱃𐰃𐰠𐰞𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "attila.html",
+    "name": "ATTİLA",
+    "gokturk": "𐰀𐱃𐱅𐰃𐰞𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ayan.html",
+    "name": "AYAN",
+    "gokturk": "𐰀𐰖𐰣",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "ayaz.html",
+    "name": "AYAZ",
+    "gokturk": "𐰀𐰖𐰔",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "aybala.html",
+    "name": "AYBALA",
+    "gokturk": "𐰀𐰖𐰉𐰞𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "aybars.html",
+    "name": "AYBARS",
+    "gokturk": "𐰀𐰖𐰉𐰺𐰽",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "aybeniz.html",
+    "name": "AYBENİZ",
+    "gokturk": "𐰀𐰖𐰋𐰤𐰃𐰔",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "ayberk.html",
+    "name": "AYBERK",
+    "gokturk": "𐰀𐰖𐰋𐰼𐰚",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "aybike.html",
+    "name": "AYBİKE",
+    "gokturk": "𐰀𐰖𐰋𐰃𐰚𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "aybora.html",
+    "name": "AYBORA",
+    "gokturk": "𐰀𐰖𐰉𐰆𐰺𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "aybuke.html",
+    "name": "AYBÜKE",
+    "gokturk": "𐰀𐰖𐰋𐰜𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "aycan.html",
+    "name": "AYCAN",
+    "gokturk": "𐰀𐰖𐰲𐰣",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "ayca.html",
+    "name": "AYÇA",
+    "gokturk": "𐰀𐰖𐰲𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "aycin.html",
+    "name": "AYÇIN",
+    "gokturk": "𐰀𐰖𐰲𐰃𐰣",
+    "lists": [
+      "kiz"
+    ],
+    "title": "Göktürkçe AYCIN",
+    "h1": "Göktürkçe AYCIN",
+    "intro_name": "AYCIN"
+  },
+  {
+    "url": "aycicek.html",
+    "name": "AYÇİÇEK",
+    "gokturk": "𐰀𐰖𐰲𐰃𐰲𐰀𐰚",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "ayda.html",
+    "name": "AYDA",
+    "gokturk": "𐰀𐰖𐰑𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "aydan.html",
+    "name": "AYDAN",
+    "gokturk": "𐰀𐰖𐰑𐰣",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "aydin.html",
+    "name": "AYDIN",
+    "gokturk": "𐰀𐰖𐰑𐰃𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "aydogan.html",
+    "name": "AYDOĞAN",
+    "gokturk": "𐰀𐰖𐰑𐰆𐰍𐰀𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "aygul.html",
+    "name": "AYGÜL",
+    "gokturk": "𐰀𐰖𐰏𐰇𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "aygun.html",
+    "name": "AYGÜN",
+    "gokturk": "𐰀𐰖𐰏𐰇𐰤",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "ayhan.html",
+    "name": "AYHAN",
+    "gokturk": "𐰀𐰖𐰴𐰣",
+    "lists": [
+      "erkek"
+    ],
+    "title": "Göktürkçe AYHAN - AYKAN",
+    "h1": "Göktürkçe AYHAN - AYKAN",
+    "intro_name": "AYHAN - AYKAN",
+    "note": "Not: Orhun abidelerinde HAN, KAN olarak yazılıdır."
+  },
+  {
+    "url": "aykut.html",
+    "name": "AYKUT",
+    "gokturk": "𐰀𐰖𐰸𐰆𐱃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ayla.html",
+    "name": "AYLA",
+    "gokturk": "𐰀𐰖𐰞𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "aylan.html",
+    "name": "AYLAN",
+    "gokturk": "𐰀𐰖𐰞𐰣",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "aylin.html",
+    "name": "AYLİN",
+    "gokturk": "𐰀𐰖𐰠𐰃𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "aynur.html",
+    "name": "AYNUR",
+    "gokturk": "𐰀𐰖𐰣𐰆𐰺",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "ayperi.html",
+    "name": "AYPERİ",
+    "gokturk": "𐰀𐰖𐰯𐰼𐰃",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "aysel.html",
+    "name": "AYSEL",
+    "gokturk": "𐰀𐰖𐰾𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "aysu.html",
+    "name": "AYSU",
+    "gokturk": "𐰀𐰖𐰽𐰆",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "aysun.html",
+    "name": "AYSUN",
+    "gokturk": "𐰀𐰖𐰽𐰆𐰣",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "ayse.html",
+    "name": "AYŞE",
+    "gokturk": "𐰀𐰖𐰘𐱁𐰀",
+    "lists": [
+      "kiz"
+    ],
+    "title": "Göktürkçe AYŞE - AYŞA",
+    "h1": "Göktürkçe AYŞE - AYŞA",
+    "note": "Not: Göktürkçe 'Ayşe' yazmak mümkün değildir, bu ses ancak Ayyşe yazılabilir.)"
+  },
+  {
+    "url": "aysegul.html",
+    "name": "AYŞEGÜL",
+    "gokturk": "𐰀𐰖𐱁𐰀𐰏𐰇𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "aysen.html",
+    "name": "AYŞEN",
+    "gokturk": "𐰀𐰖𐱁𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "aytekin.html",
+    "name": "AYTEKİN",
+    "gokturk": "𐰀𐰖𐱅𐰚𐰃𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ayten.html",
+    "name": "AYTEN",
+    "gokturk": "𐰀𐰖𐱅𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "aytunc.html",
+    "name": "AYTUNÇ",
+    "gokturk": "𐰀𐰖𐱃𐰆𐰨",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "babur.html",
+    "name": "BABÜR",
+    "gokturk": "𐰉𐰉𐰇𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "bade.html",
+    "name": "BADE",
+    "gokturk": "𐰉𐰓𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "banu.html",
+    "name": "BANU",
+    "gokturk": "𐰉𐰣𐰆",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "baran.html",
+    "name": "BARAN",
+    "gokturk": "𐰉𐰺𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "baris.html",
+    "name": "BARIŞ",
+    "gokturk": "𐰉𐰺𐰃𐱁",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "barlas.html",
+    "name": "BARLAS",
+    "gokturk": "𐰉𐰺𐰞𐰽",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "bartu.html",
+    "name": "BARTU",
+    "gokturk": "𐰉𐰺𐱃𐰆",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "basak.html",
+    "name": "BAŞAK",
+    "gokturk": "𐰉𐱁𐰴",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "basar.html",
+    "name": "BAŞAR",
+    "gokturk": "𐰉𐱁𐰺",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "basaran.html",
+    "name": "BAŞARAN",
+    "gokturk": "𐰉𐱁𐰺𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "battal.html",
+    "name": "BATTAL",
+    "gokturk": "𐰉𐱃𐱃𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "batur.html",
+    "name": "BATUR",
+    "gokturk": "𐰉𐱃𐰆𐰺",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "baybars.html",
+    "name": "BAYBARS",
+    "gokturk": "𐰉𐰖𐰉𐰺𐰽",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "baykal.html",
+    "name": "BAYKAL",
+    "gokturk": "𐰉𐰖𐰴𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "baykam.html",
+    "name": "BAYKAM",
+    "gokturk": "𐰉𐰖𐰴𐰢",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "bayram.html",
+    "name": "BAYRAM",
+    "gokturk": "𐰉𐰖𐰺𐰢",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "baysal.html",
+    "name": "BAYSAL",
+    "gokturk": "𐰉𐰖𐰽𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "bedir.html",
+    "name": "BEDİR",
+    "gokturk": "𐰋𐰓𐰃𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "bediz.html",
+    "name": "BEDİZ",
+    "gokturk": "𐰋𐰓𐰃𐰔",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "begum.html",
+    "name": "BEGÜM",
+    "gokturk": "𐰋𐰏𐰇𐰢",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "begumay.html",
+    "name": "BEGÜMAY",
+    "gokturk": "𐰋𐰏𐰇𐰢𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "bekir.html",
+    "name": "BEKİR",
+    "gokturk": "𐰋𐰚𐰃𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "bektas.html",
+    "name": "BEKTAŞ",
+    "gokturk": "𐰋𐰚𐱃𐱁",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "belen.html",
+    "name": "BELEN",
+    "gokturk": "𐰋𐰠𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "belenay.html",
+    "name": "BELENAY",
+    "gokturk": "𐰋𐰠𐰤𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "belgin.html",
+    "name": "BELGİN",
+    "gokturk": "𐰋𐰠𐰏𐰃𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "belin.html",
+    "name": "BELİN",
+    "gokturk": "𐰋𐰠𐰃𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "belinay.html",
+    "name": "BELİNAY",
+    "gokturk": "𐰋𐰠𐰃𐰤𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "beliz.html",
+    "name": "BELİZ",
+    "gokturk": "𐰋𐰠𐰃𐰔",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "belkis.html",
+    "name": "BELKIS",
+    "gokturk": "𐰋𐰠𐰴𐰃𐰽",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "bengisu.html",
+    "name": "BENGİSU",
+    "gokturk": "𐰋𐰭𐰏𐰃𐰽𐰆",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "berat.html",
+    "name": "BERAT",
+    "gokturk": "𐰋𐰺𐱃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "beray.html",
+    "name": "BERAY",
+    "gokturk": "𐰋𐰼𐰖",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "beren.html",
+    "name": "BEREN",
+    "gokturk": "𐰋𐰼𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "beril.html",
+    "name": "BERİL",
+    "gokturk": "𐰋𐰼𐰃𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "berilay.html",
+    "name": "BERİLAY",
+    "gokturk": "𐰋𐰼𐰃𐰠𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "berin.html",
+    "name": "BERİN",
+    "gokturk": "𐰋𐰼𐰃𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "berk.html",
+    "name": "BERK",
+    "gokturk": "𐰋𐰼𐰚",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "berkan.html",
+    "name": "BERKAN",
+    "gokturk": "𐰋𐰼𐰴𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "berkay.html",
+    "name": "BERKAY",
+    "gokturk": "𐰋𐰼𐰚𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "berke.html",
+    "name": "BERKE",
+    "gokturk": "𐰋𐰼𐰚𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "berker.html",
+    "name": "BERKER",
+    "gokturk": "𐰋𐰼𐰚𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "berna.html",
+    "name": "BERNA",
+    "gokturk": "𐰋𐰼𐰣𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "berrak.html",
+    "name": "BERRAK",
+    "gokturk": "𐰋𐰼𐰺𐰴",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "berrin.html",
+    "name": "BERRİN",
+    "gokturk": "𐰋𐰼𐰼𐰃𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "besim.html",
+    "name": "BESİM",
+    "gokturk": "𐰋𐰾𐰃𐰢",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "beste.html",
+    "name": "BESTE",
+    "gokturk": "𐰋𐰾𐱅𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "besir.html",
+    "name": "BEŞİR",
+    "gokturk": "𐰋𐱁𐰃𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "betul.html",
+    "name": "BETÜL",
+    "gokturk": "𐰋𐱅𐰇𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "betulay.html",
+    "name": "BETÜLAY",
+    "gokturk": "𐰋𐱅𐰇𐰠𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "beybars.html",
+    "name": "BEYBARS",
+    "gokturk": "𐰋𐰘𐰉𐰺𐰽",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "bilal.html",
+    "name": "BİLAL",
+    "gokturk": "𐰋𐰃𐰠𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "bilge.html",
+    "name": "BİLGE",
+    "gokturk": "𐰋𐰃𐰠𐰏𐰀",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "binali.html",
+    "name": "BİNALİ",
+    "gokturk": "𐰋𐰃𐰤𐰞𐰠𐰃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "binay.html",
+    "name": "BİNAY",
+    "gokturk": "𐰋𐰃𐰤𐰖",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "bingul.html",
+    "name": "BİNGÜL",
+    "gokturk": "𐰋𐰃𐰤𐰏𐰇𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "binnaz.html",
+    "name": "BİNNAZ",
+    "gokturk": "𐰋𐰃𐰤𐰣𐰔",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "binnur.html",
+    "name": "BİNNUR",
+    "gokturk": "𐰋𐰃𐰤𐰣𐰆𐰺",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "biray.html",
+    "name": "BİRAY",
+    "gokturk": "𐰋𐰃𐰼𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "bircan.html",
+    "name": "BİRCAN",
+    "gokturk": "𐰋𐰃𐰼𐰲𐰣",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "birgul.html",
+    "name": "BİRGÜL",
+    "gokturk": "𐰋𐰃𐰼𐰏𐰇𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "birkan.html",
+    "name": "BİRKAN",
+    "gokturk": "𐰋𐰃𐰼𐰴𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "birol.html",
+    "name": "BİROL",
+    "gokturk": "𐰋𐰃𐰼𐰆𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "bora.html",
+    "name": "BORA",
+    "gokturk": "𐰉𐰆𐰺𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "borakan.html",
+    "name": "BORAKAN",
+    "gokturk": "𐰉𐰆𐰺𐰀𐰴𐰣",
+    "lists": [
+      "erkek"
+    ],
+    "h1": "Göktürkçe BURHAN - BORAKAN",
+    "note": "Not: Orhun abidelerinde HAN, KAN olarak yazılıdır, O/U aynı harfdir."
+  },
+  {
+    "url": "boran.html",
+    "name": "BORAN",
+    "gokturk": "𐰉𐰆𐰺𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "boranay.html",
+    "name": "BORANAY",
+    "gokturk": "𐰉𐰆𐰺𐰣𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "boraner.html",
+    "name": "BORANER",
+    "gokturk": "𐰉𐰆𐰺𐰣𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "bozbey.html",
+    "name": "BOZBEY",
+    "gokturk": "𐰉𐰆𐰔𐰋𐰘",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "bozkurt.html",
+    "name": "BOZKURT",
+    "gokturk": "𐰉𐰆𐰔𐰸𐰆𐰺𐱃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "bugra.html",
+    "name": "BUĞRA",
+    "gokturk": "𐰉𐰆𐰍𐰺𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "buket.html",
+    "name": "BUKET",
+    "gokturk": "𐰉𐰸𐱅",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "bulut.html",
+    "name": "BULUT",
+    "gokturk": "𐰉𐰆𐰞𐱃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "bumin.html",
+    "name": "BUMİN",
+    "gokturk": "𐰉𐰆𐰢𐰃𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "burak.html",
+    "name": "BURAK",
+    "gokturk": "𐰉𐰆𐰺𐰴",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "burcin.html",
+    "name": "BURÇİN",
+    "gokturk": "𐰉𐰆𐰺𐰲𐰃𐰤",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "burkay.html",
+    "name": "BURKAY",
+    "gokturk": "𐰉𐰆𐰺𐰴𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "buse.html",
+    "name": "BUSE",
+    "gokturk": "𐰉𐰆𐰾𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "bulent.html",
+    "name": "BÜLENT",
+    "gokturk": "𐰋𐰇𐰠𐰤𐱅",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "busra.html",
+    "name": "BÜŞRA",
+    "gokturk": "𐰋𐰇𐱁𐰺𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "caner.html",
+    "name": "CANER",
+    "gokturk": "𐰲𐰣𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "cengiz.html",
+    "name": "CENGİZ",
+    "gokturk": "𐰲𐰭𐰍𐰃𐰔",
+    "lists": [
+      "erkek"
+    ],
+    "title": "Göktürkçe CENGİZ - ÇENGİZ",
+    "h1": "Göktürkçe CENGİZ - ÇENGİZ"
+  },
+  {
+    "url": "coskun.html",
+    "name": "COŞKUN",
+    "gokturk": "𐰲𐰆𐱁𐰸𐰆𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "cagatay.html",
+    "name": "ÇAĞATAY",
+    "gokturk": "𐰲𐰍𐱃𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "cagla.html",
+    "name": "ÇAĞLA",
+    "gokturk": "𐰲𐰍𐰞𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "caglar.html",
+    "name": "ÇAĞLAR",
+    "gokturk": "𐰲𐰍𐰞𐰺",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "cagri.html",
+    "name": "ÇAĞRI",
+    "gokturk": "𐰲𐰍𐰺𐰃",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "cagribey.html",
+    "name": "ÇAĞRIBEY",
+    "gokturk": "𐰲𐰍𐰺𐰃𐰋𐰘",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "celebi.html",
+    "name": "ÇELEBİ",
+    "gokturk": "𐰲𐰠𐰋𐰃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "cetin.html",
+    "name": "ÇETİN",
+    "gokturk": "𐰲𐱅𐰃𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "cetiner.html",
+    "name": "ÇETİNER",
+    "gokturk": "𐰲𐱅𐰃𐰤𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "cinar.html",
+    "name": "ÇINAR",
+    "gokturk": "𐰲𐰃𐰣𐰺",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "cicek.html",
+    "name": "ÇİÇEK",
+    "gokturk": "𐰲𐰃𐰲𐰚",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "cigdem.html",
+    "name": "ÇİĞDEM",
+    "gokturk": "𐰲𐰃𐰏𐰓𐰢",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "cilay.html",
+    "name": "ÇİLAY",
+    "gokturk": "𐰲𐰃𐰠𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "colpan.html",
+    "name": "ÇOLPAN",
+    "gokturk": "𐰲𐰆𐰞𐰯𐰣",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "damla.html",
+    "name": "DAMLA",
+    "gokturk": "𐰑𐰢𐰞𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "demet.html",
+    "name": "DEMET",
+    "gokturk": "𐰓𐰢𐱅",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "demiray.html",
+    "name": "DEMİRAY",
+    "gokturk": "𐰓𐰢𐰃𐰼𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "demirkan.html",
+    "name": "DEMİRKAN",
+    "gokturk": "𐰓𐰢𐰃𐰼𐰴𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "deniz.html",
+    "name": "DENİZ",
+    "gokturk": "𐰓𐰤𐰃𐰔",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "deren.html",
+    "name": "DEREN",
+    "gokturk": "𐰓𐰼𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "derya.html",
+    "name": "DERYA",
+    "gokturk": "𐰓𐰼𐰖𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "deste.html",
+    "name": "DESTE",
+    "gokturk": "𐰓𐰾𐱅𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "dengiz.html",
+    "name": "DEÑİZ",
+    "gokturk": "𐰓𐰭𐰃𐰔",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "didem.html",
+    "name": "DİDEM",
+    "gokturk": "𐰓𐰃𐰓𐰢",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "dikmen.html",
+    "name": "DİKMEN",
+    "gokturk": "𐰓𐰃𐰚𐰢𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "dilara.html",
+    "name": "DİLARA",
+    "gokturk": "𐰓𐰃𐰞𐰀𐰺𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "dilay.html",
+    "name": "DİLAY",
+    "gokturk": "𐰓𐰃𐰠𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "dilber.html",
+    "name": "DİLBER",
+    "gokturk": "𐰓𐰃𐰠𐰋𐰼",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "dilek.html",
+    "name": "DİLEK",
+    "gokturk": "𐰓𐰃𐰠𐰚",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "diler.html",
+    "name": "DİLER",
+    "gokturk": "𐰓𐰃𐰠𐰼",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "dincer.html",
+    "name": "DİNÇER",
+    "gokturk": "𐰓𐰃𐰨𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "dogan.html",
+    "name": "DOĞAN",
+    "gokturk": "𐰑𐰆𐰍𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "doganay.html",
+    "name": "DOĞANAY",
+    "gokturk": "𐰑𐰆𐰍𐰣𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "doganer.html",
+    "name": "DOĞANER",
+    "gokturk": "𐰑𐰆𐰍𐰣𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "dolunay.html",
+    "name": "DOLUNAY",
+    "gokturk": "𐰑𐰆𐰞𐰣𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "doruk.html",
+    "name": "DORUK",
+    "gokturk": "𐰑𐰆𐰺𐰸",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "dondu.html",
+    "name": "DÖNDÜ",
+    "gokturk": "𐰓𐰇𐰦𐰇",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "dudu.html",
+    "name": "DUDU",
+    "gokturk": "𐰑𐰆𐰑𐰆",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "durdu.html",
+    "name": "DURDU",
+    "gokturk": "𐰑𐰆𐰺𐰑𐰆",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "durmus.html",
+    "name": "DURMUŞ",
+    "gokturk": "𐰑𐰆𐰺𐰢𐰆𐱁",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "durna.html",
+    "name": "DURNA",
+    "gokturk": "𐰑𐰆𐰺𐰣𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "dursun.html",
+    "name": "DURSUN",
+    "gokturk": "𐰑𐰆𐰺𐰽𐰆𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "duygu.html",
+    "name": "DUYGU",
+    "gokturk": "𐰑𐰆𐰖𐰍𐰆",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "dundar.html",
+    "name": "DÜNDAR",
+    "gokturk": "𐰓𐰇𐰤𐰑𐰺",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ebru.html",
+    "name": "EBRU",
+    "gokturk": "𐰀𐰋𐰺𐰆",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "ediz.html",
+    "name": "EDİZ",
+    "gokturk": "𐰀𐰓𐰃𐰔",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "egemen.html",
+    "name": "EGEMEN",
+    "gokturk": "𐰀𐰏𐰢𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ekin.html",
+    "name": "EKİN",
+    "gokturk": "𐰀𐰚𐰃𐰤",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "ekrem.html",
+    "name": "EKREM",
+    "gokturk": "𐰀𐰚𐰼𐰢",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "elanur.html",
+    "name": "ELANUR",
+    "gokturk": "𐰀𐰠𐰀𐰣𐰆𐰺",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "elcin.html",
+    "name": "ELÇİN",
+    "gokturk": "𐰀𐰠𐰲𐰃𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "eliz.html",
+    "name": "ELİZ",
+    "gokturk": "𐰀𐰠𐰃𐰔",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "elmas.html",
+    "name": "ELMAS",
+    "gokturk": "𐰀𐰠𐰢𐰽",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "elnur.html",
+    "name": "ELNUR",
+    "gokturk": "𐰀𐰠𐰣𐰆𐰺",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "emel.html",
+    "name": "EMEL",
+    "gokturk": "𐰀𐰢𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "emin.html",
+    "name": "EMİN",
+    "gokturk": "𐰀𐰢𐰃𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "emine.html",
+    "name": "EMİNE",
+    "gokturk": "𐰀𐰢𐰃𐰤𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "emir.html",
+    "name": "EMİR",
+    "gokturk": "𐰀𐰢𐰃𐰼",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "emiray.html",
+    "name": "EMİRAY",
+    "gokturk": "𐰀𐰢𐰃𐰼𐰀𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "emirbey.html",
+    "name": "EMİRBEY",
+    "gokturk": "𐰀𐰢𐰃𐰼𐰋𐰀𐰘",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "emircan.html",
+    "name": "EMİRCAN",
+    "gokturk": "𐰀𐰢𐰃𐰼𐰲𐰀𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "emre.html",
+    "name": "EMRE",
+    "gokturk": "𐰀𐰢𐰼𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ender.html",
+    "name": "ENDER",
+    "gokturk": "𐰀𐰦𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "enes.html",
+    "name": "ENES",
+    "gokturk": "𐰀𐰤𐰾",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "engin.html",
+    "name": "ENGİN",
+    "gokturk": "𐰀𐰤𐰏𐰃𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "enginay.html",
+    "name": "ENGİNAY",
+    "gokturk": "𐰀𐰤𐰏𐰃𐰤𐰀𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "enginer.html",
+    "name": "ENGİNER",
+    "gokturk": "𐰀𐰤𐰏𐰃𐰤𐰀𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "eralp.html",
+    "name": "ERALP",
+    "gokturk": "𐰀𐰼𐰞𐰯",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "eray.html",
+    "name": "ERAY",
+    "gokturk": "𐰀𐰼𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "erbatur.html",
+    "name": "ERBATUR",
+    "gokturk": "𐰀𐰼𐰉𐱃𐰆𐰺",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "erbay.html",
+    "name": "ERBAY",
+    "gokturk": "𐰀𐰼𐰉𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "erbey.html",
+    "name": "ERBEY",
+    "gokturk": "𐰀𐰼𐰋𐰘",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "erbil.html",
+    "name": "ERBİL",
+    "gokturk": "𐰀𐰼𐰋𐰃𐰠",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "erbora.html",
+    "name": "ERBORA",
+    "gokturk": "𐰀𐰼𐰉𐰆𐰺𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ercan.html",
+    "name": "ERCAN",
+    "gokturk": "𐰀𐰼𐰲𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "erdal.html",
+    "name": "ERDAL",
+    "gokturk": "𐰀𐰼𐰑𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "erdem.html",
+    "name": "ERDEM",
+    "gokturk": "𐰀𐰼𐰓𐰢",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "erdemir.html",
+    "name": "ERDEMİR",
+    "gokturk": "𐰀𐰼𐰓𐰢𐰃𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "erdinc.html",
+    "name": "ERDİNÇ",
+    "gokturk": "𐰀𐰼𐰓𐰃𐰨",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "erdogan.html",
+    "name": "ERDOĞAN",
+    "gokturk": "𐰀𐰼𐰑𐰆𐰍𐰀𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "eren.html",
+    "name": "EREN",
+    "gokturk": "𐰀𐰼𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "erenay.html",
+    "name": "ERENAY",
+    "gokturk": "𐰀𐰼𐰤𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ergin.html",
+    "name": "ERGİN",
+    "gokturk": "𐰀𐰼𐰏𐰃𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ergun.html",
+    "name": "ERGÜN",
+    "gokturk": "𐰀𐰼𐰏𐰇𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "erkan.html",
+    "name": "ERKAN",
+    "gokturk": "𐰀𐰼𐰴𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "erkay.html",
+    "name": "ERKAY",
+    "gokturk": "𐰀𐰼𐰴𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "erke.html",
+    "name": "ERKE",
+    "gokturk": "𐰀𐰼𐰚𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "erkin.html",
+    "name": "ERKİN",
+    "gokturk": "𐰀𐰼𐰚𐰃𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "erkoray.html",
+    "name": "ERKORAY",
+    "gokturk": "𐰀𐰼𐰴𐰆𐰺𐰀𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "erkut.html",
+    "name": "ERKUT",
+    "gokturk": "𐰀𐰼𐰸𐰆𐱃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "erman.html",
+    "name": "ERMAN",
+    "gokturk": "𐰀𐰼𐰢𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "erol.html",
+    "name": "EROL",
+    "gokturk": "𐰀𐰼𐰆𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "erpolat.html",
+    "name": "ERPOLAT",
+    "gokturk": "𐰀𐰼𐰯𐰆𐰞𐰀𐱃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ersan.html",
+    "name": "ERSAN",
+    "gokturk": "𐰀𐰼𐰽𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ersin.html",
+    "name": "ERSİN",
+    "gokturk": "𐰀𐰼𐰾𐰃𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ersoy.html",
+    "name": "ERSOY",
+    "gokturk": "𐰀𐰼𐰽𐰆𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ersungur.html",
+    "name": "ERSUNGUR",
+    "gokturk": "𐰀𐰼𐰽𐰆𐰭𐰆𐰺",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ertan.html",
+    "name": "ERTAN",
+    "gokturk": "𐰀𐰼𐱃𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ertekin.html",
+    "name": "ERTEKİN",
+    "gokturk": "𐰀𐰼𐱅𐰚𐰃𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ertigin.html",
+    "name": "ERTİĞİN",
+    "gokturk": "𐰀𐰼𐱅𐰃𐰏𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ertimur.html",
+    "name": "ERTİMUR",
+    "gokturk": "𐰀𐰼𐱅𐰃𐰢𐰆𐰺",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ertugrul.html",
+    "name": "ERTUĞRUL",
+    "gokturk": "𐰀𐰼𐱃𐰆𐰍𐰺𐰆𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ertuna.html",
+    "name": "ERTUNA",
+    "gokturk": "𐰀𐰼𐱃𐰆𐰣𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ertural.html",
+    "name": "ERTURAL",
+    "gokturk": "𐰀𐰼𐱃𐰆𐰺𐰀𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "esat.html",
+    "name": "ESAT",
+    "gokturk": "𐰀𐰽𐱃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "esen.html",
+    "name": "ESEN",
+    "gokturk": "𐰀𐰾𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "eser.html",
+    "name": "ESER",
+    "gokturk": "𐰀𐰾𐰼",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "esin.html",
+    "name": "ESİN",
+    "gokturk": "𐰀𐰾𐰃𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "esra.html",
+    "name": "ESRA",
+    "gokturk": "𐰀𐰾𐰺𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "etem.html",
+    "name": "ETEM",
+    "gokturk": "𐰀𐱅𐰢",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "eylul.html",
+    "name": "EYLÜL",
+    "gokturk": "𐰀𐰘𐰠𐰇𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "eymen.html",
+    "name": "EYMEN",
+    "gokturk": "𐰀𐰘𐰢𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ezel.html",
+    "name": "EZEL",
+    "gokturk": "𐰀𐰔𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "ezgi.html",
+    "name": "EZGİ",
+    "gokturk": "𐰀𐰔𐰏𐰃",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "galip.html",
+    "name": "GALİP",
+    "gokturk": "𐰍𐰠𐰃𐰯",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "gamze.html",
+    "name": "GAMZE",
+    "gokturk": "𐰍𐰢𐰔𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gaye.html",
+    "name": "GAYE",
+    "gokturk": "𐰍𐰘𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gayenaz.html",
+    "name": "GAYENAZ",
+    "gokturk": "𐰍𐰘𐰣𐰔",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gazel.html",
+    "name": "GAZEL",
+    "gokturk": "𐰍𐰔𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "geray.html",
+    "name": "GERAY",
+    "gokturk": "𐰏𐰼𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "giray.html",
+    "name": "GİRAY",
+    "gokturk": "𐰏𐰃𐰼𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "gizem.html",
+    "name": "GİZEM",
+    "gokturk": "𐰏𐰃𐰔𐰢",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gizemay.html",
+    "name": "GİZEMAY",
+    "gokturk": "𐰏𐰃𐰔𐰢𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gonca.html",
+    "name": "GONCA",
+    "gokturk": "𐰍𐰆𐰣𐰲𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gokalp.html",
+    "name": "GÖKALP",
+    "gokturk": "𐰏𐰜𐰞𐰯",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "gokay.html",
+    "name": "GÖKAY",
+    "gokturk": "𐰏𐰜𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "gokben.html",
+    "name": "GÖKBEN",
+    "gokturk": "𐰏𐰜𐰋𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gokberk.html",
+    "name": "GÖKBERK",
+    "gokturk": "𐰏𐰜𐰋𐰼𐰚",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "gokbey.html",
+    "name": "GÖKBEY",
+    "gokturk": "𐰏𐰜𐰋𐰘",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "gokce.html",
+    "name": "GÖKÇE",
+    "gokturk": "𐰏𐰜𐰲𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gokcen.html",
+    "name": "GÖKÇEN",
+    "gokturk": "𐰏𐰜𐰲𐰤",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "goker.html",
+    "name": "GÖKER",
+    "gokturk": "𐰏𐰜𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "gokhan.html",
+    "name": "GÖKHAN",
+    "gokturk": "𐰏𐰜𐰴𐰣",
+    "lists": [
+      "erkek"
+    ],
+    "h1": "Göktürkçe GÖKHAN - GÖKKAN"
+  },
+  {
+    "url": "gokmen.html",
+    "name": "GÖKMEN",
+    "gokturk": "𐰏𐰜𐰢𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "goksel.html",
+    "name": "GÖKSEL",
+    "gokturk": "𐰏𐰜𐰾𐰠",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "goksu.html",
+    "name": "GÖKSU",
+    "gokturk": "𐰏𐰜𐰽𐰆",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "goktug.html",
+    "name": "GÖKTUĞ",
+    "gokturk": "𐰏𐰜𐱃𐰆𐰍",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "gokturk.html",
+    "name": "GÖKTÜRK",
+    "gokturk": "𐰏𐰜𐱅𐰇𐰼𐰜",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "gorkem.html",
+    "name": "GÖRKEM",
+    "gokturk": "𐰏𐰇𐰼𐰚𐰢",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gozde.html",
+    "name": "GÖZDE",
+    "gokturk": "𐰏𐰇𐰔𐰓𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gonul.html",
+    "name": "GÖÑÜL",
+    "gokturk": "𐰏𐰇𐰭𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gul.html",
+    "name": "GÜL",
+    "gokturk": "𐰏𐰇𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gulara.html",
+    "name": "GÜLARA",
+    "gokturk": "𐰏𐰇𐰠𐰀𐰺𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gulay.html",
+    "name": "GÜLAY",
+    "gokturk": "𐰏𐰇𐰠𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gulben.html",
+    "name": "GÜLBEN",
+    "gokturk": "𐰏𐰇𐰠𐰋𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gulcan.html",
+    "name": "GÜLCAN",
+    "gokturk": "𐰏𐰇𐰠𐰲𐰣",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gulcin.html",
+    "name": "GÜLÇİN",
+    "gokturk": "𐰏𐰇𐰠𐰲𐰃𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "guldane.html",
+    "name": "GÜLDANE",
+    "gokturk": "𐰏𐰇𐰠𐰑𐰀𐰤𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gulden.html",
+    "name": "GÜLDEN",
+    "gokturk": "𐰏𐰇𐰠𐰓𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "guler.html",
+    "name": "GÜLER",
+    "gokturk": "𐰏𐰇𐰠𐰼",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "guleser.html",
+    "name": "GÜLESER",
+    "gokturk": "𐰏𐰇𐰠𐰾𐰼",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gulin.html",
+    "name": "GÜLİN",
+    "gokturk": "𐰏𐰇𐰠𐰃𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "guliz.html",
+    "name": "GÜLİZ",
+    "gokturk": "𐰏𐰇𐰠𐰃𐰔",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gulizar.html",
+    "name": "GÜLİZAR",
+    "gokturk": "𐰏𐰇𐰠𐰃𐰔𐰺",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gullu.html",
+    "name": "GÜLLÜ",
+    "gokturk": "𐰏𐰇𐰠𐰠𐰇",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gulnare.html",
+    "name": "GÜLNARE",
+    "gokturk": "𐰏𐰇𐰠𐰣𐰼𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gulnaz.html",
+    "name": "GÜLNAZ",
+    "gokturk": "𐰏𐰇𐰠𐰣𐰔",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gulnur.html",
+    "name": "GÜLNUR",
+    "gokturk": "𐰏𐰇𐰠𐰣𐰆𐰺",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "guloya.html",
+    "name": "GÜLOYA",
+    "gokturk": "𐰏𐰇𐰠𐰆𐰖𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gulperi.html",
+    "name": "GÜLPERİ",
+    "gokturk": "𐰏𐰇𐰠𐰯𐰼𐰃",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gulser.html",
+    "name": "GÜLSER",
+    "gokturk": "𐰏𐰇𐰠𐰾𐰼",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gulsere.html",
+    "name": "GÜLSERE",
+    "gokturk": "𐰏𐰇𐰠𐰾𐰀𐰼𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gulseren.html",
+    "name": "GÜLSEREN",
+    "gokturk": "𐰏𐰇𐰠𐰾𐰼𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gulsum.html",
+    "name": "GÜLSÜM",
+    "gokturk": "𐰏𐰇𐰠𐰾𐰇𐰢",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gulsun.html",
+    "name": "GÜLSÜN",
+    "gokturk": "𐰏𐰇𐰠𐰾𐰇𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gulsen.html",
+    "name": "GÜLŞEN",
+    "gokturk": "𐰏𐰇𐰠𐱁𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gultekin.html",
+    "name": "GÜLTEKİN",
+    "gokturk": "𐰏𐰇𐰠𐱅𐰚𐰃𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "gulten.html",
+    "name": "GÜLTEN",
+    "gokturk": "𐰏𐰇𐰠𐱅𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gulumser.html",
+    "name": "GÜLÜMSER",
+    "gokturk": "𐰏𐰇𐰠𐰢𐰾𐰼",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gulya.html",
+    "name": "GÜLYA",
+    "gokturk": "𐰏𐰇𐰠𐰖𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gunay.html",
+    "name": "GÜNAY",
+    "gokturk": "𐰏𐰇𐰤𐰖",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "gunce.html",
+    "name": "GÜNÇE",
+    "gokturk": "𐰏𐰇𐰤𐰲𐰀",
+    "lists": [
+      "kiz"
+    ],
+    "intro_name": "GÜNÇE / GÜNCE",
+    "note": "'GÜNÇE/GÜNCE' ses değeri olarak '𐰏𐰇𐰨𐰀' yazılabilse de, mana olarak doğrusu \"𐰏𐰇𐰤𐰲𐰀\" olmalıdır."
+  },
+  {
+    "url": "gunduz.html",
+    "name": "GÜNDÜZ",
+    "gokturk": "𐰏𐰇𐰦𐰔",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "guner.html",
+    "name": "GÜNER",
+    "gokturk": "𐰏𐰇𐰤𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "guneri.html",
+    "name": "GÜNERİ",
+    "gokturk": "𐰏𐰇𐰤𐰼𐰃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "gunes.html",
+    "name": "GÜNEŞ",
+    "gokturk": "𐰏𐰇𐰤𐱁",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "gungor.html",
+    "name": "GÜNGÖR",
+    "gokturk": "𐰏𐰇𐰤𐰏𐰇𐰼",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "gunnur.html",
+    "name": "GÜNNUR",
+    "gokturk": "𐰏𐰇𐰤𐰣𐰆𐰺",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "gunsel.html",
+    "name": "GÜNSEL",
+    "gokturk": "𐰏𐰇𐰤𐰾𐰠",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "gunseli.html",
+    "name": "GÜNSELİ",
+    "gokturk": "𐰏𐰇𐰤𐰾𐰠𐰃",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "guray.html",
+    "name": "GÜRAY",
+    "gokturk": "𐰏𐰇𐰼𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "gurbay.html",
+    "name": "GÜRBAY",
+    "gokturk": "𐰏𐰇𐰼𐰉𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "gurbey.html",
+    "name": "GÜRBEY",
+    "gokturk": "𐰏𐰇𐰼𐰋𐰘",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "gurbuz.html",
+    "name": "GÜRBÜZ",
+    "gokturk": "𐰏𐰇𐰼𐰋𐰇𐰔",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "gurcan.html",
+    "name": "GÜRCAN",
+    "gokturk": "𐰏𐰇𐰼𐰲𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "gurdal.html",
+    "name": "GÜRDAL",
+    "gokturk": "𐰏𐰇𐰼𐰑𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "gurkan.html",
+    "name": "GÜRKAN",
+    "gokturk": "𐰏𐰇𐰼𐰴𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "gursoy.html",
+    "name": "GÜRSOY",
+    "gokturk": "𐰏𐰇𐰼𐰽𐰆𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "guzide.html",
+    "name": "GÜZİDE",
+    "gokturk": "𐰏𐰇𐰔𐰃𐰓𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "guzin.html",
+    "name": "GÜZİN",
+    "gokturk": "𐰏𐰇𐰔𐰃𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "kagan.html",
+    "name": "HAKAN",
+    "gokturk": "𐰴𐰍𐰣",
+    "lists": [
+      "erkek"
+    ],
+    "title": "Göktürkçe HAKAN - KAĞAN",
+    "h1": "Göktürkçe HAKAN &gt; KAĞAN",
+    "intro_name": "HAKAN - KAĞAN",
+    "note": "Not: Orhun abidelerinde HAKAN, KAĞAN olarak yazılıdır."
+  },
+  {
+    "url": "ilgaz.html",
+    "name": "ILGAZ",
+    "gokturk": "𐰃𐰞𐰍𐰔",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "iraz.html",
+    "name": "IRAZ",
+    "gokturk": "𐰃𐰺𐰔",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "irmak.html",
+    "name": "IRMAK",
+    "gokturk": "𐰃𐰺𐰢𐰴",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "isil.html",
+    "name": "IŞIL",
+    "gokturk": "𐰃𐱁𐰞",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "isilay.html",
+    "name": "IŞILAY",
+    "gokturk": "𐰃𐱁𐰞𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "idil.html",
+    "name": "İDİL",
+    "gokturk": "𐰃𐰓𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "idris.html",
+    "name": "İDRİS",
+    "gokturk": "𐰃𐰓𐰼𐰃𐰾",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ilayda.html",
+    "name": "İLAYDA",
+    "gokturk": "𐰃𐰞𐰖𐰑𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "ilber.html",
+    "name": "İLBER",
+    "gokturk": "𐰃𐰠𐰋𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ilbey.html",
+    "name": "İLBEY",
+    "gokturk": "𐰃𐰠𐰋𐰘",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ilhan.html",
+    "name": "İLHAN",
+    "gokturk": "𐰃𐰠𐰴𐰣",
+    "lists": [
+      "erkek"
+    ],
+    "h1": "Göktürkçe İLHAN - İLKAN"
+  },
+  {
+    "url": "ilkay.html",
+    "name": "İLKAY",
+    "gokturk": "𐰃𐰠𐰚𐰖",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "ilker.html",
+    "name": "İLKER",
+    "gokturk": "𐰃𐰠𐰚𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ilknur.html",
+    "name": "İLKNUR",
+    "gokturk": "𐰃𐰠𐰚𐰣𐰆𐰺",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "ilter.html",
+    "name": "İLTER",
+    "gokturk": "𐰃𐰠𐱅𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ilteris.html",
+    "name": "İLTERİŞ",
+    "gokturk": "𐰃𐰠𐱅𐰼𐰃𐱁",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ilyas.html",
+    "name": "İLYAS",
+    "gokturk": "𐰃𐰠𐰖𐰽",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "imran.html",
+    "name": "İMRAN",
+    "gokturk": "𐰃𐰢𐰼𐰣",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "inal.html",
+    "name": "İNAL",
+    "gokturk": "𐰃𐰤𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "inci.html",
+    "name": "İNCİ",
+    "gokturk": "𐰃𐰤𐰲𐰃",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "ipek.html",
+    "name": "İPEK",
+    "gokturk": "𐰃𐰯𐰚",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "irem.html",
+    "name": "İREM",
+    "gokturk": "𐰃𐰼𐰢",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "ismail.html",
+    "name": "İSMAİL",
+    "gokturk": "𐰃𐰾𐰢𐰖𐰃𐰠",
+    "lists": [
+      "erkek"
+    ],
+    "note": "Not: Göktürkçe \"İsmail\" yazabilmek mümkün değildir, bu ses doğru olarak ancak \"İsmayil\" şeklinde yazılabilir."
+  },
+  {
+    "url": "ismet.html",
+    "name": "İSMET",
+    "gokturk": "𐰃𐰾𐰢𐱅",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "istemi.html",
+    "name": "İSTEMİ",
+    "gokturk": "𐰃𐰾𐱅𐰢𐰃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "izel.html",
+    "name": "İZEL",
+    "gokturk": "𐰃𐰔𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "izzet.html",
+    "name": "İZZET",
+    "gokturk": "𐰃𐰔𐰔𐱅",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kaan.html",
+    "name": "KAAN",
+    "gokturk": "𐰴𐰍𐰣",
+    "lists": [
+      "erkek"
+    ],
+    "title": "Göktürkçe KAAN - KAĞAN",
+    "h1": "Göktürkçe KAAN - KAĞAN",
+    "note": "Not: Orhun abidelerinde KAAN, KAĞAN olarak yazılıdır."
+  },
+  {
+    "url": "kader.html",
+    "name": "KADER",
+    "gokturk": "𐰴𐰓𐰼",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "kadir.html",
+    "name": "KADİR",
+    "gokturk": "𐰴𐰓𐰃𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kalender.html",
+    "name": "KALENDER",
+    "gokturk": "𐰴𐰠𐰦𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kamer.html",
+    "name": "KAMER",
+    "gokturk": "𐰴𐰢𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kamil.html",
+    "name": "KAMİL",
+    "gokturk": "𐰴𐰢𐰃𐰠",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kamuran.html",
+    "name": "KAMURAN",
+    "gokturk": "𐰴𐰢𐰆𐰺𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kaner.html",
+    "name": "KANER",
+    "gokturk": "𐰴𐰣𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kartal.html",
+    "name": "KARTAL",
+    "gokturk": "𐰴𐰺𐱃𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kasim.html",
+    "name": "KASIM",
+    "gokturk": "𐰴𐰽𐰃𐰢",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kaya.html",
+    "name": "KAYA",
+    "gokturk": "𐰴𐰖𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kayahan.html",
+    "name": "KAYAHAN",
+    "gokturk": "𐰴𐰖𐰴𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kayi.html",
+    "name": "KAYI",
+    "gokturk": "𐰴𐰖𐰃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kayibey.html",
+    "name": "KAYIBEY",
+    "gokturk": "𐰴𐰖𐰃𐰋𐰘",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kayihan.html",
+    "name": "KAYIHAN",
+    "gokturk": "𐰴𐰖𐰃𐰴𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kazim.html",
+    "name": "KAZIM",
+    "gokturk": "𐰴𐰔𐰃𐰢",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kemal.html",
+    "name": "KEMAL",
+    "gokturk": "𐰚𐰢𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kenan.html",
+    "name": "KENAN",
+    "gokturk": "𐰚𐰤𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kerem.html",
+    "name": "KEREM",
+    "gokturk": "𐰚𐰼𐰢",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kerim.html",
+    "name": "KERİM",
+    "gokturk": "𐰚𐰼𐰃𐰢",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kezban.html",
+    "name": "KEZBAN",
+    "gokturk": "𐰚𐰔𐰉𐰣",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "kiraz.html",
+    "name": "KİRAZ",
+    "gokturk": "𐰚𐰃𐰺𐰔",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "koray.html",
+    "name": "KORAY",
+    "gokturk": "𐰸𐰆𐰺𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "korel.html",
+    "name": "KOREL",
+    "gokturk": "𐰸𐰆𐰺𐰠",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "korkmaz.html",
+    "name": "KORKMAZ",
+    "gokturk": "𐰴𐰆𐰺𐰴𐰢𐰔",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "koksal.html",
+    "name": "KÖKSAL",
+    "gokturk": "𐰚𐰜𐰽𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kubilay.html",
+    "name": "KUBİLAY",
+    "gokturk": "𐰸𐰆𐰋𐰃𐰠𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kudret.html",
+    "name": "KUDRET",
+    "gokturk": "𐰸𐰆𐰑𐰼𐱅",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kutal.html",
+    "name": "KUTAL",
+    "gokturk": "𐰸𐰆𐱃𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kutalmis.html",
+    "name": "KUTALMIŞ",
+    "gokturk": "𐰸𐰆𐱃𐰞𐰢𐰃𐱁",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kutay.html",
+    "name": "KUTAY",
+    "gokturk": "𐰸𐰆𐱃𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kuzey.html",
+    "name": "KUZEY",
+    "gokturk": "𐰸𐰆𐰔𐰘",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kubra.html",
+    "name": "KÜBRA",
+    "gokturk": "𐰚𐰇𐰋𐰺𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "kultigin.html",
+    "name": "KÜLTİĞİN",
+    "gokturk": "𐰚𐰇𐰠𐱅𐰃𐰏𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kursad.html",
+    "name": "KÜRŞAD",
+    "gokturk": "𐰚𐰇𐰼𐱁𐰑",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "kursat.html",
+    "name": "KÜRŞAT",
+    "gokturk": "𐰚𐰇𐰼𐱁𐱃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "lale.html",
+    "name": "LALE",
+    "gokturk": "𐰞𐰠𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "leman.html",
+    "name": "LEMAN",
+    "gokturk": "𐰠𐰢𐰣",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "leyla.html",
+    "name": "LEYLA",
+    "gokturk": "𐰠𐰘𐰞𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "mansur.html",
+    "name": "MANSUR",
+    "gokturk": "𐰢𐰣𐰽𐰆𐰺",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "masal.html",
+    "name": "MASAL",
+    "gokturk": "𐰢𐰽𐰞",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "maya.html",
+    "name": "MAYA",
+    "gokturk": "𐰢𐰖𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "mehmet.html",
+    "name": "MEHMET",
+    "gokturk": "𐰢𐰀𐰢𐱅",
+    "lists": [
+      "erkek"
+    ],
+    "h1": "Göktürkçe MEHMET - MEEMET",
+    "note": "Not: Göktürk alfabesinde H harfi yoktur, bunu ancak MEEMET olarak yazabiliyoruz."
+  },
+  {
+    "url": "melek.html",
+    "name": "MELEK",
+    "gokturk": "𐰢𐰠𐰚",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "melike.html",
+    "name": "MELİKE",
+    "gokturk": "𐰢𐰠𐰃𐰚𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "meltem.html",
+    "name": "MELTEM",
+    "gokturk": "𐰢𐰠𐱅𐰢",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "memis.html",
+    "name": "MEMİŞ",
+    "gokturk": "𐰢𐰢𐰃𐱁",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "menekse.html",
+    "name": "MENEKŞE",
+    "gokturk": "𐰢𐰤𐰚𐱁𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "meral.html",
+    "name": "MERAL",
+    "gokturk": "𐰢𐰼𐰞",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "merdan.html",
+    "name": "MERDAN",
+    "gokturk": "𐰢𐰼𐰑𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "mert.html",
+    "name": "MERT",
+    "gokturk": "𐰢𐰼𐱅",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "merter.html",
+    "name": "MERTER",
+    "gokturk": "𐰢𐰼𐱅𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "meryem.html",
+    "name": "MERYEM",
+    "gokturk": "𐰢𐰼𐰘𐰢",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "mestan.html",
+    "name": "MESTAN",
+    "gokturk": "𐰢𐰾𐱃𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "mesut.html",
+    "name": "MESUT",
+    "gokturk": "𐰢𐰽𐰆𐱃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "mete.html",
+    "name": "METE",
+    "gokturk": "𐰢𐱅𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "metebey.html",
+    "name": "METEBEY",
+    "gokturk": "𐰢𐱅𐰀𐰋𐰘",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "metehan.html",
+    "name": "METEHAN",
+    "gokturk": "𐰢𐱅𐰀𐰴𐰣",
+    "lists": [
+      "erkek"
+    ],
+    "h1": "Göktürkçe METEHAN - METEKAN"
+  },
+  {
+    "url": "metin.html",
+    "name": "METİN",
+    "gokturk": "𐰢𐱅𐰃𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "mine.html",
+    "name": "MİNE",
+    "gokturk": "𐰢𐰃𐰤𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "miray.html",
+    "name": "MİRAY",
+    "gokturk": "𐰢𐰃𐰼𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "murat.html",
+    "name": "MURAT",
+    "gokturk": "𐰢𐰆𐰺𐱃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "musa.html",
+    "name": "MUSA",
+    "gokturk": "𐰢𐰆𐰽𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "mustafa.html",
+    "name": "MUSTAFA",
+    "gokturk": "𐰢𐰆𐰽𐱃𐰀𐰯𐰀",
+    "lists": [
+      "erkek"
+    ],
+    "note": "Not: Göktürk alfabesinde F harfi yoktur, bu isim ancak \"Mustapa\" yazılabilir."
+  },
+  {
+    "url": "mustan.html",
+    "name": "MUSTAN",
+    "gokturk": "𐰢𐰆𐰽𐱃𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "mutlu.html",
+    "name": "MUTLU",
+    "gokturk": "𐰢𐰆𐱃𐰞𐰆",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "muge.html",
+    "name": "MÜGE",
+    "gokturk": "𐰢𐰇𐰏𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "mumtaz.html",
+    "name": "MÜMTAZ",
+    "gokturk": "𐰢𐰇𐰢𐱃𐰔",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "munir.html",
+    "name": "MÜNİR",
+    "gokturk": "𐰢𐰇𐰤𐰃𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "mursel.html",
+    "name": "MÜRSEL",
+    "gokturk": "𐰢𐰇𐰼𐰾𐰠",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "muslum.html",
+    "name": "MÜSLÜM",
+    "gokturk": "𐰢𐰇𐰾𐰠𐰇𐰢",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "muzeyyen.html",
+    "name": "MÜZEYYEN",
+    "gokturk": "𐰢𐰇𐰔𐰘𐰘𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nadir.html",
+    "name": "NADİR",
+    "gokturk": "𐰣𐰓𐰃𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "namik.html",
+    "name": "NAMIK",
+    "gokturk": "𐰣𐰢𐰶",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "naringul.html",
+    "name": "NARİNGÜL",
+    "gokturk": "𐰣𐰼𐰃𐰤𐰏𐰇𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nazan.html",
+    "name": "NAZAN",
+    "gokturk": "𐰣𐰔𐰣",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nazgul.html",
+    "name": "NAZGÜL",
+    "gokturk": "𐰣𐰔𐰏𐰇𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nazim.html",
+    "name": "NAZIM",
+    "gokturk": "𐰣𐰔𐰃𐰢",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "nazli.html",
+    "name": "NAZLI",
+    "gokturk": "𐰣𐰔𐰞𐰃",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nedim.html",
+    "name": "NEDİM",
+    "gokturk": "𐰤𐰓𐰃𐰢",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "nergis.html",
+    "name": "NERGİS",
+    "gokturk": "𐰤𐰼𐰏𐰃𐰾",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "neriman.html",
+    "name": "NERİMAN",
+    "gokturk": "𐰤𐰼𐰃𐰢𐰣",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nermin.html",
+    "name": "NERMİN",
+    "gokturk": "𐰤𐰼𐰢𐰃𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nesli.html",
+    "name": "NESLİ",
+    "gokturk": "𐰤𐰾𐰠𐰃",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nesrin.html",
+    "name": "NESRİN",
+    "gokturk": "𐰤𐰾𐰼𐰃𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nesat.html",
+    "name": "NEŞAT",
+    "gokturk": "𐰤𐱁𐱃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "nese.html",
+    "name": "NEŞE",
+    "gokturk": "𐰤𐱁𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "neset.html",
+    "name": "NEŞET",
+    "gokturk": "𐰤𐱁𐱅",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "nigar.html",
+    "name": "NİGAR",
+    "gokturk": "𐰤𐰃𐰏𐰺",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nil.html",
+    "name": "NİL",
+    "gokturk": "𐰤𐰃𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nilay.html",
+    "name": "NİLAY",
+    "gokturk": "𐰤𐰃𐰠𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nilcan.html",
+    "name": "NİLCAN",
+    "gokturk": "𐰤𐰃𐰠𐰲𐰣",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nilgun.html",
+    "name": "NİLGÜN",
+    "gokturk": "𐰤𐰃𐰠𐰏𐰇𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "niyazi.html",
+    "name": "NİYAZİ",
+    "gokturk": "𐰤𐰃𐰖𐰔𐰃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "numan.html",
+    "name": "NUMAN",
+    "gokturk": "𐰣𐰆𐰢𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "nur.html",
+    "name": "NUR",
+    "gokturk": "𐰣𐰆𐰺",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nuran.html",
+    "name": "NURAN",
+    "gokturk": "𐰣𐰆𐰺𐰣",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nuray.html",
+    "name": "NURAY",
+    "gokturk": "𐰣𐰆𐰺𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nurcan.html",
+    "name": "NURCAN",
+    "gokturk": "𐰣𐰆𐰺𐰲𐰣",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nurdan.html",
+    "name": "NURDAN",
+    "gokturk": "𐰣𐰆𐰺𐰑𐰣",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nurettin.html",
+    "name": "NURETTİN",
+    "gokturk": "𐰣𐰆𐰺𐱅𐱅𐰃𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "nurgul.html",
+    "name": "NURGÜL",
+    "gokturk": "𐰣𐰆𐰺𐰏𐰇𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nuri.html",
+    "name": "NURİ",
+    "gokturk": "𐰣𐰆𐰼𐰃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "nurlan.html",
+    "name": "NURLAN",
+    "gokturk": "𐰣𐰆𐰺𐰞𐰣",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nursel.html",
+    "name": "NURSEL",
+    "gokturk": "𐰣𐰆𐰺𐰾𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nursen.html",
+    "name": "NURSEN",
+    "gokturk": "𐰣𐰆𐰺𐰾𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nursun.html",
+    "name": "NURSUN",
+    "gokturk": "𐰣𐰆𐰺𐰽𐰆𐰣",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nurten.html",
+    "name": "NURTEN",
+    "gokturk": "𐰣𐰆𐰺𐱅𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "nusret.html",
+    "name": "NUSRET",
+    "gokturk": "𐰣𐰆𐰽𐰼𐱅",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ogun.html",
+    "name": "OGÜN",
+    "gokturk": "𐰆𐰏𐰇𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "oguz.html",
+    "name": "OĞUZ",
+    "gokturk": "𐰆𐰍𐰔",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "oguzbey.html",
+    "name": "OĞUZBEY",
+    "gokturk": "𐰆𐰍𐰔𐰋𐰘",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "oguzer.html",
+    "name": "OĞUZER",
+    "gokturk": "𐰆𐰍𐰔𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "oguzhan.html",
+    "name": "OĞUZHAN",
+    "gokturk": "𐰆𐰍𐰔𐰴𐰣",
+    "lists": [
+      "erkek"
+    ],
+    "title": "Göktürkçe OĞUZHAN - OĞUZKAN",
+    "h1": "Göktürkçe OĞUZHAN - OĞUZKAN",
+    "intro_name": "OĞUZHAN - OĞUZKAN",
+    "note": "Not: Orhun abidelerinde HAN, KAN olarak yazılıdır."
+  },
+  {
+    "url": "okan.html",
+    "name": "OKAN",
+    "gokturk": "𐰸𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "okanay.html",
+    "name": "OKANAY",
+    "gokturk": "𐰸𐰣𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "oktay.html",
+    "name": "OKTAY",
+    "gokturk": "𐰆𐰸𐱃𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "olcay.html",
+    "name": "OLCAY",
+    "gokturk": "𐰆𐰞𐰲𐰖",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "onur.html",
+    "name": "ONUR",
+    "gokturk": "𐰆𐰣𐰺",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "orhan.html",
+    "name": "ORHAN",
+    "gokturk": "𐰆𐰺𐰴𐰣",
+    "lists": [
+      "erkek"
+    ],
+    "title": "Göktürkçe ORHAN - ORKUN",
+    "h1": "Göktürkçe ORHAN - ORKUN",
+    "intro_name": "ORHAN - ORKUN",
+    "note": "ORHAN isminin aslı Göktürkçesi 'ORKUN'dur."
+  },
+  {
+    "url": "osman.html",
+    "name": "OSMAN",
+    "gokturk": "𐰆𐰽𐰢𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "oya.html",
+    "name": "OYA",
+    "gokturk": "𐰆𐰖𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "oylum.html",
+    "name": "OYLUM",
+    "gokturk": "𐰆𐰖𐰞𐰆𐰢",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "ozan.html",
+    "name": "OZAN",
+    "gokturk": "𐰆𐰔𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "okkes.html",
+    "name": "ÖKKEŞ",
+    "gokturk": "𐰜𐰚𐱁",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "omer.html",
+    "name": "ÖMER",
+    "gokturk": "𐰇𐰢𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "onder.html",
+    "name": "ÖNDER",
+    "gokturk": "𐰇𐰤𐰓𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "oner.html",
+    "name": "ÖNER",
+    "gokturk": "𐰇𐰤𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "oyku.html",
+    "name": "ÖYKÜ",
+    "gokturk": "𐰇𐰘𐰚𐰇",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "ozay.html",
+    "name": "ÖZAY",
+    "gokturk": "𐰇𐰔𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ozbay.html",
+    "name": "ÖZBAY",
+    "gokturk": "𐰇𐰔𐰉𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ozbey.html",
+    "name": "ÖZBEY",
+    "gokturk": "𐰇𐰔𐰋𐰘",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ozcan.html",
+    "name": "ÖZCAN",
+    "gokturk": "𐰇𐰔𐰲𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ozdemir.html",
+    "name": "ÖZDEMİR",
+    "gokturk": "𐰇𐰔𐰓𐰢𐰃𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ozden.html",
+    "name": "ÖZDEN",
+    "gokturk": "𐰇𐰔𐰓𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "ozdenay.html",
+    "name": "ÖZDENAY",
+    "gokturk": "𐰇𐰔𐰓𐰤𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "ozdogan.html",
+    "name": "ÖZDOĞAN",
+    "gokturk": "𐰇𐰔𐰑𐰆𐰍𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ozen.html",
+    "name": "ÖZEN",
+    "gokturk": "𐰇𐰔𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ozer.html",
+    "name": "ÖZER",
+    "gokturk": "𐰇𐰔𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ozge.html",
+    "name": "ÖZGE",
+    "gokturk": "𐰇𐰔𐰏𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "ozgul.html",
+    "name": "ÖZGÜL",
+    "gokturk": "𐰇𐰔𐰏𐰇𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "ozgur.html",
+    "name": "ÖZGÜR",
+    "gokturk": "𐰇𐰔𐰏𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ozkan.html",
+    "name": "ÖZKAN",
+    "gokturk": "𐰇𐰔𐰴𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ozkay.html",
+    "name": "ÖZKAY",
+    "gokturk": "𐰇𐰔𐰴𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ozlem.html",
+    "name": "ÖZLEM",
+    "gokturk": "𐰇𐰔𐰠𐰢",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "oznur.html",
+    "name": "ÖZNUR",
+    "gokturk": "𐰇𐰔𐰣𐰆𐰺",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "oztekin.html",
+    "name": "ÖZTEKİN",
+    "gokturk": "𐰇𐰔𐱅𐰚𐰃𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ozturk.html",
+    "name": "ÖZTÜRK",
+    "gokturk": "𐰇𐰔𐱅𐰇𐰼𐰜",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "pamuk.html",
+    "name": "PAMUK",
+    "gokturk": "𐰯𐰢𐰸",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "pars.html",
+    "name": "PARS",
+    "gokturk": "𐰯𐰺𐰽",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "peker.html",
+    "name": "PEKER",
+    "gokturk": "𐰯𐰚𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "pelin.html",
+    "name": "PELİN",
+    "gokturk": "𐰯𐰠𐰃𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "pelinay.html",
+    "name": "PELİNAY",
+    "gokturk": "𐰯𐰠𐰃𐰤𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "peri.html",
+    "name": "PERİ",
+    "gokturk": "𐰯𐰼𐰃",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "pinar.html",
+    "name": "PINAR",
+    "gokturk": "𐰯𐰃𐰣𐰺",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "polat.html",
+    "name": "POLAT",
+    "gokturk": "𐰯𐰆𐰞𐱃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "poyraz.html",
+    "name": "POYRAZ",
+    "gokturk": "𐰯𐰆𐰖𐰺𐰔",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ramazan.html",
+    "name": "RAMAZAN",
+    "gokturk": "𐰺𐰢𐰔𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "rasim.html",
+    "name": "RASİM",
+    "gokturk": "𐰺𐰾𐰃𐰢",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "rasit.html",
+    "name": "RAŞİT",
+    "gokturk": "𐰺𐱁𐰃𐱅",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "remzi.html",
+    "name": "REMZİ",
+    "gokturk": "𐰼𐰢𐰔𐰃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "resul.html",
+    "name": "RESUL",
+    "gokturk": "𐰼𐰾𐰆𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "resat.html",
+    "name": "REŞAT",
+    "gokturk": "𐰼𐱁𐱃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "riza.html",
+    "name": "RIZA",
+    "gokturk": "𐰺𐰃𐰔𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "rusen.html",
+    "name": "RUŞEN",
+    "gokturk": "𐰺𐰆𐱁𐰤",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "rustem.html",
+    "name": "RÜSTEM",
+    "gokturk": "𐰼𐰇𐰾𐱅𐰢",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ruya.html",
+    "name": "RÜYA",
+    "gokturk": "𐰼𐰇𐰖𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sabri.html",
+    "name": "SABRİ",
+    "gokturk": "𐰽𐰉𐰼𐰃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "sadik.html",
+    "name": "SADIK",
+    "gokturk": "𐰽𐰑𐰶",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "sakin.html",
+    "name": "SAKİN",
+    "gokturk": "𐰽𐰚𐰃𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "sakine.html",
+    "name": "SAKİNE",
+    "gokturk": "𐰽𐰚𐰃𐰤𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "salim.html",
+    "name": "SALİM",
+    "gokturk": "𐰽𐰠𐰃𐰢",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "saltuk.html",
+    "name": "SALTUK",
+    "gokturk": "𐰽𐰞𐱃𐰸",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "samet.html",
+    "name": "SAMET",
+    "gokturk": "𐰽𐰢𐱅",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "sancar.html",
+    "name": "SANCAR",
+    "gokturk": "𐰽𐰨𐰺",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "saner.html",
+    "name": "SANER",
+    "gokturk": "𐰽𐰣𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "sarper.html",
+    "name": "SARPER",
+    "gokturk": "𐰽𐰺𐰯𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "secil.html",
+    "name": "SEÇİL",
+    "gokturk": "𐰾𐰲𐰃𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "secilay.html",
+    "name": "SEÇİLAY",
+    "gokturk": "𐰾𐰲𐰃𐰠𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "seckin.html",
+    "name": "SEÇKİN",
+    "gokturk": "𐰾𐰲𐰚𐰃𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "seda.html",
+    "name": "SEDA",
+    "gokturk": "𐰾𐰑𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sedat.html",
+    "name": "SEDAT",
+    "gokturk": "𐰾𐰑𐱃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "seden.html",
+    "name": "SEDEN",
+    "gokturk": "𐰾𐰓𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "selcan.html",
+    "name": "SELCAN",
+    "gokturk": "𐰾𐰠𐰲𐰣",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "selcuk.html",
+    "name": "SELÇUK",
+    "gokturk": "𐰾𐰠𐰲𐰸",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "selda.html",
+    "name": "SELDA",
+    "gokturk": "𐰾𐰠𐰑𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "selen.html",
+    "name": "SELEN",
+    "gokturk": "𐰾𐰠𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "selim.html",
+    "name": "SELİM",
+    "gokturk": "𐰾𐰠𐰃𐰢",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "selin.html",
+    "name": "SELİN",
+    "gokturk": "𐰾𐰠𐰃𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "selinay.html",
+    "name": "SELİNAY",
+    "gokturk": "𐰾𐰠𐰃𐰤𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "selma.html",
+    "name": "SELMA",
+    "gokturk": "𐰾𐰞𐰢𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "selman.html",
+    "name": "SELMAN",
+    "gokturk": "𐰾𐰠𐰢𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "semra.html",
+    "name": "SEMRA",
+    "gokturk": "𐰾𐰢𐰺𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "senem.html",
+    "name": "SENEM",
+    "gokturk": "𐰾𐰤𐰢",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "serap.html",
+    "name": "SERAP",
+    "gokturk": "𐰾𐰺𐰯",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "seray.html",
+    "name": "SERAY",
+    "gokturk": "𐰾𐰼𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sercan.html",
+    "name": "SERCAN",
+    "gokturk": "𐰾𐰼𐰲𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "serdar.html",
+    "name": "SERDAR",
+    "gokturk": "𐰾𐰼𐰑𐰺",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "seren.html",
+    "name": "SEREN",
+    "gokturk": "𐰾𐰼𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "serenay.html",
+    "name": "SERENAY",
+    "gokturk": "𐰾𐰼𐰤𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "serkan.html",
+    "name": "SERKAN",
+    "gokturk": "𐰾𐰼𐰴𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "serpil.html",
+    "name": "SERPİL",
+    "gokturk": "𐰾𐰼𐰯𐰃𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sertac.html",
+    "name": "SERTAÇ",
+    "gokturk": "𐰾𐰼𐱃𐰲",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "sertap.html",
+    "name": "SERTAP",
+    "gokturk": "𐰾𐰼𐱃𐰯",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sertay.html",
+    "name": "SERTAY",
+    "gokturk": "𐰾𐰼𐱅𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "seval.html",
+    "name": "SEVAL",
+    "gokturk": "𐰾𐰋𐰞",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sevcan.html",
+    "name": "SEVCAN",
+    "gokturk": "𐰾𐰋𐰲𐰣",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sevda.html",
+    "name": "SEVDA",
+    "gokturk": "𐰾𐰋𐰑𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sevgi.html",
+    "name": "SEVGİ",
+    "gokturk": "𐰾𐰋𐰏𐰃",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sevil.html",
+    "name": "SEVİL",
+    "gokturk": "𐰾𐰋𐰃𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sevilay.html",
+    "name": "SEVİLAY",
+    "gokturk": "𐰾𐰋𐰃𐰠𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sevim.html",
+    "name": "SEVİM",
+    "gokturk": "𐰾𐰋𐰃𐰢",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sevin.html",
+    "name": "SEVİN",
+    "gokturk": "𐰾𐰋𐰃𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sevinc.html",
+    "name": "SEVİNÇ",
+    "gokturk": "𐰾𐰋𐰃𐰨",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sevtap.html",
+    "name": "SEVTAP",
+    "gokturk": "𐰾𐰋𐱃𐰯",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sezen.html",
+    "name": "SEZEN",
+    "gokturk": "𐰾𐰔𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sezenay.html",
+    "name": "SEZENAY",
+    "gokturk": "𐰾𐰔𐰤𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sezer.html",
+    "name": "SEZER",
+    "gokturk": "𐰾𐰔𐰼",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "sezgi.html",
+    "name": "SEZGİ",
+    "gokturk": "𐰾𐰔𐰏𐰃",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sezgin.html",
+    "name": "SEZGİN",
+    "gokturk": "𐰾𐰔𐰏𐰃𐰤",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "sila.html",
+    "name": "SILA",
+    "gokturk": "𐰽𐰃𐰞𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sirma.html",
+    "name": "SIRMA",
+    "gokturk": "𐰽𐰃𐰺𐰢𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sibel.html",
+    "name": "SİBEL",
+    "gokturk": "𐰾𐰃𐰋𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "simay.html",
+    "name": "SİMAY",
+    "gokturk": "𐰾𐰃𐰢𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "simge.html",
+    "name": "SİMGE",
+    "gokturk": "𐰾𐰃𐰢𐰏𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sinan.html",
+    "name": "SİNAN",
+    "gokturk": "𐰾𐰃𐰤𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "sinem.html",
+    "name": "SİNEM",
+    "gokturk": "𐰾𐰃𐰤𐰢",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sonay.html",
+    "name": "SONAY",
+    "gokturk": "𐰽𐰆𐰣𐰖",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "soner.html",
+    "name": "SONER",
+    "gokturk": "𐰽𐰆𐰣𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "songul.html",
+    "name": "SONGÜL",
+    "gokturk": "𐰽𐰆𐰣𐰏𐰇𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "suat.html",
+    "name": "SUAT",
+    "gokturk": "𐰽𐰆𐰀𐱃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "sude.html",
+    "name": "SUDE",
+    "gokturk": "𐰽𐰆𐰓𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sultan.html",
+    "name": "SULTAN",
+    "gokturk": "𐰽𐰆𐰞𐱃𐰣",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "suna.html",
+    "name": "SUNA",
+    "gokturk": "𐰽𐰆𐰣𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sunay.html",
+    "name": "SUNAY",
+    "gokturk": "𐰽𐰆𐰣𐰖",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "sungur.html",
+    "name": "SUNGUR",
+    "gokturk": "𐰽𐰆𐰭𐰍𐰆𐰺",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "suleyman.html",
+    "name": "SÜLEYMAN",
+    "gokturk": "𐰾𐰇𐰠𐰘𐰢𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "sumbul.html",
+    "name": "SÜMBÜL",
+    "gokturk": "𐰾𐰇𐰢𐰋𐰇𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sumer.html",
+    "name": "SÜMER",
+    "gokturk": "𐰾𐰇𐰢𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "saban.html",
+    "name": "ŞABAN",
+    "gokturk": "𐱁𐰉𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "sakir.html",
+    "name": "ŞAKİR",
+    "gokturk": "𐱁𐰚𐰃𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "sebnem.html",
+    "name": "ŞEBNEM",
+    "gokturk": "𐱁𐰋𐰤𐰢",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "senay.html",
+    "name": "ŞENAY",
+    "gokturk": "𐱁𐰤𐰖",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "senel.html",
+    "name": "ŞENEL",
+    "gokturk": "𐱁𐰤𐰠",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "sener.html",
+    "name": "ŞENER",
+    "gokturk": "𐱁𐰤𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "sengul.html",
+    "name": "ŞENGÜL",
+    "gokturk": "𐱁𐰤𐰏𐰇𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "senol.html",
+    "name": "ŞENOL",
+    "gokturk": "𐱁𐰤𐰆𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "seyda.html",
+    "name": "ŞEYDA",
+    "gokturk": "𐱁𐰘𐰑𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "seyma.html",
+    "name": "ŞEYMA",
+    "gokturk": "𐱁𐰘𐰢𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sirin.html",
+    "name": "ŞİRİN",
+    "gokturk": "𐱁𐰃𐰼𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sule.html",
+    "name": "ŞULE",
+    "gokturk": "𐱁𐰆𐰠𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sukran.html",
+    "name": "ŞÜKRAN",
+    "gokturk": "𐱁𐰜𐰼𐰣",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "sukru.html",
+    "name": "ŞÜKRÜ",
+    "gokturk": "𐱁𐰜𐰼𐰇",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "tamer.html",
+    "name": "TAMER",
+    "gokturk": "𐱃𐰢𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "tanay.html",
+    "name": "TANAY",
+    "gokturk": "𐱃𐰣𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "taner.html",
+    "name": "TANER",
+    "gokturk": "𐱃𐰣𐰼",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "tansel.html",
+    "name": "TANSEL",
+    "gokturk": "𐱃𐰣𐰾𐰠",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "tansu.html",
+    "name": "TANSU",
+    "gokturk": "𐱃𐰣𐰽𐰆",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "tarik.html",
+    "name": "TARIK",
+    "gokturk": "𐱃𐰺𐰶",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "tarkan.html",
+    "name": "TARKAN",
+    "gokturk": "𐱃𐰺𐰴𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "taskin.html",
+    "name": "TAŞKIN",
+    "gokturk": "𐱃𐱁𐰴𐰃𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "taylan.html",
+    "name": "TAYLAN",
+    "gokturk": "𐱃𐰖𐰞𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "tayyip.html",
+    "name": "TAYYİP",
+    "gokturk": "𐱃𐰖𐰘𐰃𐰯",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "tekin.html",
+    "name": "TEKİN",
+    "gokturk": "𐱅𐰚𐰃𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "temel.html",
+    "name": "TEMEL",
+    "gokturk": "𐱅𐰢𐰠",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "teoman.html",
+    "name": "TEOMAN",
+    "gokturk": "𐱅𐰀𐰆𐰢𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "timucin.html",
+    "name": "TİMUÇİN",
+    "gokturk": "𐱅𐰃𐰢𐰆𐰲𐰃𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "timur.html",
+    "name": "TİMUR",
+    "gokturk": "𐱅𐰃𐰢𐰆𐰺",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "tolga.html",
+    "name": "TOLGA",
+    "gokturk": "𐱃𐰆𐰞𐰍𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "tomris.html",
+    "name": "TOMRİS",
+    "gokturk": "𐱃𐰆𐰢𐰼𐰃𐰾",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "tonga.html",
+    "name": "TONGA",
+    "gokturk": "𐱃𐰆𐰭𐰍𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "tonguc.html",
+    "name": "TONGUÇ",
+    "gokturk": "𐱃𐰆𐰭𐰍𐰆𐰲",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "tonyukuk.html",
+    "name": "TONYUKUK",
+    "gokturk": "𐱃𐰆𐰪𐰸𐰸",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "toros.html",
+    "name": "TOROS",
+    "gokturk": "𐱃𐰆𐰺𐰽",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "toygun.html",
+    "name": "TOYGUN",
+    "gokturk": "𐱃𐰆𐰖𐰍𐰆𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "tore.html",
+    "name": "TÖRE",
+    "gokturk": "𐱅𐰇𐰼𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "tugce.html",
+    "name": "TUĞÇE",
+    "gokturk": "𐱃𐰆𐰍𐰲𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "tugrul.html",
+    "name": "TUĞRUL",
+    "gokturk": "𐱃𐰆𐰍𐰺𐰆𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "tuna.html",
+    "name": "TUNA",
+    "gokturk": "𐱃𐰆𐰣𐰀",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "tunahan.html",
+    "name": "TUNAHAN",
+    "gokturk": "𐱃𐰆𐰣𐰀𐰴𐰣",
+    "lists": [
+      "erkek"
+    ],
+    "h1": "Göktürkçe TUNAHAN - TUNAKAN"
+  },
+  {
+    "url": "tunay.html",
+    "name": "TUNAY",
+    "gokturk": "𐱃𐰆𐰣𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "tunc.html",
+    "name": "TUNÇ",
+    "gokturk": "𐱃𐰆𐰨",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "tuncay.html",
+    "name": "TUNÇAY",
+    "gokturk": "𐱃𐰆𐰨𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "tunga.html",
+    "name": "TUNGA",
+    "gokturk": "𐱃𐰆𐰭𐰍𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "tural.html",
+    "name": "TURAL",
+    "gokturk": "𐱃𐰆𐰺𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "turan.html",
+    "name": "TURAN",
+    "gokturk": "𐱃𐰆𐰺𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "turgay.html",
+    "name": "TURGAY",
+    "gokturk": "𐱃𐰆𐰺𐰍𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "turgut.html",
+    "name": "TURGUT",
+    "gokturk": "𐱃𐰆𐰺𐰍𐰆𐱃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "turhan.html",
+    "name": "TURHAN",
+    "gokturk": "𐱃𐰆𐰺𐰴𐰣",
+    "lists": [
+      "erkek"
+    ],
+    "h1": "Göktürkçe TURHAN - TURKAN"
+  },
+  {
+    "url": "tutku.html",
+    "name": "TUTKU",
+    "gokturk": "𐱃𐰆𐱃𐰴𐰆",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "tulay.html",
+    "name": "TÜLAY",
+    "gokturk": "𐱅𐰇𐰠𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "tulin.html",
+    "name": "TÜLİN",
+    "gokturk": "𐱅𐰇𐰠𐰃𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "turk.html",
+    "name": "TÜRK",
+    "gokturk": "𐱅𐰇𐰼𐰜",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "turkan.html",
+    "name": "TÜRKAN",
+    "gokturk": "𐱅𐰇𐰼𐰜𐰣",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "turkay.html",
+    "name": "TÜRKAY",
+    "gokturk": "𐱅𐰇𐰼𐰜𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "turkes.html",
+    "name": "TÜRKEŞ",
+    "gokturk": "𐱅𐰇𐰼𐰜𐱁",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "turkmen.html",
+    "name": "TÜRKMEN",
+    "gokturk": "𐱅𐰇𐰼𐰜𐰢𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ugur.html",
+    "name": "UĞUR",
+    "gokturk": "𐰆𐰍𐰺",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "uguray.html",
+    "name": "UĞURAY",
+    "gokturk": "𐰆𐰍𐰺𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ulubey.html",
+    "name": "ULUBEY",
+    "gokturk": "𐰆𐰞𐰆𐰋𐰘",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "umay.html",
+    "name": "UMAY",
+    "gokturk": "𐰆𐰢𐰖",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "umut.html",
+    "name": "UMUT",
+    "gokturk": "𐰆𐰢𐱃",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "ural.html",
+    "name": "URAL",
+    "gokturk": "𐰆𐰺𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "uras.html",
+    "name": "URAS",
+    "gokturk": "𐰆𐰺𐰽",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "uygur.html",
+    "name": "UYGUR",
+    "gokturk": "𐰆𐰖𐰍𐰆𐰺",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "ulgen.html",
+    "name": "ÜLGEN",
+    "gokturk": "𐰇𐰠𐰏𐰤",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "ulker.html",
+    "name": "ÜLKER",
+    "gokturk": "𐰇𐰠𐰚𐰼",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "ulku.html",
+    "name": "ÜLKÜ",
+    "gokturk": "𐰇𐰠𐰚𐰇",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "umit.html",
+    "name": "ÜMİT",
+    "gokturk": "𐰇𐰢𐰃𐱅",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "ummu.html",
+    "name": "ÜMMÜ",
+    "gokturk": "𐰇𐰢𐰢𐰇",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "umran.html",
+    "name": "ÜMRAN",
+    "gokturk": "𐰇𐰢𐰺𐰣",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "unal.html",
+    "name": "ÜNAL",
+    "gokturk": "𐰇𐰤𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "unsal.html",
+    "name": "ÜNSAL",
+    "gokturk": "𐰇𐰤𐰽𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "yadigar.html",
+    "name": "YADİGAR",
+    "gokturk": "𐰖𐰓𐰃𐰍𐰺",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "yagiz.html",
+    "name": "YAĞIZ",
+    "gokturk": "𐰖𐰍𐰃𐰔",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "yagmur.html",
+    "name": "YAĞMUR",
+    "gokturk": "𐰖𐰍𐰢𐰆𐰺",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "yakup.html",
+    "name": "YAKUP",
+    "gokturk": "𐰖𐰴𐰆𐰯",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "yalcin.html",
+    "name": "YALÇIN",
+    "gokturk": "𐰖𐰞𐰲𐰃𐰣",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "yaman.html",
+    "name": "YAMAN",
+    "gokturk": "𐰖𐰢𐰣",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "yanal.html",
+    "name": "YANAL",
+    "gokturk": "𐰖𐰣𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "yaprak.html",
+    "name": "YAPRAK",
+    "gokturk": "𐰖𐰯𐰺𐰴",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "yaren.html",
+    "name": "YAREN",
+    "gokturk": "𐰖𐰺𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "yasemin.html",
+    "name": "YASEMİN",
+    "gokturk": "𐰖𐰾𐰢𐰃𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "yasin.html",
+    "name": "YASİN",
+    "gokturk": "𐰖𐰾𐰃𐰤",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "yasar.html",
+    "name": "YAŞAR",
+    "gokturk": "𐰖𐱁𐰺",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "yavuz.html",
+    "name": "YAVUZ",
+    "gokturk": "𐰖𐰉𐰃𐰔 - 𐰖𐰉𐰆𐰔",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "yazgul.html",
+    "name": "YAZGÜL",
+    "gokturk": "𐰖𐰔𐰏𐰇𐰠",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "yazgulu.html",
+    "name": "YAZGÜLÜ",
+    "gokturk": "𐰖𐰔𐰏𐰇𐰠𐰇",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "yekta.html",
+    "name": "YEKTA",
+    "gokturk": "𐰘𐰚𐱃𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "yelda.html",
+    "name": "YELDA",
+    "gokturk": "𐰘𐰠𐰑𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "yeliz.html",
+    "name": "YELİZ",
+    "gokturk": "𐰘𐰠𐰃𐰔",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "yenal.html",
+    "name": "YENAL",
+    "gokturk": "𐰘𐰤𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "yesim.html",
+    "name": "YEŞİM",
+    "gokturk": "𐰘𐱁𐰃𐰢",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "yeter.html",
+    "name": "YETER",
+    "gokturk": "𐰘𐱅𐰼",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "yildiray.html",
+    "name": "YILDIRAY",
+    "gokturk": "𐰖𐰃𐰡𐰃𐰺𐰖",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "yildirim.html",
+    "name": "YILDIRIM",
+    "gokturk": "𐰖𐰃𐰡𐰺𐰢",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "yildiz.html",
+    "name": "YILDIZ",
+    "gokturk": "𐰖𐰃𐰡𐰃𐰔",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "yilmaz.html",
+    "name": "YILMAZ",
+    "gokturk": "𐰖𐰃𐰞𐰢𐰔",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "yigit.html",
+    "name": "YİĞİT",
+    "gokturk": "𐰘𐰃𐰏𐱅",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "yonca.html",
+    "name": "YONCA",
+    "gokturk": "𐰖𐰆𐰣𐰲𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "yoruk.html",
+    "name": "YÖRÜK",
+    "gokturk": "𐰘𐰇𐰼𐰜",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "yula.html",
+    "name": "YULA",
+    "gokturk": "𐰖𐰆𐰞𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "yunus.html",
+    "name": "YUNUS",
+    "gokturk": "𐰖𐰆𐰣𐰽",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "yurdakul.html",
+    "name": "YURDAKUL",
+    "gokturk": "𐰖𐰆𐰺𐰑𐰀𐰴𐰆𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "yurdal.html",
+    "name": "YURDAL",
+    "gokturk": "𐰖𐰆𐰺𐰑𐰞",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "yucel.html",
+    "name": "YÜCEL",
+    "gokturk": "𐰘𐰇𐰲𐰠",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "yuksel.html",
+    "name": "YÜKSEL",
+    "gokturk": "𐰘𐰜𐰾𐰠",
+    "lists": [
+      "erkek",
+      "kiz"
+    ]
+  },
+  {
+    "url": "zeki.html",
+    "name": "ZEKİ",
+    "gokturk": "𐰔𐰚𐰃",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "zere.html",
+    "name": "ZERE",
+    "gokturk": "𐰔𐰼𐰀",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "zeren.html",
+    "name": "ZEREN",
+    "gokturk": "𐰔𐰼𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "zerrin.html",
+    "name": "ZERRİN",
+    "gokturk": "𐰔𐰼𐰼𐰃𐰤",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "zeynel.html",
+    "name": "ZEYNEL",
+    "gokturk": "𐰔𐰘𐰤𐰠",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "zeynep.html",
+    "name": "ZEYNEP",
+    "gokturk": "𐰔𐰘𐰤𐰯",
+    "lists": [
+      "kiz"
+    ]
+  },
+  {
+    "url": "ziya.html",
+    "name": "ZİYA",
+    "gokturk": "𐰔𐰃𐰖𐰀",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "zorlu.html",
+    "name": "ZORLU",
+    "gokturk": "𐰔𐰆𐰺𐰞𐰆",
+    "lists": [
+      "erkek"
+    ]
+  },
+  {
+    "url": "zubeyde.html",
+    "name": "ZÜBEYDE",
+    "gokturk": "𐰔𐰇𐰋𐰀𐰘𐰓𐰀",
+    "lists": [
+      "kiz"
+    ]
+  }
+]
