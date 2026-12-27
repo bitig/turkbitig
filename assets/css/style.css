@@ -1,7 +1,3 @@
-html * {
-  max-height: 999999px;
-}
-
 body {
   margin: 0;
   color: #000;
@@ -158,7 +154,6 @@ input[type="color"] {
 
 img {
   max-width: 100%;
-  filter: none;
 }
 
 code {
@@ -436,10 +431,6 @@ red {
   color: #333;
 }
 
-.path a.parent {
-  font-weight: bold;
-}
-
 .nav {
   white-space: nowrap;
 }
@@ -456,42 +447,9 @@ red {
   text-decoration: none;
 }
 
-.ar {
-  text-align: right;
-  width: 46%;
-  font-size: 110%;
-  font-family: 'kuran', serif;
-  line-height: 2;
-}
-
 .tur {
   width: 50%;
   font-size: 95%;
-}
-
-.lat {
-  font-size: 90%;
-}
-
-.nr {
-  width: 2%;
-  font-size: 80%;
-}
-
-.kuran td {
-  border: 1px solid #BBB;
-  padding: 3px;
-}
-
-.audio {
-  width: 100%;
-}
-
-@font-face {
-  font-family: 'kuran';
-  src: url('/assets/fonts/kuranfont.ttf');
-  font-weight: 400;
-  font-style: normal;
 }
 
 @media only screen and (min-width: 600px) {
@@ -517,11 +475,6 @@ red {
     font-size: 72px;
     height: 530px;
   }
-}
-
-green {
-  font-weight: bold;
-  color: #070;
 }
 
 .redback {
@@ -552,10 +505,6 @@ a:active {
   filter: brightness(106%);
   text-decoration: none;
   color: #039;
-}
-
-.invert {
-  filter: none;
 }
 
 .kalin {
@@ -735,11 +684,6 @@ a:active {
 }
 
 @font-face {
-  font-family: 'yaksik';
-  src: url('/assets/fonts/yaksikalin.woff2') format('woff2');
-}
-
-@font-face {
   font-family: 'uygur';
   src: url('/assets/fonts/uygur.woff2') format('woff2');
 }
@@ -752,11 +696,6 @@ a:active {
 @font-face {
   font-family: 'tungatigin';
   src: url('/assets/fonts/tungatigin.woff2') format('woff2');
-}
-
-@font-face {
-  font-family: 'tungatigink';
-  src: url('/assets/fonts/tungatiginkalin.woff2') format('woff2');
 }
 
 @font-face {
@@ -787,11 +726,6 @@ a:active {
 @font-face {
   font-family: 'damga';
   src: url('/assets/fonts/damga.woff2') format('woff2');
-}
-
-@font-face {
-  font-family: 'damgagenis';
-  src: url('/assets/fonts/damgagenis.woff2') format('woff2');
 }
 
 @font-face {
@@ -942,8 +876,7 @@ html[data-theme="dark"] th {
   color: #f1f3f5;
 }
 
-html[data-theme="dark"] .table2 td,
-html[data-theme="dark"] .kuran td {
+html[data-theme="dark"] .table2 td {
   border-color: #363e4a;
 }
 
@@ -959,10 +892,6 @@ html[data-theme="dark"] .mt {
 
 html[data-theme="dark"] red {
   color: #ff6b6b;
-}
-
-html[data-theme="dark"] green {
-  color: #69db7c;
 }
 
 html[data-theme="dark"] .mu {
