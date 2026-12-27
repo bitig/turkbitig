@@ -39,9 +39,14 @@
     return arr;
   }
 
+  function isDarkTheme() {
+    return document.documentElement.getAttribute("data-theme") === "dark";
+  }
+
   // tabs at the top
   function drawHorizontalTabs(ctx, canvasWidth, numberOfTabs) {
     const tabWidth = canvasWidth / numberOfTabs;
+    const dark = isDarkTheme();
     const tabs = [
       { label: 'Yazı', property: 'fontColor' },
       { label: 'Arka', property: 'bgColor' },
@@ -54,10 +59,14 @@
       const x = i * tabWidth;
       const y = 0;
       const isActive = (currentProperty === tabs[i].property);
-      ctx.fillStyle = isActive ? "#fff" : "#ddd";
+      if (dark) {
+        ctx.fillStyle = isActive ? "#323944" : "#1b1f24";
+      } else {
+        ctx.fillStyle = isActive ? "#fff" : "#ddd";
+      }
       ctx.fillRect(x, y, tabWidth, tabBarHeight);
       if (i === 1) {
-        ctx.strokeStyle = "#333";
+        ctx.strokeStyle = dark ? "#555e6b" : "#333";
         ctx.lineWidth = 1;
         ctx.beginPath();
         ctx.moveTo(x, y);
@@ -66,7 +75,11 @@
         ctx.lineTo(x + tabWidth, y + tabBarHeight);
         ctx.stroke();
       }
-      ctx.fillStyle = "#000";
+      if (dark) {
+        ctx.fillStyle = isActive ? "#f1f3f5" : "#aeb6c2";
+      } else {
+        ctx.fillStyle = "#000";
+      }
       ctx.fillText(tabs[i].label, x + tabWidth / 2, y + tabBarHeight / 2);
     }
   }
@@ -289,6 +302,13 @@
     document.addEventListener("touchend", stopPicking);
     document.addEventListener("touchcancel", stopPicking);
     window.addEventListener("resize", resizeCanvas);
+    if (typeof MutationObserver !== "undefined") {
+      const observer = new MutationObserver(redrawFullCanvas);
+      observer.observe(document.documentElement, {
+        attributes: true,
+        attributeFilter: ["data-theme"]
+      });
+    }
     resizeCanvas();
   }
 
@@ -296,8 +316,7 @@
     const ct = document.getElementById("gokturk");
     if (!ct) return;
     if (fontColor) {
-      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
-      ct.style.color = fontColor === "transparent" ? (isDark ? "#e4e6eb" : "#000") : fontColor;
+      ct.style.color = fontColor === "transparent" ? (isDarkTheme() ? "#e4e6eb" : "#000") : fontColor;
     }
     if (bgColor) {
       ct.style.background = bgColor === "transparent" ? "transparent" : bgColor;
