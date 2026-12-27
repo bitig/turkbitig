@@ -1,52 +1,70 @@
-// Get the theme buttons
-const lightThemeButton = document.querySelector('#light-theme');
-const grayThemeButton = document.querySelector('#gray-theme');
-const darkThemeButton = document.querySelector('#dark-theme');
+// Copyright (C) turkbitig.com. All Rights Reserved.
 
-// Get the <link> element for the stylesheet
-const styleSheet = document.querySelector('#theme-style');
+(() => {
+  const STORAGE_KEY = 'themePreference';
+  const VALID_THEMES = { light: true, dark: true };
 
-// Store the current theme preference in a variable
-let currentTheme = localStorage.getItem('themePreference');
+  function readStoredTheme() {
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (saved && VALID_THEMES[saved]) return saved;
+    } catch (_) {
+      // ignore storage errors
+    }
+    return 'light';
+  }
 
-// Check if a theme preference is stored in local storage
-if (!currentTheme) {
-  // Set the default theme preference
-  currentTheme = 'gray';
-}
+  function saveTheme(theme) {
+    try {
+      localStorage.setItem(STORAGE_KEY, theme);
+    } catch (_) {
+      // ignore storage errors
+    }
+  }
 
-// Apply the initial theme preference
-setTheme(currentTheme);
+  function updateButtons(theme) {
+    const lightBtn = document.getElementById('light-theme');
+    const darkBtn = document.getElementById('dark-theme');
+    if (lightBtn) {
+      const isLight = theme === 'light';
+      lightBtn.classList.toggle('active', isLight);
+      lightBtn.setAttribute('aria-pressed', String(isLight));
+    }
+    if (darkBtn) {
+      const isDark = theme === 'dark';
+      darkBtn.classList.toggle('active', isDark);
+      darkBtn.setAttribute('aria-pressed', String(isDark));
+    }
+  }
 
-// Reset theme every 24 hours (86400000 milliseconds)
-setInterval(() => {
-  setTheme('gray'); // Reset to default theme
-}, 864000000); 
+  function applyTheme(theme, persist) {
+    const normalized = VALID_THEMES[theme] ? theme : 'light';
+    if (normalized === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    } else {
+      document.documentElement.removeAttribute('data-theme');
+    }
+    if (persist) {
+      saveTheme(normalized);
+    }
+    updateButtons(normalized);
+  }
 
-// Add click event listeners to the theme buttons
-lightThemeButton.addEventListener('click', () => {
-  setTheme('light');
-});
+  // Apply immediately to avoid flash of wrong theme
+  const initialTheme = readStoredTheme();
+  applyTheme(initialTheme, false);
 
-grayThemeButton.addEventListener('click', () => {
-  setTheme('gray');
-});
+  document.addEventListener('DOMContentLoaded', () => {
+    const lightBtn = document.getElementById('light-theme');
+    const darkBtn = document.getElementById('dark-theme');
 
-darkThemeButton.addEventListener('click', () => {
-  setTheme('dark');
-});
+    updateButtons(readStoredTheme());
 
-// Function to set the theme
-function setTheme(theme) {
-  // Get the base URL of the current page
-  const baseUrl = window.location.origin + window.location.pathname;
-
-  // Update the stylesheet href based on the theme
-  styleSheet.setAttribute('href', `/css/${theme}.css`);
-
-  // Update the current theme
-  currentTheme = theme;
-
-  // Store the theme preference in local storage
-  localStorage.setItem('themePreference', theme);
-}
+    if (lightBtn) {
+      lightBtn.addEventListener('click', () => applyTheme('light', true));
+    }
+    if (darkBtn) {
+      darkBtn.addEventListener('click', () => applyTheme('dark', true));
+    }
+  });
+})();

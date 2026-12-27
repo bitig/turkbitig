@@ -77,7 +77,7 @@ input[type="color"] {
 
 .uuu {
   font-family: tbldamga2;
-  background-color: transparent;
+  background-color: #FFF;
   resize: vertical;
   line-height: 1;
   border: 2px solid #999;
@@ -97,7 +97,7 @@ input[type="color"] {
 .uu {
   resize: vertical;
   color: #333;
-  background-color: #FCFCFC;
+  background-color: #FFF;
   line-height: 1;
   border: 2px solid #999;
   direction: rtl;
@@ -115,7 +115,7 @@ input[type="color"] {
 }
 
 .uuuu {
-  background-color: transparent;
+  background-color: #FFF;
   resize: vertical;
   line-height: 1;
   border: 2px solid #999;
@@ -802,4 +802,239 @@ a:active {
 @font-face {
   font-family: 'baskurt';
   src: url('/assets/fonts/baskurt.woff2') format('woff2');
+}
+
+/* Theme buttons */
+html {
+  color-scheme: light;
+}
+
+.theme-button.active {
+  background-color: #039;
+  color: #fff;
+  border-color: #039;
+}
+
+/* Dark theme (Kara) */
+html[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] body {
+  background-color: #121417;
+  color: #e4e6eb;
+}
+
+html[data-theme="dark"] .content {
+  background-color: #1b1f24;
+  border-top-color: #2b313a;
+}
+
+html[data-theme="dark"] .sitenav {
+  background-color: #161a1ff5;
+  border-bottom-color: #3a414c;
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.55);
+}
+
+html[data-theme="dark"] .logo {
+  filter: invert(1) hue-rotate(180deg) brightness(1.08);
+}
+
+html[data-theme="dark"] .menulink {
+  border-color: #555e6b;
+  color: #e4e6eb;
+}
+
+html[data-theme="dark"] .footer {
+  background-color: #161a1f;
+  border-top-color: #2e343e;
+  color: #c8cdd5;
+}
+
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] h3 {
+  background: linear-gradient(to right, #282e36, #1b1f24);
+  color: #f1f3f5;
+}
+
+html[data-theme="dark"] hr {
+  background: linear-gradient(to right, #3c4450, #1b1f24);
+}
+
+html[data-theme="dark"] a:link,
+html[data-theme="dark"] a:visited,
+html[data-theme="dark"] a:active {
+  color: #7ab8ff;
+}
+
+html[data-theme="dark"] a:hover {
+  color: #ff8e8e;
+}
+
+html[data-theme="dark"] .path {
+  background: linear-gradient(to right, #242a32, #1b1f24);
+}
+
+html[data-theme="dark"] .path a {
+  color: #c8cdd5;
+}
+
+html[data-theme="dark"] .nav a.this {
+  border-color: #6b7685;
+}
+
+html[data-theme="dark"] button {
+  background-color: #2a3038;
+  color: #e4e6eb;
+  border-color: #4f5866;
+  box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.45);
+}
+
+html[data-theme="dark"] button:active {
+  box-shadow: 1px 1px 1px #000 inset;
+}
+
+html[data-theme="dark"] .theme-button.active {
+  background-color: #4a90e2;
+  color: #fff;
+  border-color: #4a90e2;
+}
+
+html[data-theme="dark"] input,
+html[data-theme="dark"] textarea,
+html[data-theme="dark"] select,
+html[data-theme="dark"] #latin,
+html[data-theme="dark"] #fontPicker,
+html[data-theme="dark"] #gokturk {
+  background-color: #22272e;
+  color: #e4e6eb;
+  border-color: #4b5462;
+}
+
+html[data-theme="dark"] .uu,
+html[data-theme="dark"] .uuu,
+html[data-theme="dark"] .uuuu {
+  border-color: #4b5462;
+}
+
+html[data-theme="dark"] a[style*="color:#070"] {
+  color: #69db7c !important;
+}
+
+html[data-theme="dark"] h1 span[style*="background-color:#eee"] {
+  background-color: #323944 !important;
+  color: #e4e6eb;
+}
+
+html[data-theme="dark"] .tbs {
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(27, 31, 36, 0) 0%,
+      rgba(27, 31, 36, 1) 100%
+    ),
+    url('/assets/image/transp.png');
+}
+
+html[data-theme="dark"] th {
+  background-color: #252b33;
+  color: #f1f3f5;
+}
+
+html[data-theme="dark"] .table2 td,
+html[data-theme="dark"] .kuran td {
+  border-color: #363e4a;
+}
+
+html[data-theme="dark"] .trans {
+  border-bottom-color: #3d4552;
+}
+
+html[data-theme="dark"] code,
+html[data-theme="dark"] .d,
+html[data-theme="dark"] .mt {
+  color: #ff8a80;
+}
+
+html[data-theme="dark"] red {
+  color: #ff6b6b;
+}
+
+html[data-theme="dark"] green {
+  color: #69db7c;
+}
+
+html[data-theme="dark"] .mu {
+  background-color: #252b33;
+  color: #f1f3f5;
+}
+
+html[data-theme="dark"] .irk {
+  background: #252b33;
+  border-color: #3d4552;
+  color: #f1f3f5;
+}
+
+html[data-theme="dark"] .iblat {
+  border-bottom-color: #303742;
+}
+
+html[data-theme="dark"] .tamga {
+  border-color: #5b6573;
+}
+
+html[data-theme="dark"] #isim {
+  background-color: #22272e;
+  color: #f1f3f5;
+  border-color: #444d5a;
+}
+
+html[data-theme="dark"] .hover-highlight {
+  background-color: #5a4e10;
+  color: #fff;
+}
+
+html[data-theme="dark"] .clicked-highlight,
+html[data-theme="dark"] .hover-highlight.clicked-highlight {
+  background-color: #7c6400;
+  color: #fff;
+}
+
+html[data-theme="dark"] .redback {
+  background-color: #5c2626;
+}
+
+html[data-theme="dark"] .yellowback {
+  background-color: #5e4b14;
+}
+
+html[data-theme="dark"] .blueback {
+  background-color: #1d445c;
+}
+
+html[data-theme="dark"] .kalin {
+  background: #1f354d;
+}
+
+html[data-theme="dark"] .ince {
+  background: #4a252a;
+}
+
+html[data-theme="dark"] .diger {
+  background: #213d29;
+}
+
+html[data-theme="dark"] .normal {
+  background: #2e343e;
+}
+
+html[data-theme="dark"] .sil {
+  background: #2e343e;
+  color: #ff6b6b;
+}
+
+html[data-theme="dark"] .ae,
+html[data-theme="dark"] .ii {
+  background: linear-gradient(to right, #1f354d 50%, #4a252a 50%);
 }

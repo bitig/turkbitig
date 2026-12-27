@@ -1,108 +1,168 @@
 // Copyright (C) turkbitig.com. All Rights Reserved.
+
+const segmenter = typeof Intl !== 'undefined' && Intl.Segmenter
+    ? new Intl.Segmenter('en', { granularity: 'grapheme' })
+    : null;
+
+function splitGraphemes(str) {
+    if (!str) return [];
+    if (segmenter) {
+        return Array.from(segmenter.segment(str), s => s.segment);
+    }
+    return Array.from(str);
+}
+
 function changeLetterSpacing(action) {
     const element = document.getElementById('gokturk');
-    const currentSpacingPx = parseFloat(window.getComputedStyle(element).letterSpacing) || 0;
-    const fontSize = parseFloat(window.getComputedStyle(element).fontSize);
+    if (!element) return;
+    const styles = window.getComputedStyle(element);
+    const currentSpacingPx = parseFloat(styles.letterSpacing) || 0;
+    const fontSize = parseFloat(styles.fontSize) || 36;
     let spacingEm = currentSpacingPx / fontSize;
-   
+
     const increment = 0.02; // in em
     if (action === 'increase') {
         spacingEm = Math.min(0.38, spacingEm + increment);
     } else if (action === 'decrease') {
         spacingEm = Math.max(-0.14, spacingEm - increment);
     }
-   
+
+    spacingEm = Math.round(spacingEm * 100) / 100;
     element.style.letterSpacing = `${spacingEm}em`;
 }
+
 function changeSize(action) {
     const element = document.getElementById('gokturk');
-    let currentSize = window.getComputedStyle(element).fontSize;
-    let sizeNum = parseFloat(currentSize);
-    let target;
-   
+    if (!element) return;
+    const currentSize = window.getComputedStyle(element).fontSize;
+    const sizeNum = parseFloat(currentSize) || 36;
+    let target = sizeNum;
+
     if (action === 'increase') {
         target = sizeNum * 1.08;
     } else if (action === 'decrease') {
         target = sizeNum * 0.92;
     }
-  
+
     let newSize = Math.round(target / 2) * 2;
-   
+
     if (action === 'increase' && newSize > 800) {
         newSize = 800;
     } else if (action === 'decrease' && newSize < 16) {
         newSize = 14;
     }
-   
+
     element.style.fontSize = `${newSize}px`;
 }
+
 function changeFont(fontName) {
     const element = document.getElementById('gokturk');
-    element.style.fontFamily = fontName;
+    if (element) element.style.fontFamily = fontName;
 }
-document.getElementById('fontRadioGroup').addEventListener('change', function(event) {
-    const fontName = event.target.value;
-    const element = document.getElementById('gokturk');
-    element.style.fontFamily = fontName;
-});
+
+const fontRadioGroup = document.getElementById('fontRadioGroup');
+if (fontRadioGroup) {
+    fontRadioGroup.addEventListener('change', function(event) {
+        if (event.target && event.target.value) {
+            changeFont(event.target.value);
+        }
+    });
+}
+
 function changeColor(color) {
-    document.getElementById('fontColor').value = color;
-    document.getElementById('gokturk').style.color = color;
+    const fontColorInput = document.getElementById('fontColor');
+    const element = document.getElementById('gokturk');
+    if (fontColorInput) fontColorInput.value = color;
+    if (element) element.style.color = color;
 }
+
 function changeBgColor(color) {
-    document.getElementById('bgColor').value = color;
-    document.getElementById('gokturk').style.backgroundColor = color;
+    const bgColorInput = document.getElementById('bgColor');
+    const element = document.getElementById('gokturk');
+    if (bgColorInput) bgColorInput.value = color;
+    if (element) element.style.backgroundColor = color;
 }
+
 function copyGokturk() {
     const element = document.getElementById('gokturk');
+    if (!element) return;
     const textToCopy = element.value;
-   
+
+    const clearSelection = () => {
+        try {
+            element.setSelectionRange(0, 0);
+        } catch (_) {
+            // ignore
+        }
+        const sel = document.getSelection();
+        if (sel) sel.removeAllRanges();
+    };
+
     element.select();
-   
-    navigator.clipboard.writeText(textToCopy)
-        .then(() => {
-            console.log('Text copied to clipboard');
-            setTimeout(() => {
-                document.getSelection().removeAllRanges();
-                console.log('Text selection cleared');
-            }, 5000);
-        })
-        .catch(err => {
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(textToCopy)
+            .then(() => {
+                setTimeout(clearSelection, 5000);
+            })
+            .catch(() => {
+                try {
+                    document.execCommand('copy');
+                } catch (err) {
+                    console.error('Failed to copy text: ', err);
+                }
+                setTimeout(clearSelection, 5000);
+            });
+    } else {
+        try {
+            document.execCommand('copy');
+        } catch (err) {
             console.error('Failed to copy text: ', err);
-            document.getSelection().removeAllRanges();
-        });
+        }
+        setTimeout(clearSelection, 5000);
+    }
 }
+
 function changeStrokeSize(action) {
     const element = document.getElementById('gokturk');
-    let currentStrokeWidth = window.getComputedStyle(element).webkitTextStrokeWidth || '0px';
+    if (!element) return;
+    const currentStrokeWidth = window.getComputedStyle(element).webkitTextStrokeWidth || '0px';
     let strokeNum = parseFloat(currentStrokeWidth) || 0;
-   
+
     if (action === 'increase' && strokeNum < 99) {
         strokeNum += 1;
     } else if (action === 'decrease' && strokeNum > 0) {
         strokeNum -= 1;
     }
-   
+
     element.style.webkitTextStrokeWidth = `${strokeNum}px`;
     element.style.textStrokeWidth = `${strokeNum}px`;
 }
+
 function changeStrokeColor(color) {
     const element = document.getElementById('gokturk');
+    if (!element) return;
     element.style.webkitTextStrokeColor = color;
     element.style.textStrokeColor = color;
 }
+
 function downloadAsPng() {
     const element = document.getElementById('gokturk');
-    const selection = window.getSelection();
+    if (!element) return;
+
     let text = '';
-    // retrieve text
-    if (selection.rangeCount > 0 && element.contains(selection.anchorNode)) {
-        text = selection.toString();
+    if (
+        typeof element.selectionStart === 'number' &&
+        typeof element.selectionEnd === 'number' &&
+        element.selectionStart !== element.selectionEnd
+    ) {
+        text = element.value.slice(element.selectionStart, element.selectionEnd);
     }
     if (!text) {
-        text = element.value;
+        text = element.value || '';
     }
     if (text === '') text = ' ';
+
     const styles = window.getComputedStyle(element);
     const canvas = document.createElement('canvas');
     const ctx = canvas.getContext('2d');
@@ -110,9 +170,10 @@ function downloadAsPng() {
         console.error('Canvas context not supported');
         return;
     }
+
     // style properties
-    const fontSize = parseFloat(styles.fontSize);
-    const strokeWidth = parseFloat(styles.webkitTextStrokeWidth || '0');
+    const fontSize = parseFloat(styles.fontSize) || 36;
+    const strokeWidth = parseFloat(styles.webkitTextStrokeWidth || '0') || 0;
     const letterSpacing = parseFloat(styles.letterSpacing) || 0;
     const paddingLeft = parseFloat(styles.paddingLeft) || 0;
     const paddingRight = parseFloat(styles.paddingRight) || 0;
@@ -120,92 +181,116 @@ function downloadAsPng() {
     const paddingBottom = parseFloat(styles.paddingBottom) || 0;
     const borderLeftWidth = parseFloat(styles.borderLeftWidth) || 0;
     const borderRightWidth = parseFloat(styles.borderRightWidth) || 0;
-    const availableWidth = element.offsetWidth - paddingLeft - paddingRight - borderLeftWidth - borderRightWidth;
+    const availableWidth = Math.max(
+        fontSize,
+        element.offsetWidth - paddingLeft - paddingRight - borderLeftWidth - borderRightWidth
+    );
+
     ctx.font = `${styles.fontSize} ${styles.fontFamily}`;
-    // letter spacing
-    function measureTextWithSpacing(text) {
-        const graphemes = Array.from(segmenter.segment(text));
+
+    function measureTextWithSpacing(str) {
+        const graphemes = splitGraphemes(str);
         if (graphemes.length === 0) return 0;
-        const widths = graphemes.map(g => ctx.measureText(g.segment).width);
-        const totalWidth = widths.reduce((sum, w) => sum + w, 0) + letterSpacing * (graphemes.length - 1);
-        return totalWidth;
+        const widths = graphemes.map(g => ctx.measureText(g).width);
+        return widths.reduce((sum, w) => sum + w, 0) + letterSpacing * (graphemes.length - 1);
     }
-    // newlines
+
+    // wrap lines
     const explicitLines = text.split('\n');
-    let lines = [];
-    // blank lines
-    for (let explicitLine of explicitLines) {
+    const lines = [];
+    for (const explicitLine of explicitLines) {
         const words = explicitLine.split(' ');
         let currentLine = '';
-        for (let word of words) {
-            if (word === '') continue;
-            const testLine = currentLine + (currentLine ? ' ' : '') + word;
+        for (const word of words) {
+            if (word === '') {
+                if (currentLine) currentLine += ' ';
+                continue;
+            }
+            const testLine = currentLine + (currentLine && !currentLine.endsWith(' ') ? ' ' : '') + word;
             if (measureTextWithSpacing(testLine) <= availableWidth) {
                 currentLine = testLine;
             } else {
                 if (currentLine) {
                     lines.push(currentLine);
+                    currentLine = '';
+                }
+                if (measureTextWithSpacing(word) <= availableWidth) {
                     currentLine = word;
                 } else {
-                    // split word
                     let subWord = '';
-                    for (let char of word) {
+                    for (const char of splitGraphemes(word)) {
                         const testSubWord = subWord + char;
-                        if (measureTextWithSpacing(testSubWord) <= availableWidth) {
-                            subWord = testSubWord;
-                        } else {
+                        if (subWord && measureTextWithSpacing(testSubWord) > availableWidth) {
                             lines.push(subWord);
                             subWord = char;
+                        } else {
+                            subWord = testSubWord;
                         }
                     }
                     currentLine = subWord;
                 }
             }
         }
-        // newlines
         lines.push(currentLine || '');
     }
+
     // dimensions
-    const textMetrics = ctx.measureText(lines[0] || ' ');
-    const lineHeight = (textMetrics.actualBoundingBoxAscent + textMetrics.actualBoundingBoxDescent || fontSize) * 1.2;
+    let maxGlyphHeight = 0;
+    for (const line of lines) {
+        if (!line) continue;
+        const m = ctx.measureText(line);
+        const h = (m.actualBoundingBoxAscent || 0) + (m.actualBoundingBoxDescent || 0);
+        if (h > maxGlyphHeight) maxGlyphHeight = h;
+    }
+    const lineHeight = (maxGlyphHeight || fontSize) * 1.2;
     const textHeight = lines.length * lineHeight;
     const lineWidths = lines.map(line => measureTextWithSpacing(line));
     const textWidth = Math.max(...lineWidths, 0);
-    canvas.width = textWidth + strokeWidth * 2 + paddingLeft + paddingRight;
-    canvas.height = textHeight + strokeWidth * 2 + paddingTop + paddingBottom;
+
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const cssWidth = Math.max(1, Math.ceil(textWidth + strokeWidth * 2 + paddingLeft + paddingRight));
+    const cssHeight = Math.max(1, Math.ceil(textHeight + strokeWidth * 2 + paddingTop + paddingBottom));
+    canvas.width = Math.ceil(cssWidth * dpr);
+    canvas.height = Math.ceil(cssHeight * dpr);
+    ctx.scale(dpr, dpr);
+
     // background
     ctx.fillStyle = styles.backgroundColor || 'transparent';
-    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.fillRect(0, 0, cssWidth, cssHeight);
+
     // text properties
     ctx.font = `${styles.fontSize} ${styles.fontFamily}`;
     ctx.textAlign = 'left';
     ctx.textBaseline = 'middle';
-    ctx.fillStyle = styles.color;
+    ctx.fillStyle = styles.color || 'black';
     if (strokeWidth > 0) {
         ctx.strokeStyle = styles.webkitTextStrokeColor || 'black';
         ctx.lineWidth = strokeWidth;
+        ctx.lineJoin = 'round';
     }
-    // render lines
+
+    // render lines RTL grapheme by grapheme
     const startY = paddingTop + strokeWidth + lineHeight / 2;
-    const rightX = canvas.width - paddingRight - strokeWidth;
+    const rightX = cssWidth - paddingRight - strokeWidth;
     lines.forEach((line, index) => {
         const y = startY + index * lineHeight;
         if (line) {
-            const graphemes = Array.from(segmenter.segment(line));
+            const graphemes = splitGraphemes(line);
             let x = rightX;
             graphemes.forEach((grapheme, i) => {
-                const width = ctx.measureText(grapheme.segment).width;
+                const width = ctx.measureText(grapheme).width;
                 x -= width;
                 if (strokeWidth > 0) {
-                    ctx.strokeText(grapheme.segment, x, y);
+                    ctx.strokeText(grapheme, x, y);
                 }
-                ctx.fillText(grapheme.segment, x, y);
+                ctx.fillText(grapheme, x, y);
                 if (i < graphemes.length - 1) {
                     x -= letterSpacing;
                 }
             });
         }
     });
+
     // generate PNG
     try {
         const dataUrl = canvas.toDataURL('image/png');
@@ -225,59 +310,63 @@ function downloadAsPng() {
         const link = document.createElement('a');
         link.download = fileName;
         link.href = dataUrl;
+        document.body.appendChild(link);
         link.click();
-        console.log('Download triggered successfully');
+        document.body.removeChild(link);
     } catch (err) {
         console.error('Error generating PNG: ', err);
     }
 }
-// downloadAsPng ends
-//document.addEventListener('keydown', function(event) {
-// if (event.key === 'ArrowLeft') {
-// changeSize('increase');
-// } else if (event.key === 'ArrowRight') {
-// changeSize('decrease');
-// }
-//});
-const segmenter = new Intl.Segmenter('en', { granularity: 'grapheme' });
-document.getElementById('keyboard').addEventListener('click', function (event) {
-  if (event.target.tagName === 'BUTTON') {
-    const key = event.target.getAttribute('data-key');
-    const output = document.getElementById('gokturk');
-    const start = output.selectionStart;
-    const end = output.selectionEnd;
-    if (key === 'backspace') {
-      if (start === end && start > 0) {
-        const textBefore = output.value.slice(0, start);
-        const segments = Array.from(segmenter.segment(textBefore));
-        if (segments.length > 0) {
-          const lastSegment = segments[segments.length - 1].segment;
-          const newStart = start - lastSegment.length;
-          output.value = output.value.slice(0, newStart) + output.value.slice(end);
-          output.selectionStart = output.selectionEnd = newStart;
+
+const keyboard = document.getElementById('keyboard');
+if (keyboard) {
+    keyboard.addEventListener('click', function (event) {
+        const btn = event.target.closest('button[data-key]');
+        if (!btn) return;
+
+        const key = btn.getAttribute('data-key');
+        const output = document.getElementById('gokturk');
+        if (!output || key === null) return;
+
+        const start = output.selectionStart ?? output.value.length;
+        const end = output.selectionEnd ?? output.value.length;
+
+        if (key === 'backspace') {
+            if (start === end && start > 0) {
+                const textBefore = output.value.slice(0, start);
+                const segments = splitGraphemes(textBefore);
+                if (segments.length > 0) {
+                    const lastSegment = segments[segments.length - 1];
+                    const newStart = start - lastSegment.length;
+                    output.value = output.value.slice(0, newStart) + output.value.slice(end);
+                    output.selectionStart = output.selectionEnd = newStart;
+                }
+            } else {
+                output.value = output.value.slice(0, start) + output.value.slice(end);
+                output.selectionStart = output.selectionEnd = start;
+            }
+        } else if (key === 'delete') {
+            output.value = '';
+            output.selectionStart = output.selectionEnd = 0;
+        } else {
+            output.value = output.value.slice(0, start) + key + output.value.slice(end);
+            output.selectionStart = output.selectionEnd = start + key.length;
         }
-      } else {
-        output.value = output.value.slice(0, start) + output.value.slice(end);
-        output.selectionStart = output.selectionEnd = start;
-      }
-    } else if (key === 'delete') {
-      output.value = '';
-      output.selectionStart = output.selectionEnd = 0;
-    } else {
-      output.value = output.value.slice(0, start) + key + output.value.slice(end);
-      output.selectionStart = output.selectionEnd = start + key.length;
-    }
-    output.focus();
-  }
-});
-function copyDifferentValues(button) {
-    const latinText = button.getAttribute('data-latin-text');
-    const gokturkText = button.getAttribute('data-gokturk-text');
-    document.getElementById('latin').value = '';
-    document.getElementById('latin').value = latinText;
-    document.getElementById('gokturk').value = gokturkText;
+        output.focus();
+    });
 }
+
+function copyDifferentValues(button) {
+    if (!button) return;
+    const latin = document.getElementById('latin');
+    const gokturk = document.getElementById('gokturk');
+    if (latin) latin.value = button.getAttribute('data-latin-text') || '';
+    if (gokturk) gokturk.value = button.getAttribute('data-gokturk-text') || '';
+}
+
 function clearText() {
-    document.getElementById('latin').value = '';
-    document.getElementById('gokturk').value = '';
+    const latin = document.getElementById('latin');
+    const gokturk = document.getElementById('gokturk');
+    if (latin) latin.value = '';
+    if (gokturk) gokturk.value = '';
 }

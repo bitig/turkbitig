@@ -1,58 +1,64 @@
 // Copyright (C) turkbitig.com. All Rights Reserved.
 
 const textContainer = document.getElementById('isim');
+const measureCanvas = document.createElement('canvas');
+const measureCtx = measureCanvas.getContext('2d');
 
 // adjust font size
 function measureTextWidth(text, fontFamily, fontSize) {
-  const canvas = document.createElement('canvas');
-  const ctx = canvas.getContext('2d');
-  ctx.font = `${fontSize}px ${fontFamily}`;
-  const metrics = ctx.measureText(text);
-  return metrics.width;
+  if (!measureCtx) return 0;
+  measureCtx.font = `${fontSize}px ${fontFamily}`;
+  return measureCtx.measureText(text).width;
 }
 
 function adjustFontSize() {
   const container = document.getElementById('isim');
+  if (!container) return;
+
   const containerWidth = container.offsetWidth;
+  if (containerWidth <= 0) return;
+
   const desiredWidth = containerWidth * 0.96;
-  const text = container.innerText || container.textContent;
-  const fontFamily = window.getComputedStyle(container).fontFamily;
-  const currentFontSize = parseFloat(window.getComputedStyle(container).fontSize);
+  const text = (container.innerText || container.textContent || '').trim();
+  if (!text) return;
+
+  const computed = window.getComputedStyle(container);
+  const fontFamily = computed.fontFamily;
+  const currentFontSize = parseFloat(computed.fontSize) || 48;
   const currentWidth = measureTextWidth(text, fontFamily, currentFontSize);
   if (currentWidth === 0) return; // avoid division by zero
+
   const scale = desiredWidth / currentWidth;
   let newFontSize = currentFontSize * scale;
-  // clamp the font size between 16px and 200px
+  // clamp the font size between 16px and 130px
   newFontSize = Math.max(16, Math.min(130, newFontSize));
   container.style.fontSize = newFontSize + 'px';
 }
 
+function bindFontButton(buttonId, fontFamily) {
+  const btn = document.getElementById(buttonId);
+  if (!btn || !textContainer) return;
+  btn.addEventListener('click', function () {
+    textContainer.style.fontFamily = fontFamily;
+    adjustFontSize();
+    if (document.fonts && document.fonts.load) {
+      document.fonts.load(`48px ${fontFamily}`).then(adjustFontSize).catch(() => {});
+    }
+  });
+}
+
 // select font
-document.getElementById('kultigink').addEventListener('click', function () {
-  textContainer.style.fontFamily = 'kultigink';
-  adjustFontSize();
-});
+bindFontButton('kultigink', 'kultigink');
+bindFontButton('gokturkkalembold', 'gokturkkalemk');
+bindFontButton('cizgi', 'cizgi');
+bindFontButton('tamga', 'tbldamga2');
 
-document.getElementById('gokturkkalembold').addEventListener('click', function () {
-  textContainer.style.fontFamily = 'gokturkkalemk';
-  adjustFontSize();
-});
-
-document.getElementById('cizgi').addEventListener('click', function () {
-  textContainer.style.fontFamily = 'cizgi';
-  adjustFontSize();
-});
-
-document.getElementById('tamga').addEventListener('click', function () {
-  textContainer.style.fontFamily = 'tbldamga2';
-  adjustFontSize();
-});
-
-// adjust font size on window resize
+// adjust font size on window resize and once web fonts finish loading
 window.addEventListener('resize', adjustFontSize);
-
-// initial font size 
 adjustFontSize();
+if (document.fonts && document.fonts.ready) {
+  document.fonts.ready.then(adjustFontSize);
+}
 
 // time hh-mm-ss
 function getIstanbulFormattedTime() {
@@ -75,86 +81,117 @@ function getIstanbulFormattedTime() {
 }
 
 // download button
-document.getElementById('downloadBtn').addEventListener('click', function() {
-  const element = document.getElementById('isim');
-  const text = element.innerText || element.textContent;
-  
-  // check if there's text
-  if (!text) {
-    alert('No text to download');
-    return;
-  }
+const downloadBtn = document.getElementById('downloadBtn');
+if (downloadBtn) {
+  downloadBtn.addEventListener('click', function() {
+    const element = document.getElementById('isim');
+    if (!element) return;
 
-  // compute styles
-  const computedStyle = window.getComputedStyle(element);
-  const font = computedStyle.font || `${computedStyle.fontSize} ${computedStyle.fontFamily}`;
-  const bgColor = computedStyle.backgroundColor;
+    const text = (element.innerText || element.textContent || '').trim();
+    if (!text) {
+      alert('No text to download');
+      return;
+    }
 
-  // temporary canvas to measure text metrics
-  const tempCanvas = document.createElement('canvas');
-  const tempCtx = tempCanvas.getContext('2d');
-  tempCtx.font = font;
-  const metrics = tempCtx.measureText(text);
+    const computedStyle = window.getComputedStyle(element);
+    const fontSize = parseFloat(computedStyle.fontSize) || 48;
+    const font = `${computedStyle.fontSize} ${computedStyle.fontFamily}`;
+    const bgColor = computedStyle.backgroundColor;
 
-  // calculate text dimensions
-  const textWidth = metrics.actualBoundingBoxRight - metrics.actualBoundingBoxLeft;
-  const textHeight = metrics.actualBoundingBoxAscent + metrics.actualBoundingBoxDescent;
+    // temporary canvas to measure text metrics
+    const tempCanvas = document.createElement('canvas');
+    const tempCtx = tempCanvas.getContext('2d');
+    if (!tempCtx) return;
+    tempCtx.font = font;
+    const metrics = tempCtx.measureText(text);
 
-  // add 10px padding on all sides
-  const padding = 10;
-  const paddedWidth = textWidth + 2 * padding;
-  const paddedHeight = textHeight + 2 * padding;
+    const left = typeof metrics.actualBoundingBoxLeft === 'number' ? metrics.actualBoundingBoxLeft : 0;
+    const right = typeof metrics.actualBoundingBoxRight === 'number' ? metrics.actualBoundingBoxRight : metrics.width;
+    const ascent = typeof metrics.actualBoundingBoxAscent === 'number' ? metrics.actualBoundingBoxAscent : fontSize * 0.8;
+    const descent = typeof metrics.actualBoundingBoxDescent === 'number' ? metrics.actualBoundingBoxDescent : fontSize * 0.2;
 
-  // final canvas with padded dimensions
-  const canvas = document.createElement('canvas');
-  canvas.width = paddedWidth;
-  canvas.height = paddedHeight;
-  const ctx = canvas.getContext('2d');
+    const textWidth = Math.max(metrics.width, right + left);
+    const textHeight = Math.max(fontSize, ascent + descent);
 
-  // background color 
-  ctx.fillStyle = (bgColor && bgColor !== 'rgba(0, 0, 0, 0)' && bgColor !== 'transparent') ? bgColor : '#fff';
-  ctx.fillRect(0, 0, paddedWidth, paddedHeight);
+    const padding = 10;
+    const cssWidth = Math.max(1, Math.ceil(textWidth + 2 * padding));
+    const cssHeight = Math.max(1, Math.ceil(textHeight + 2 * padding));
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
 
-  // font and text properties
-  ctx.font = font;
-  ctx.fillStyle = computedStyle.color || '#000';
-  ctx.textAlign = 'left';
-  ctx.textBaseline = 'alphabetic';
+    const canvas = document.createElement('canvas');
+    canvas.width = Math.ceil(cssWidth * dpr);
+    canvas.height = Math.ceil(cssHeight * dpr);
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    ctx.scale(dpr, dpr);
 
-  // position with padding
-  const x = padding - metrics.actualBoundingBoxLeft;
-  const y = padding + metrics.actualBoundingBoxAscent;
+    // background color
+    ctx.fillStyle = (bgColor && bgColor !== 'rgba(0, 0, 0, 0)' && bgColor !== 'transparent') ? bgColor : '#fff';
+    ctx.fillRect(0, 0, cssWidth, cssHeight);
 
-  // draw text
-  ctx.fillText(text, x, y);
+    // font and text properties
+    ctx.font = font;
+    ctx.fillStyle = computedStyle.color || '#000';
+    ctx.textAlign = 'left';
+    ctx.textBaseline = 'alphabetic';
 
-  // filename formatted time
-  const timeStr = getIstanbulFormattedTime();
-  const fileName = `isim-${timeStr}-turkbitig.png`;
+    // position with padding
+    const x = padding + left;
+    const y = padding + ascent;
 
-  // download link
-  const dataURL = canvas.toDataURL('image/png');
-  const link = document.createElement('a');
-  link.href = dataURL;
-  link.download = fileName;
-  document.body.appendChild(link);
-  link.click();
-  document.body.removeChild(link);
-});
+    ctx.fillText(text, x, y);
+
+    const timeStr = getIstanbulFormattedTime();
+    const fileName = `isim-${timeStr}-turkbitig.png`;
+
+    try {
+      const dataURL = canvas.toDataURL('image/png');
+      const link = document.createElement('a');
+      link.href = dataURL;
+      link.download = fileName;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+    } catch (err) {
+      console.error('Error generating PNG: ', err);
+    }
+  });
+}
 
 // copy text
-
 function copyElementContent() {
-    var element = document.getElementById("isim");
-    var range = document.createRange();
-    range.selectNodeContents(element);
-    window.getSelection().removeAllRanges();
-    window.getSelection().addRange(range);
-    document.execCommand("copy");
+  const element = document.getElementById('isim');
+  if (!element) return;
 
-    element.classList.add("highlighted-text");
-    
-    setTimeout(function() {
-        element.classList.remove("highlighted-text");
-    }, 1000); // remove the highlight after 1 second
+  const text = (element.innerText || element.textContent || '').trim();
+  if (!text) return;
+
+  const selectAndFallbackCopy = () => {
+    const range = document.createRange();
+    range.selectNodeContents(element);
+    const sel = window.getSelection();
+    if (sel) {
+      sel.removeAllRanges();
+      sel.addRange(range);
+    }
+    try {
+      document.execCommand('copy');
+    } catch (err) {
+      console.error('Failed to copy text: ', err);
+    }
+  };
+
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).catch(selectAndFallbackCopy);
+  } else {
+    selectAndFallbackCopy();
+  }
+
+  const prevBg = element.style.backgroundColor;
+  element.style.backgroundColor = '#ff3';
+  setTimeout(function() {
+    element.style.backgroundColor = prevBg;
+    const sel = window.getSelection();
+    if (sel) sel.removeAllRanges();
+  }, 1000);
 }

@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="/assets/css/style8.css">
 <link rel="icon" href="/assets/image/favicon.ico" type="image/x-icon">
 <link rel="apple-touch-icon" href="/assets/image/apple-touch-icon.png">
+<script src="/assets/js/theme.js"></script>
 </head>
 <body>
 
@@ -57,7 +58,7 @@ input.focus();
 <input hidden type="radio" id="oldStyle" name="style" checked>
 
 <!--ceviri baslar-->
-<div><textarea class="latin" rows="2" maxlength="9999" placeholder="buna yaz..." id="latin" oninput="updateDiv()" spellcheck="false"></textarea></div>
+<div><textarea class="latin" rows="2" maxlength="9999" placeholder="buna yaz..." id="latin" spellcheck="false"></textarea></div>
 
 <script>
 const input = document.getElementById('latin');
@@ -130,24 +131,8 @@ text-stroke-width: 0px;
 </style>
 
 <div class="tbs">
-<textarea class="uu" id="gokturk" spellcheck="false" dir="rtl" style="background-color:#FFF;" inputmode="none" virtualkeyboardpolicy="manual" ></textarea>
+<textarea class="uu" id="gokturk" spellcheck="false" dir="rtl" inputmode="none" virtualkeyboardpolicy="manual" ></textarea>
 </div>
-
-<script>
-const gokturkDiv = document.getElementById("gokturk");
-gokturkDiv.addEventListener("input", () => {
-if (gokturkDiv.innerHTML === "<br>") {
-gokturkDiv.innerHTML = ""; // Remove the <br> tag
-}
-});
-
-const div = document.getElementById('gokturk');
-div.addEventListener('paste', (event) => {
-event.preventDefault();
-const text = event.clipboardData.getData('text/plain');
-document.execCommand('insertText', false, text);
-});
-</script>
 
 <table border="0" class="colortable">
 <tbody><tr><td width="3%">Renk</td>
