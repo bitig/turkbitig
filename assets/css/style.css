@@ -837,7 +837,7 @@ html[data-theme="dark"] .sitenav {
 }
 
 html[data-theme="dark"] .logo {
-  filter: invert(1) hue-rotate(180deg) brightness(1.08);
+    filter: invert(1) hue-rotate(180deg) brightness(1.08);
 }
 
 html[data-theme="dark"] .menulink {
