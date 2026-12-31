@@ -186,6 +186,13 @@ def render_name_page(
 <script src="/assets/js/isimler1.js"></script>
 <script src="/assets/js/prevnext.js"></script>
 
+<div>
+<span style="font-family:tbldamga2;">&nbsp;</span>
+<span style="font-family:kultigink;">&nbsp;</span>
+<span style="font-family:gokturkkalemk;">&nbsp;</span>
+<span style="font-family:cizgi;">&nbsp;</span>
+</div>
+
 </main>
 </div>
 
