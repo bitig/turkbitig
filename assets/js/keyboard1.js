@@ -1,7 +1,7 @@
 // Copyright (C) turkbitig.com. All Rights Reserved.
 
 const segmenter = typeof Intl !== 'undefined' && Intl.Segmenter
-    ? new Intl.Segmenter('en', { granularity: 'grapheme' })
+    ? new Intl.Segmenter('tr', { granularity: 'grapheme' })
     : null;
 
 function splitGraphemes(str) {
@@ -10,6 +10,74 @@ function splitGraphemes(str) {
         return Array.from(segmenter.segment(str), s => s.segment);
     }
     return Array.from(str);
+}
+
+function _kbIsTouchDevice() {
+    return ('ontouchstart' in window) || (navigator.maxTouchPoints > 0);
+}
+
+function _kbShowCopyFeedback(btn) {
+    if (!btn) return;
+    if (!btn.dataset.origText) {
+        btn.dataset.origText = btn.textContent;
+    }
+    btn.textContent = 'Kopyalandı ✓';
+    clearTimeout(btn._copyTimer);
+    btn._copyTimer = setTimeout(() => {
+        btn.textContent = btn.dataset.origText;
+    }, 1800);
+}
+
+function _kbDownloadBlob(blob, fileName, fallbackDataUrl) {
+    const link = document.createElement('a');
+    link.download = fileName;
+    if (blob) {
+        const url = URL.createObjectURL(blob);
+        link.href = url;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(() => URL.revokeObjectURL(url), 10000);
+    } else if (fallbackDataUrl) {
+        link.href = fallbackDataUrl;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+    }
+}
+
+async function _kbExportCanvasPng(canvas, fileName) {
+    const blob = await new Promise(resolve => {
+        if (canvas.toBlob) {
+            canvas.toBlob(resolve, 'image/png');
+        } else {
+            resolve(null);
+        }
+    });
+
+    if (blob && _kbIsTouchDevice() && typeof File !== 'undefined' && navigator.canShare && navigator.share) {
+        try {
+            const file = new File([blob], fileName, { type: 'image/png' });
+            if (navigator.canShare({ files: [file] })) {
+                await navigator.share({ files: [file], title: 'Türk Bitig' });
+                return;
+            }
+        } catch (err) {
+            if (err && err.name === 'AbortError') return;
+        }
+    }
+
+    if (blob) {
+        _kbDownloadBlob(blob, fileName, null);
+        return;
+    }
+
+    const dataUrl = canvas.toDataURL('image/png');
+    if (!dataUrl || dataUrl === 'data:,') {
+        console.error('Canvas data URL is empty');
+        return;
+    }
+    _kbDownloadBlob(null, fileName, dataUrl);
 }
 
 function changeLetterSpacing(action) {
@@ -57,7 +125,12 @@ function changeSize(action) {
 
 function changeFont(fontName) {
     const element = document.getElementById('gokturk');
-    if (element) element.style.fontFamily = fontName;
+    if (element) {
+        element.style.fontFamily = fontName;
+        if (fontName && document.fonts && document.fonts.load) {
+            document.fonts.load(`48px "${fontName}"`).catch(() => {});
+        }
+    }
 }
 
 const fontRadioGroup = document.getElementById('fontRadioGroup');
@@ -83,43 +156,39 @@ function changeBgColor(color) {
     if (element) element.style.backgroundColor = color;
 }
 
-function copyGokturk() {
+function copyGokturk(btn) {
     const element = document.getElementById('gokturk');
     if (!element) return;
     const textToCopy = element.value;
+    if (!textToCopy) return;
 
-    const clearSelection = () => {
+    const fallbackCopy = () => {
+        element.select();
         try {
-            element.setSelectionRange(0, 0);
-        } catch (_) {
-            // ignore
+            document.execCommand('copy');
+            _kbShowCopyFeedback(btn);
+        } catch (err) {
+            console.error('Failed to copy text: ', err);
         }
-        const sel = document.getSelection();
-        if (sel) sel.removeAllRanges();
+        setTimeout(() => {
+            try {
+                element.setSelectionRange(0, 0);
+            } catch (_) {
+                // ignore
+            }
+            const sel = document.getSelection();
+            if (sel) sel.removeAllRanges();
+        }, 1200);
     };
-
-    element.select();
 
     if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(textToCopy)
             .then(() => {
-                setTimeout(clearSelection, 5000);
+                _kbShowCopyFeedback(btn);
             })
-            .catch(() => {
-                try {
-                    document.execCommand('copy');
-                } catch (err) {
-                    console.error('Failed to copy text: ', err);
-                }
-                setTimeout(clearSelection, 5000);
-            });
+            .catch(fallbackCopy);
     } else {
-        try {
-            document.execCommand('copy');
-        } catch (err) {
-            console.error('Failed to copy text: ', err);
-        }
-        setTimeout(clearSelection, 5000);
+        fallbackCopy();
     }
 }
 
@@ -146,7 +215,7 @@ function changeStrokeColor(color) {
     element.style.textStrokeColor = color;
 }
 
-function downloadAsPng() {
+async function downloadAsPng() {
     const element = document.getElementById('gokturk');
     if (!element) return;
 
@@ -164,6 +233,14 @@ function downloadAsPng() {
     if (text === '') text = ' ';
 
     const styles = window.getComputedStyle(element);
+    if (document.fonts && document.fonts.load) {
+        try {
+            await document.fonts.load(`${styles.fontSize} ${styles.fontFamily}`);
+        } catch (_) {
+            // proceed with fallback font
+        }
+    }
+
     const canvas = document.createElement('canvas');
     const ctx = canvas.getContext('2d');
     if (!ctx) {
@@ -293,11 +370,6 @@ function downloadAsPng() {
 
     // generate PNG
     try {
-        const dataUrl = canvas.toDataURL('image/png');
-        if (!dataUrl || dataUrl === 'data:,') {
-            console.error('Canvas data URL is empty');
-            return;
-        }
         const now = new Date().toLocaleTimeString('tr-TR', {
             timeZone: 'Europe/Istanbul',
             hour12: false,
@@ -307,12 +379,7 @@ function downloadAsPng() {
         });
         const timeString = now.replace(/:/g, '-');
         const fileName = `gokturkce-${timeString}-turkbitig.png`;
-        const link = document.createElement('a');
-        link.download = fileName;
-        link.href = dataUrl;
-        document.body.appendChild(link);
-        link.click();
-        document.body.removeChild(link);
+        await _kbExportCanvasPng(canvas, fileName);
     } catch (err) {
         console.error('Error generating PNG: ', err);
     }

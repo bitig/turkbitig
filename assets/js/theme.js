@@ -11,7 +11,22 @@
     } catch (_) {
       // ignore storage errors
     }
+    return null;
+  }
+
+  function getSystemTheme() {
+    try {
+      if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        return 'dark';
+      }
+    } catch (_) {
+      // ignore matchMedia errors
+    }
     return 'light';
+  }
+
+  function getEffectiveTheme() {
+    return readStoredTheme() || getSystemTheme();
   }
 
   function saveTheme(theme) {
@@ -35,6 +50,15 @@
       darkBtn.classList.toggle('active', isDark);
       darkBtn.setAttribute('aria-pressed', String(isDark));
     }
+
+    const headerToggle = document.getElementById('theme-toggle-btn');
+    if (headerToggle) {
+      const isDark = theme === 'dark';
+      headerToggle.textContent = isDark ? '☀' : '☾';
+      headerToggle.setAttribute('aria-label', isDark ? 'Ak temaya geç' : 'Kara temaya geç');
+      headerToggle.setAttribute('title', isDark ? 'Ak tema' : 'Kara tema');
+      headerToggle.setAttribute('aria-pressed', String(isDark));
+    }
   }
 
   function applyTheme(theme, persist) {
@@ -50,15 +74,52 @@
     updateButtons(normalized);
   }
 
+  function injectSiteControls() {
+    const menuLink = document.querySelector('.sitenav .menulink');
+    if (menuLink && !menuLink.getAttribute('aria-label')) {
+      menuLink.setAttribute('aria-label', 'İçerik menüsü');
+      if (!menuLink.getAttribute('title')) {
+        menuLink.setAttribute('title', 'İçerik menüsü');
+      }
+    }
+
+    const footer = document.querySelector('.footer');
+    if (footer && !document.getElementById('theme-toggle-btn')) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.id = 'theme-toggle-btn';
+      btn.className = 'theme-toggle';
+      btn.addEventListener('click', () => {
+        const current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+        applyTheme(current === 'dark' ? 'light' : 'dark', true);
+      });
+      footer.appendChild(btn);
+    }
+  }
+
   // Apply immediately to avoid flash of wrong theme
-  const initialTheme = readStoredTheme();
-  applyTheme(initialTheme, false);
+  applyTheme(getEffectiveTheme(), false);
+
+  try {
+    const mq = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)');
+    if (mq && mq.addEventListener) {
+      mq.addEventListener('change', (e) => {
+        if (!readStoredTheme()) {
+          applyTheme(e.matches ? 'dark' : 'light', false);
+        }
+      });
+    }
+  } catch (_) {
+    // ignore
+  }
 
   document.addEventListener('DOMContentLoaded', () => {
+    injectSiteControls();
+
     const lightBtn = document.getElementById('light-theme');
     const darkBtn = document.getElementById('dark-theme');
 
-    updateButtons(readStoredTheme());
+    updateButtons(getEffectiveTheme());
 
     if (lightBtn) {
       lightBtn.addEventListener('click', () => applyTheme('light', true));

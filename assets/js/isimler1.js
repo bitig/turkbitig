@@ -42,7 +42,7 @@ function bindFontButton(buttonId, fontFamily) {
     textContainer.style.fontFamily = fontFamily;
     adjustFontSize();
     if (document.fonts && document.fonts.load) {
-      document.fonts.load(`48px ${fontFamily}`).then(adjustFontSize).catch(() => {});
+      document.fonts.load(`48px "${fontFamily}"`).then(adjustFontSize).catch(() => {});
     }
   });
 }
@@ -80,22 +80,34 @@ function getIstanbulFormattedTime() {
   return `${hh}-${mm}-${ss}`;
 }
 
-// download button
+function _isimIsTouchDevice() {
+  return ('ontouchstart' in window) || (navigator.maxTouchPoints > 0);
+}
+
+// download / share button
 const downloadBtn = document.getElementById('downloadBtn');
 if (downloadBtn) {
-  downloadBtn.addEventListener('click', function() {
+  downloadBtn.addEventListener('click', async function() {
     const element = document.getElementById('isim');
     if (!element) return;
 
     const text = (element.innerText || element.textContent || '').trim();
     if (!text) {
-      alert('No text to download');
+      alert('İndirilecek metin yok');
       return;
     }
 
     const computedStyle = window.getComputedStyle(element);
     const fontSize = parseFloat(computedStyle.fontSize) || 48;
     const font = `${computedStyle.fontSize} ${computedStyle.fontFamily}`;
+    if (document.fonts && document.fonts.load) {
+      try {
+        await document.fonts.load(font);
+      } catch (_) {
+        // proceed with fallback font
+      }
+    }
+
     const bgColor = computedStyle.backgroundColor;
 
     // temporary canvas to measure text metrics
@@ -145,13 +157,41 @@ if (downloadBtn) {
     const fileName = `isim-${timeStr}-turkbitig.png`;
 
     try {
-      const dataURL = canvas.toDataURL('image/png');
+      const blob = await new Promise(resolve => {
+        if (canvas.toBlob) {
+          canvas.toBlob(resolve, 'image/png');
+        } else {
+          resolve(null);
+        }
+      });
+
+      if (blob && _isimIsTouchDevice() && typeof File !== 'undefined' && navigator.canShare && navigator.share) {
+        try {
+          const file = new File([blob], fileName, { type: 'image/png' });
+          if (navigator.canShare({ files: [file] })) {
+            await navigator.share({ files: [file], title: document.title || 'Türk Bitig' });
+            return;
+          }
+        } catch (err) {
+          if (err && err.name === 'AbortError') return;
+        }
+      }
+
       const link = document.createElement('a');
-      link.href = dataURL;
       link.download = fileName;
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
+      if (blob) {
+        const url = URL.createObjectURL(blob);
+        link.href = url;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(() => URL.revokeObjectURL(url), 10000);
+      } else {
+        link.href = canvas.toDataURL('image/png');
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+      }
     } catch (err) {
       console.error('Error generating PNG: ', err);
     }
@@ -159,12 +199,30 @@ if (downloadBtn) {
 }
 
 // copy text
-function copyElementContent() {
+function copyElementContent(btn) {
   const element = document.getElementById('isim');
   if (!element) return;
 
   const text = (element.innerText || element.textContent || '').trim();
   if (!text) return;
+
+  const copyBtn = btn || document.querySelector('button[onclick*="copyElementContent"]');
+  const showFeedback = () => {
+    element.classList.add('copied-flash');
+    clearTimeout(element._flashTimer);
+    element._flashTimer = setTimeout(() => {
+      element.classList.remove('copied-flash');
+    }, 900);
+
+    if (copyBtn) {
+      if (!copyBtn.dataset.origText) copyBtn.dataset.origText = copyBtn.textContent;
+      copyBtn.textContent = 'Kopyalandı ✓';
+      clearTimeout(copyBtn._copyTimer);
+      copyBtn._copyTimer = setTimeout(() => {
+        copyBtn.textContent = copyBtn.dataset.origText;
+      }, 1800);
+    }
+  };
 
   const selectAndFallbackCopy = () => {
     const range = document.createRange();
@@ -176,22 +234,21 @@ function copyElementContent() {
     }
     try {
       document.execCommand('copy');
+      showFeedback();
     } catch (err) {
       console.error('Failed to copy text: ', err);
     }
+    setTimeout(() => {
+      const s = window.getSelection();
+      if (s) s.removeAllRanges();
+    }, 900);
   };
 
   if (navigator.clipboard && navigator.clipboard.writeText) {
-    navigator.clipboard.writeText(text).catch(selectAndFallbackCopy);
+    navigator.clipboard.writeText(text)
+      .then(showFeedback)
+      .catch(selectAndFallbackCopy);
   } else {
     selectAndFallbackCopy();
   }
-
-  const prevBg = element.style.backgroundColor;
-  element.style.backgroundColor = '#ff3';
-  setTimeout(function() {
-    element.style.backgroundColor = prevBg;
-    const sel = window.getSelection();
-    if (sel) sel.removeAllRanges();
-  }, 1000);
 }

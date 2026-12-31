@@ -114,15 +114,25 @@ def render_name_page(
     note_html = f"\n<p>{item['note']}</p>\n" if item.get("note") else ""
 
     desc = f"Göktürkçe {name} nasıl yazılır? Göktürk alfabesi ile yazılışı"
+    canonical = f"https://www.turkbitig.com/isimler/{item['url']}"
+    og_image = "https://www.turkbitig.com/assets/image/apple-touch-icon.png"
 
     return f"""<!DOCTYPE html>
 <html lang="tr">
 <head>
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
+<link rel="canonical" href="{canonical}">
+<meta property="og:site_name" content="Türk Bitig">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{html.escape(title)}">
+<meta property="og:description" content="{html.escape(desc)}">
+<meta property="og:url" content="{canonical}">
+<meta property="og:image" content="{og_image}">
+<meta name="twitter:card" content="summary">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/style1.css">
 <script src="/assets/js/theme.js"></script>
 <link rel="icon" href="/assets/image/favicon.ico" type="image/x-icon">
 <link rel="apple-touch-icon" href="/assets/image/apple-touch-icon.png">
@@ -159,7 +169,7 @@ def render_name_page(
 
 <hr>
 
-<p><button type="button" onclick="copyElementContent()">Kopyala</button> <button id="downloadBtn" type="button">Kaydet / Paylaş</button></p>
+<p><button type="button" onclick="copyElementContent(this)">Kopyala</button> <button id="downloadBtn" type="button">Kaydet / Paylaş</button></p>
 
 <hr>
 
@@ -175,13 +185,6 @@ def render_name_page(
 
 <script src="/assets/js/isimler1.js"></script>
 <script src="/assets/js/prevnext.js"></script>
-
-<div>
-<span style="font-family:tbldamga2;">&nbsp;</span>
-<span style="font-family:kultigink;">&nbsp;</span>
-<span style="font-family:gokturkkalemk;">&nbsp;</span>
-<span style="font-family:cizgi;">&nbsp;</span>
-</div>
 
 </main>
 </div>
@@ -199,13 +202,14 @@ def render_name_page(
 
 def render_list_page(kind: str, items: list[dict]) -> str:
     if kind == "erkek":
-        title = "Erkek İsimleri"
+        heading = "Erkek İsimleri"
+        title = f"Eski Türk Erkek İsimleri ve Göktürkçe Yazılışları ({len(items)} İsim) | Türk Bitig"
         desc = (
-            "Türkiye ve Türk dünyasında yaygın olan erkek isimleri ve isimlerin Göktürk "
-            "alfabesiyle (Göktürkçe) yazılışı. Buradan erkek (oğlan) bebek için isim seçebilirsiniz.."
+            "Türkiye ve Türk dünyasında yaygın olan eski Türk ve Göktürkçe erkek isimleri ve "
+            "Göktürk alfabesiyle yazılışı. Erkek bebek için öz Türkçe isimler seçebilirsiniz."
         )
         keywords = (
-            "bebek isimleri, bebek ismi, bebek adı, çocuk adı, erkek çocuk adı, oğlan adı, "
+            "eski türk isimleri erkek, göktürk isimleri erkek, bebek isimleri, bebek ismi, bebek adı, çocuk adı, erkek çocuk adı, oğlan adı, "
             "oğlan ismi, oğlan isimleri, erkek bebek adı, erkek bebek isimleri, erkek isimleri, "
             "türk isimleri, eski türk isimleri, öz türk isimleri, türkçe isimler"
         )
@@ -218,13 +222,14 @@ def render_list_page(kind: str, items: list[dict]) -> str:
         nav_kiz = '<a href="/isimler/kiz.html">Kız İsimleri</a>'
         noun = "erkek"
     else:
-        title = "Kız İsimleri"
+        heading = "Kız İsimleri"
+        title = f"Eski Türk Kız İsimleri ve Göktürkçe Yazılışları ({len(items)} İsim) | Türk Bitig"
         desc = (
-            "Türkiye ve Türk dünyasında yaygın olan kız isimleri ve bu isimlerin Göktürk "
-            "alfabesi ile (Göktürkçe) yazılışı. Buradan kız bebek için isim seçebilirsiniz."
+            "Türkiye ve Türk dünyasında yaygın olan eski Türk ve Göktürkçe kız isimleri ve "
+            "Göktürk alfabesiyle yazılışı. Kız bebek için öz Türkçe isimler seçebilirsiniz."
         )
         keywords = (
-            "bebek isimleri, bebek ismi, bebek adı, çocuk adı, kız çocuk adı, kız adı, kız ismi, "
+            "eski türk isimleri kız, göktürk kız isimleri, bebek isimleri, bebek ismi, bebek adı, çocuk adı, kız çocuk adı, kız adı, kız ismi, "
             "kız isimleri, kız bebek adı, kız bebek isimleri, türk isimleri, eski türk isimleri, "
             "öz türk isimleri, türkçe isimler"
         )
@@ -246,15 +251,19 @@ def render_list_page(kind: str, items: list[dict]) -> str:
             groups[-1][1].append(item)
 
     sections: list[str] = []
+    alpha_links: list[str] = []
     counter = 1
-    for letter, group_items in groups:
-        lines = [f"<h3>{letter} harfi ile başlayan {noun} isimleri</h3>", "", f'<ol start="{counter}">']
+    for idx_g, (letter, group_items) in enumerate(groups):
+        anchor = f"harf-{idx_g}"
+        alpha_links.append(f'<a href="#{anchor}">{html.escape(letter)}</a>')
+        lines = [f'<h3 id="{anchor}">{letter} harfi ile başlayan {noun} isimleri</h3>', "", f'<ol start="{counter}">']
         for item in group_items:
             lines.append(f'<li><a href="/isimler/{item["url"]}">{html.escape(item["name"])}</a></li>')
             counter += 1
         lines.append("</ol>")
         sections.append("\n".join(lines))
 
+    alpha_nav_html = '<div class="alpha-nav" aria-label="Harfe göre atla">\n' + "\n".join(alpha_links) + "\n</div>"
     lists_html = "\n\n".join(sections)
 
     return f"""<!DOCTYPE html>
@@ -264,9 +273,16 @@ def render_list_page(kind: str, items: list[dict]) -> str:
 <meta name="description" content="{desc}">
 <meta name="keywords" content="{keywords}">
 <link rel="canonical" href="{canonical}">
+<meta property="og:site_name" content="Türk Bitig">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{html.escape(title)}">
+<meta property="og:description" content="{html.escape(desc)}">
+<meta property="og:url" content="{canonical}">
+<meta property="og:image" content="https://www.turkbitig.com/assets/image/apple-touch-icon.png">
+<meta name="twitter:card" content="summary">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/style1.css">
 <script src="/assets/js/theme.js"></script>
 <link rel="icon" href="/assets/image/favicon.ico" type="image/x-icon">
 <link rel="apple-touch-icon" href="/assets/image/apple-touch-icon.png">
@@ -296,9 +312,11 @@ ul, ol {{padding-left:2em;}}
 {nav_kiz}
 </div><!--nav end-->
 
-<h1>{title}</h1>
+<h1>{heading}</h1>
 
 <p>{intro}</p>
+
+{alpha_nav_html}
 
 {lists_html}
 
@@ -308,6 +326,8 @@ ul, ol {{padding-left:2em;}}
 <li><a href="/">Göktürkçe çeviri yazıcı</a></li>
 <li><a href="/gokturk-alfabesi/">Göktürk Alfabesi</a></li>
 </ul>
+
+<script src="/assets/js/filter.js"></script>
 
 </main>
 </div>
@@ -331,7 +351,6 @@ def sync_sitemap(all_items: list[dict]) -> bool:
     lines = original.splitlines()
 
     isimler_urls = [
-        "  <url><loc>https://www.turkbitig.com/isimler/</loc></url>",
         "  <url><loc>https://www.turkbitig.com/isimler/erkek.html</loc></url>",
         "  <url><loc>https://www.turkbitig.com/isimler/kiz.html</loc></url>",
     ] + [

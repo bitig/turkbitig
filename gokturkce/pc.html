@@ -4,9 +4,16 @@
 <title>Göktürkçe Çeviri</title>
 <meta name="description" content="Göktürkçe çeviri yazıcı ile isim yazabilirsiniz. Göktürk Alfabesi sağdan sola doğru yazılır. 4 ünlü, 25 ünsüz ve 9 çift sesli olarak toplam 38 harfden oluşur.">
 <link rel="canonical" href="https://www.turkbitig.com/gokturkce/">
+<meta property="og:site_name" content="Türk Bitig">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Göktürkçe Çeviri">
+<meta property="og:description" content="Göktürkçe çeviri yazıcı ile isim yazabilirsiniz. Göktürk Alfabesi sağdan sola doğru yazılır. 4 ünlü, 25 ünsüz ve 9 çift sesli olarak toplam 38 harfden oluşur.">
+<meta property="og:url" content="https://www.turkbitig.com/gokturkce/">
+<meta property="og:image" content="https://www.turkbitig.com/assets/image/apple-touch-icon.png">
+<meta name="twitter:card" content="summary">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/style1.css">
 <link rel="icon" href="/assets/image/favicon.ico" type="image/x-icon">
 <link rel="apple-touch-icon" href="/assets/image/apple-touch-icon.png">
 <script src="/assets/js/theme.js"></script>
@@ -98,7 +105,7 @@ h1, h2, h3, hr {background: linear-gradient(to right, #BBB, #DDD);}
 </table>
 
 <div class="tbs">
-<textarea class="uuuu" id="gokturk" spellcheck="false" dir="rtl" style="background-color:#FFF;"></textarea>
+<textarea class="uuuu" id="gokturk" spellcheck="false" dir="rtl"></textarea>
 </div>
 <!--ceviri biter-->
 
@@ -106,7 +113,7 @@ h1, h2, h3, hr {background: linear-gradient(to right, #BBB, #DDD);}
 
 <table border="0" class="fonttable">
 <tr>
-<td><button onclick="copyGokturk()">Kopyala</button></td>
+<td><button type="button" onclick="copyGokturk(this)">Kopyala</button></td>
 <td nowrap><button onclick="downloadAsPng()">Kaydet</button></td>
 <td width="90%">&nbsp;</td>
 <td nowrap><button id="charset1">Tüm&nbsp;Harfler</button></td>
@@ -123,39 +130,6 @@ h1, h2, h3, hr {background: linear-gradient(to right, #BBB, #DDD);}
 
 <script src="/assets/js/gokce.js"></script>
 <script src="/assets/js/keyboard1.js"></script>
-
-<div>
-<span style="font-family:kece;">&nbsp;</span>
-<span style="font-family:gezer;">&nbsp;</span>
-<span style="font-family:hazar;">&nbsp;</span>
-<span style="font-family:bala;">&nbsp;</span>
-<span style="font-family:balag;">&nbsp;</span>
-<span style="font-family:bediz;">&nbsp;</span>
-<span style="font-family:bedizb;">&nbsp;</span>
-<span style="font-family:bilgekagan;">&nbsp;</span>
-<span style="font-family:firca;">&nbsp;</span>
-<span style="font-family:damga;">&nbsp;</span>
-<span style="font-family:roman;">&nbsp;</span>
-<span style="font-family:gokturkkalem;">&nbsp;</span>
-<span style="font-family:gokturkkalemg;">&nbsp;</span>
-<span style="font-family:gokturkkurgu;">&nbsp;</span>
-<span style="font-family:irkbitig;">&nbsp;</span>
-<span style="font-family:karluk;">&nbsp;</span>
-<span style="font-family:kazak;">&nbsp;</span>
-<span style="font-family:kirgiz;">&nbsp;</span>
-<span style="font-family:koncuy;">&nbsp;</span>
-<span style="font-family:kultigin;">&nbsp;</span>
-<span style="font-family:oguzbold;">&nbsp;</span>
-<span style="font-family:tatarbold;">&nbsp;</span>
-<span style="font-family:tbldamga;">&nbsp;</span>
-<span style="font-family:tbldamga2;">&nbsp;</span>
-<span style="font-family:tonyukuk;">&nbsp;</span>
-<span style="font-family:tonyukukdar;">&nbsp;</span>
-<span style="font-family:tungatigin;">&nbsp;</span>
-<span style="font-family:turkbitig;">&nbsp;</span>
-<span style="font-family:uygur;">&nbsp;</span>
-<span style="font-family:yaksi;">&nbsp;</span>
-</div>
 
 </main>
 </div>

@@ -28,6 +28,13 @@ select, option {
   font-size: 1.7rem;
   font-weight: normal;
   padding: 2px 1px;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.colorPicker {
+  -webkit-user-select: none;
+  user-select: none;
 }
 
 canvas {
@@ -375,15 +382,15 @@ button:active {
 }
 
 .footer {
+  position: relative;
   text-align: center;
   font-size: 1.2rem;
   border-top: 1px solid #ddd;
-  padding-top: 2em;
-  padding-bottom: 1em;
+  padding: 2em 48px 1em;
   background-color: #EEE;
 }
 
-red {
+red, .red {
   color: #C00;
 }
 
@@ -412,11 +419,82 @@ red {
   padding: 10px;
   padding-right: 3%;
   font-size: 2rem;
+  white-space: nowrap;
 }
 
 .menulink {
   text-decoration: none;
   border: 1px solid #999;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.theme-toggle {
+  position: absolute;
+  right: 12px;
+  bottom: 0.7em;
+  font-size: 1.15rem;
+  line-height: 1;
+  padding: 6px 9px;
+  border: 1px solid #999;
+  border-radius: 4px;
+  background-color: #f4f4f4;
+  color: #333;
+  box-shadow: none;
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  background-color: #e4e4e4;
+}
+
+.copied-flash {
+  background-color: #ff3 !important;
+  color: #000 !important;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0 12px;
+}
+
+.filter-input {
+  flex: 1 1 220px;
+  max-width: 420px;
+  padding: 6px 10px;
+  font-size: 1rem;
+  border: 1px solid #999;
+  background-color: #fff;
+  color: #000;
+  box-sizing: border-box;
+}
+
+.filter-count {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.alpha-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 8px 0 12px;
+  font-size: 0.95rem;
+}
+
+.alpha-nav a {
+  text-decoration: none;
+  padding: 2px 7px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #f5f5f5;
+}
+
+.alpha-nav a:hover {
+  background-color: #e5e5e5;
 }
 
 .path {
@@ -551,191 +629,229 @@ a:active {
 @font-face {
   font-family: 'turkbitig';
   src: url('/assets/fonts/turkbitig.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'tbldamga';
   src: url('/assets/fonts/tbldamga.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'tbldamga2';
   src: url('/assets/fonts/tbldamga2.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'tbldamga0';
   src: url('/assets/fonts/tbldamga0.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'tbkeys';
   src: url('/assets/fonts/tbkeys.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'kultigin';
   src: url('/assets/fonts/kultigin.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'kultigink';
   src: url('/assets/fonts/kultiginkoyu.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'firca';
   src: url('/assets/fonts/firca.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'cizgi';
   src: url('/assets/fonts/firca.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'roman';
   src: url('/assets/fonts/roman.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'tatarbold';
   src: url('/assets/fonts/tatarbold.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'gokturkkalem';
   src: url('/assets/fonts/gokturkkalem.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'gokturkkalemk';
   src: url('/assets/fonts/gokturkkalemk.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'gokturkkalemg';
   src: url('/assets/fonts/gokturkkalemg.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'gokturkkurgu';
   src: url('/assets/fonts/gokturkkurgu.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'gokturkkurguk';
   src: url('/assets/fonts/gokturkkurguk.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'kazak';
   src: url('/assets/fonts/kazak.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'koncuy';
   src: url('/assets/fonts/koncuy.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'kirgiz';
   src: url('/assets/fonts/kirgiz.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'irkbitig';
   src: url('/assets/fonts/irkbitig.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'karluk';
   src: url('/assets/fonts/karluk.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'hazar';
   src: url('/assets/fonts/hazar.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'gezer';
   src: url('/assets/fonts/gezer.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'kece';
   src: url('/assets/fonts/kece.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'bala';
   src: url('/assets/fonts/bala.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'balag';
   src: url('/assets/fonts/balag.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'yaksi';
   src: url('/assets/fonts/yaksi.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'uygur';
   src: url('/assets/fonts/uygur.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'oguzbold';
   src: url('/assets/fonts/oguzbold.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'tungatigin';
   src: url('/assets/fonts/tungatigin.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'tonyukukdar';
   src: url('/assets/fonts/tonyukukdar.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'tonyukuk';
   src: url('/assets/fonts/tonyukuk.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'bediz';
   src: url('/assets/fonts/bediz.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'bedizb';
   src: url('/assets/fonts/bedizb.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'bilgekagan';
   src: url('/assets/fonts/bilgekagan.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'damga';
   src: url('/assets/fonts/damga.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'damgaagir';
   src: url('/assets/fonts/damgaagir.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'baskurt';
   src: url('/assets/fonts/baskurt.woff2') format('woff2');
+  font-display: swap;
 }
 
 /* Theme buttons */
@@ -777,6 +893,40 @@ html[data-theme="dark"] .logo {
 html[data-theme="dark"] .menulink {
   border-color: #555e6b;
   color: #e4e6eb;
+}
+
+html[data-theme="dark"] .theme-toggle {
+  background-color: #252b33;
+  border-color: #555e6b;
+  color: #f1f3f5;
+}
+
+html[data-theme="dark"] .theme-toggle:hover {
+  background-color: #323944;
+}
+
+html[data-theme="dark"] .copied-flash {
+  background-color: #5a4e10 !important;
+  color: #fff !important;
+}
+
+html[data-theme="dark"] .filter-input {
+  background-color: #22272e;
+  color: #e4e6eb;
+  border-color: #4b5462;
+}
+
+html[data-theme="dark"] .filter-count {
+  color: #aeb6c2;
+}
+
+html[data-theme="dark"] .alpha-nav a {
+  background-color: #252b33;
+  border-color: #444d5a;
+}
+
+html[data-theme="dark"] .alpha-nav a:hover {
+  background-color: #323944;
 }
 
 html[data-theme="dark"] .footer {
@@ -890,7 +1040,8 @@ html[data-theme="dark"] .mt {
   color: #ff8a80;
 }
 
-html[data-theme="dark"] red {
+html[data-theme="dark"] red,
+html[data-theme="dark"] .red {
   color: #ff6b6b;
 }
 
@@ -906,7 +1057,13 @@ html[data-theme="dark"] .irk {
 }
 
 html[data-theme="dark"] .iblat {
+  color: #ff8a80;
   border-bottom-color: #303742;
+}
+
+html[data-theme="dark"] .alftable td,
+html[data-theme="dark"] .alftablet td {
+  border-color: #5b6573;
 }
 
 html[data-theme="dark"] .tamga {

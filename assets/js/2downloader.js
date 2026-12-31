@@ -1,7 +1,87 @@
 // Copyright (C) turkbitig.com. All Rights Reserved.
 
-// download as PNG
-function downloadAsPng() {
+const _tbSegmenter = typeof Intl !== 'undefined' && Intl.Segmenter
+    ? new Intl.Segmenter('tr', { granularity: 'grapheme' })
+    : null;
+
+function _tbSplitGraphemes(str) {
+    if (!str) return [];
+    if (_tbSegmenter) {
+        return Array.from(_tbSegmenter.segment(str), s => s.segment);
+    }
+    return Array.from(str);
+}
+
+function _tbIsTouchDevice() {
+    return ('ontouchstart' in window) || (navigator.maxTouchPoints > 0);
+}
+
+function _tbShowCopyFeedback(btn) {
+    if (!btn) return;
+    if (!btn.dataset.origText) {
+        btn.dataset.origText = btn.textContent;
+    }
+    btn.textContent = 'Kopyalandı ✓';
+    clearTimeout(btn._copyTimer);
+    btn._copyTimer = setTimeout(() => {
+        btn.textContent = btn.dataset.origText;
+    }, 1800);
+}
+
+function _tbDownloadBlob(blob, fileName, fallbackDataUrl) {
+    const link = document.createElement('a');
+    link.download = fileName;
+    if (blob) {
+        const url = URL.createObjectURL(blob);
+        link.href = url;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(() => URL.revokeObjectURL(url), 10000);
+    } else if (fallbackDataUrl) {
+        link.href = fallbackDataUrl;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+    }
+}
+
+async function _tbExportCanvasPng(canvas, fileName) {
+    const blob = await new Promise(resolve => {
+        if (canvas.toBlob) {
+            canvas.toBlob(resolve, 'image/png');
+        } else {
+            resolve(null);
+        }
+    });
+
+    if (blob && _tbIsTouchDevice() && typeof File !== 'undefined' && navigator.canShare && navigator.share) {
+        try {
+            const file = new File([blob], fileName, { type: 'image/png' });
+            if (navigator.canShare({ files: [file] })) {
+                await navigator.share({ files: [file], title: 'Türk Bitig' });
+                return;
+            }
+        } catch (err) {
+            if (err && err.name === 'AbortError') return;
+        }
+    }
+
+    if (blob) {
+        _tbDownloadBlob(blob, fileName, null);
+        return;
+    }
+
+    const dataUrl = canvas.toDataURL('image/png');
+    if (!dataUrl || dataUrl === 'data:,') {
+        console.error('Canvas data URL is empty');
+        return;
+    }
+    _tbDownloadBlob(null, fileName, dataUrl);
+}
+
+// download or share as PNG
+async function downloadAsPng() {
     const element = document.getElementById('gokturk');
     if (!element) return;
 
@@ -19,6 +99,14 @@ function downloadAsPng() {
     if (text === '') text = ' ';
 
     const styles = window.getComputedStyle(element);
+    if (document.fonts && document.fonts.load) {
+        try {
+            await document.fonts.load(`${styles.fontSize} ${styles.fontFamily}`);
+        } catch (_) {
+            // proceed with fallback font
+        }
+    }
+
     const canvas = document.createElement('canvas');
     const ctx = canvas.getContext('2d');
     if (!ctx) {
@@ -44,16 +132,26 @@ function downloadAsPng() {
     const fontColor = styles.color || 'black';
     const strokeColor = styles.webkitTextStrokeColor || 'black';
 
+    const supportsNativeSpacing = 'letterSpacing' in ctx;
+    const useManualSpacing = !supportsNativeSpacing && letterSpacing !== 0;
+
     // Set font and other properties early for accurate measurement
     ctx.font = `${styles.fontSize} ${styles.fontFamily}`;
     ctx.direction = 'rtl';
-    if ('letterSpacing' in ctx) {
+    if (supportsNativeSpacing) {
         ctx.letterSpacing = `${letterSpacing}px`;
     }
 
     function measureTextWithSpacing(str) {
         if (!str) return 0;
-        return ctx.measureText(str).width;
+        if (!useManualSpacing) {
+            return ctx.measureText(str).width;
+        }
+        const graphemes = _tbSplitGraphemes(str);
+        if (graphemes.length === 0) return 0;
+        let total = 0;
+        for (const g of graphemes) total += ctx.measureText(g).width;
+        return total + letterSpacing * (graphemes.length - 1);
     }
 
     // wrap lines
@@ -79,7 +177,7 @@ function downloadAsPng() {
                     currentLine = word;
                 } else {
                     let subWord = '';
-                    for (const char of word) {
+                    for (const char of _tbSplitGraphemes(word)) {
                         const testSubWord = subWord + char;
                         if (subWord && measureTextWithSpacing(testSubWord) > availableWidth) {
                             lines.push(subWord);
@@ -122,10 +220,9 @@ function downloadAsPng() {
     // text properties
     ctx.font = `${styles.fontSize} ${styles.fontFamily}`;
     ctx.direction = 'rtl';
-    if ('letterSpacing' in ctx) {
+    if (supportsNativeSpacing) {
         ctx.letterSpacing = `${letterSpacing}px`;
     }
-    ctx.textAlign = 'right';
     ctx.textBaseline = 'middle';
     ctx.fillStyle = fontColor;
     if (strokeWidth > 0) {
@@ -137,23 +234,36 @@ function downloadAsPng() {
     // render lines
     const startY = paddingTop + strokeWidth + lineHeight / 2;
     const rightX = cssWidth - paddingRight - strokeWidth;
-    lines.forEach((line, index) => {
-        const y = startY + index * lineHeight;
-        if (line) {
-            if (strokeWidth > 0) {
-                ctx.strokeText(line, rightX, y);
+    if (useManualSpacing) {
+        ctx.textAlign = 'left';
+        lines.forEach((line, index) => {
+            const y = startY + index * lineHeight;
+            if (!line) return;
+            const graphemes = _tbSplitGraphemes(line);
+            let x = rightX;
+            graphemes.forEach((grapheme, i) => {
+                const width = ctx.measureText(grapheme).width;
+                x -= width;
+                if (strokeWidth > 0) ctx.strokeText(grapheme, x, y);
+                ctx.fillText(grapheme, x, y);
+                if (i < graphemes.length - 1) x -= letterSpacing;
+            });
+        });
+    } else {
+        ctx.textAlign = 'right';
+        lines.forEach((line, index) => {
+            const y = startY + index * lineHeight;
+            if (line) {
+                if (strokeWidth > 0) {
+                    ctx.strokeText(line, rightX, y);
+                }
+                ctx.fillText(line, rightX, y);
             }
-            ctx.fillText(line, rightX, y);
-        }
-    });
+        });
+    }
 
     // generate PNG
     try {
-        const dataUrl = canvas.toDataURL('image/png');
-        if (!dataUrl || dataUrl === 'data:,') {
-            console.error('Canvas data URL is empty');
-            return;
-        }
         const now = new Date().toLocaleTimeString('tr-TR', {
             timeZone: 'Europe/Istanbul',
             hour12: false,
@@ -163,12 +273,7 @@ function downloadAsPng() {
         });
         const timeString = now.replace(/:/g, '-');
         const fileName = `turkbitig-${timeString}.png`;
-        const link = document.createElement('a');
-        link.download = fileName;
-        link.href = dataUrl;
-        document.body.appendChild(link);
-        link.click();
-        document.body.removeChild(link);
+        await _tbExportCanvasPng(canvas, fileName);
     } catch (err) {
         console.error('Error generating PNG: ', err);
     }
@@ -187,45 +292,41 @@ function clearText() {
     const gokturk = document.getElementById('gokturk');
     if (latin) latin.value = '';
     if (gokturk) gokturk.value = '';
+    window.dispatchEvent(new CustomEvent('turkbitig:resetStyle'));
 }
 
-function copyGokturk() {
+function copyGokturk(btn) {
     const element = document.getElementById('gokturk');
     if (!element) return;
     const textToCopy = element.value;
+    if (!textToCopy) return;
 
-    const clearSelection = () => {
+    const fallbackCopy = () => {
+        element.select();
         try {
-            element.setSelectionRange(0, 0);
-        } catch (_) {
-            // ignore if element cannot set selection range
+            document.execCommand('copy');
+            _tbShowCopyFeedback(btn);
+        } catch (err) {
+            console.error('Failed to copy text: ', err);
         }
-        const sel = document.getSelection();
-        if (sel) sel.removeAllRanges();
+        setTimeout(() => {
+            try {
+                element.setSelectionRange(0, 0);
+            } catch (_) {
+                // ignore
+            }
+            const sel = document.getSelection();
+            if (sel) sel.removeAllRanges();
+        }, 1200);
     };
-
-    element.select();
 
     if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(textToCopy)
             .then(() => {
-                setTimeout(clearSelection, 5000);
+                _tbShowCopyFeedback(btn);
             })
-            .catch(() => {
-                try {
-                    document.execCommand('copy');
-                } catch (err) {
-                    console.error('Failed to copy text: ', err);
-                }
-                setTimeout(clearSelection, 5000);
-            });
+            .catch(fallbackCopy);
     } else {
-        try {
-            document.execCommand('copy');
-        } catch (err) {
-            console.error('Failed to copy text: ', err);
-        }
-        setTimeout(clearSelection, 5000);
+        fallbackCopy();
     }
 }
-

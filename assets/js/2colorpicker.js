@@ -1,7 +1,9 @@
 // Copyright (C) turkbitig.com. All Rights Reserved.
 
 (() => {
-  // layout
+  const STORAGE_KEY = 'tbColorPrefs';
+
+  // layout (CSS pixels)
   const tabBarHeight = 22;
   const colorCellHeight = 9;
   const gridCols = 16;
@@ -16,6 +18,37 @@
   let bgColor = '';
   let strokeColor = 'hsl(0, 0%, 0%)';
   let currentProperty = "fontColor";
+
+  function loadColorPrefs() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return;
+      const saved = JSON.parse(raw);
+      if (saved && typeof saved === 'object') {
+        if (typeof saved.fontColor === 'string') fontColor = saved.fontColor;
+        if (typeof saved.bgColor === 'string') bgColor = saved.bgColor;
+        if (typeof saved.strokeColor === 'string' && saved.strokeColor) strokeColor = saved.strokeColor;
+      }
+    } catch (_) {
+      // ignore storage errors
+    }
+  }
+
+  function saveColorPrefs() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({ fontColor, bgColor, strokeColor }));
+    } catch (_) {
+      // ignore storage errors
+    }
+  }
+
+  function clearColorPrefs() {
+    try {
+      localStorage.removeItem(STORAGE_KEY);
+    } catch (_) {
+      // ignore storage errors
+    }
+  }
 
   // color array for the grid
   function generateColors() {
@@ -44,8 +77,8 @@
   }
 
   // tabs at the top
-  function drawHorizontalTabs(ctx, canvasWidth, numberOfTabs) {
-    const tabWidth = canvasWidth / numberOfTabs;
+  function drawHorizontalTabs(ctx, displayWidth, numberOfTabs) {
+    const tabWidth = displayWidth / numberOfTabs;
     const dark = isDarkTheme();
     const tabs = [
       { label: 'Yazı', property: 'fontColor' },
@@ -124,8 +157,8 @@
         ctx.fillRect(
           offsetX + specialColumnWidth + col * colorCellWidth,
           offsetY + row * cellHeight,
-          colorCellWidth,
-          cellHeight
+          colorCellWidth + 0.5,
+          cellHeight + 0.5
         );
       }
     }
@@ -177,37 +210,42 @@
     else if (currentProperty === "strokeColor") strokeColor = val;
   }
 
-  // color picker with fixed height
+  // color picker with HiDPI support
   function setupPickerWithTabs(container, canvas, updatePreview) {
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
 
     let picking = false;
     let startedInTabs = false;
+    let displayWidth = 0;
     const numberOfTabs = 3;
 
     function resizeCanvas() {
-      const displayWidth = container.clientWidth;
+      displayWidth = container.clientWidth;
       if (displayWidth <= 0) return;
-      canvas.width = displayWidth;
-      canvas.height = totalCanvasHeight;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.round(displayWidth * dpr);
+      canvas.height = Math.round(totalCanvasHeight * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       redrawFullCanvas();
     }
 
     function redrawFullCanvas() {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      const specialColumnWidth = 0.16 * canvas.width;
-      const colorGridWidth = canvas.width - specialColumnWidth;
+      if (displayWidth <= 0) return;
+      ctx.clearRect(0, 0, displayWidth, totalCanvasHeight);
+      const specialColumnWidth = 0.16 * displayWidth;
+      const colorGridWidth = displayWidth - specialColumnWidth;
       const colorCellWidth = colorGridWidth / gridCols;
-      drawHorizontalTabs(ctx, canvas.width, numberOfTabs);
+      drawHorizontalTabs(ctx, displayWidth, numberOfTabs);
       drawColorGrid(ctx, 0, tabBarHeight, specialColumnWidth, colorCellWidth, colorCellHeight);
       drawSelectionOnGrid(ctx, getCurrentColor(), 0, tabBarHeight, specialColumnWidth, colorCellWidth, colorCellHeight);
     }
 
     function pickColorAt(x, y) {
-      const tabWidth = canvas.width / numberOfTabs;
-      const specialColumnWidth = 0.16 * canvas.width;
-      const colorGridWidth = canvas.width - specialColumnWidth;
+      if (displayWidth <= 0) return;
+      const tabWidth = displayWidth / numberOfTabs;
+      const specialColumnWidth = 0.16 * displayWidth;
+      const colorGridWidth = displayWidth - specialColumnWidth;
       const colorCellWidth = colorGridWidth / gridCols;
 
       if (y < tabBarHeight) {
@@ -233,7 +271,7 @@
           if (gridY >= 0 && gridY < specialCellHeight) color = 'hsl(0, 0%, 0%)';
           else if (gridY >= specialCellHeight && gridY < 2 * specialCellHeight) color = 'hsl(0, 0%, 100%)';
           else if (gridY >= 2 * specialCellHeight && gridY < 3 * specialCellHeight) color = "transparent";
-        } else if (gridX >= specialColumnWidth && gridX < canvas.width) {
+        } else if (gridX >= specialColumnWidth && gridX < displayWidth) {
           const col = Math.floor((gridX - specialColumnWidth) / colorCellWidth);
           const row = Math.floor(gridY / colorCellHeight);
           if (col >= 0 && col < gridCols && row >= 0 && row < gridRows) {
@@ -243,6 +281,7 @@
         }
         if (color) {
           setCurrentColor(color);
+          saveColorPrefs();
           redrawFullCanvas();
           updatePreview();
         }
@@ -302,13 +341,34 @@
     document.addEventListener("touchend", stopPicking);
     document.addEventListener("touchcancel", stopPicking);
     window.addEventListener("resize", resizeCanvas);
+
     if (typeof MutationObserver !== "undefined") {
-      const observer = new MutationObserver(redrawFullCanvas);
+      const observer = new MutationObserver(() => {
+        redrawFullCanvas();
+        updatePreview();
+      });
       observer.observe(document.documentElement, {
         attributes: true,
         attributeFilter: ["data-theme"]
       });
     }
+
+    window.addEventListener('turkbitig:resetStyle', () => {
+      fontColor = '';
+      bgColor = '';
+      strokeColor = 'hsl(0, 0%, 0%)';
+      currentProperty = 'fontColor';
+      clearColorPrefs();
+      const ct = document.getElementById("gokturk");
+      if (ct) {
+        ct.style.color = '';
+        ct.style.background = '';
+        ct.style.webkitTextStrokeColor = '';
+        ct.style.textStrokeColor = '';
+      }
+      redrawFullCanvas();
+    });
+
     resizeCanvas();
   }
 
@@ -328,6 +388,8 @@
   // initialize
   const colorPickerContainer = document.getElementById("colorPicker");
   if (!colorPickerContainer) return;
+
+  loadColorPrefs();
 
   const canvas = document.createElement("canvas");
   canvas.style.width = "100%";

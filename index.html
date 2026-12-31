@@ -5,9 +5,16 @@
 <meta name="description" content="Göktürkçe çeviri yazıcı ile isim yazabilirsiniz. Göktürk Alfabesi sağdan sola doğru yazılır. 4 ünlü, 25 ünsüz ve 9 çift sesli olarak toplam 38 harfden oluşur.">
 <meta name="keywords" content="Göktürkçe, Göktürk Alfabesi, göktürkçe isim yaz, isim yaz, Orhun alfabesi, Orhun yazısı, Göktürk harfleri, Göktürk yazısı, Göktürkçe yazı, Göktürk alfabesi çeviri, Göktürkçe Türk, eski Türk alfabesi, eski Türk yazısı">
 <link rel="canonical" href="https://www.turkbitig.com/">
+<meta property="og:site_name" content="Türk Bitig">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Göktürkçe Çeviri | Türk Bitig">
+<meta property="og:description" content="Göktürkçe çeviri yazıcı ile isim yazabilirsiniz. Göktürk Alfabesi sağdan sola doğru yazılır. 4 ünlü, 25 ünsüz ve 9 çift sesli olarak toplam 38 harfden oluşur.">
+<meta property="og:url" content="https://www.turkbitig.com/">
+<meta property="og:image" content="https://www.turkbitig.com/assets/image/apple-touch-icon.png">
+<meta name="twitter:card" content="summary">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/style1.css">
 <link rel="icon" href="/assets/image/favicon.ico" type="image/x-icon">
 <link rel="apple-touch-icon" href="/assets/image/apple-touch-icon.png">
 <meta name="google" content="notranslate">
@@ -24,13 +31,6 @@
 <main>
 
 <style>
-body {
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
-  user-select: none; 
-}
-
 .uuu {color:#003883;}
 
 h1, h2, h3 {background:linear-gradient(to right, #DDD, #dddd);   margin-top: 0px; margin-bottom: 0px;padding-left:0px;}
@@ -82,8 +82,18 @@ input.selectionStart = input.selectionEnd = input.value.length;
 
 <script>
 const input = document.getElementById('latin');
-const charMap = {'W': 'ö', 'w': 'ü', 'X': 'Ş', 'x': 'ş',  'J': 'Ç', 'j': 'ç',  'Q': 'Ğ', 'q': 'ğ'};
-input.addEventListener('input', function() {this.value = this.value.replace(/[WwXxJjQq]/g, matched => charMap[matched]);});
+const charMap = {'W': 'ö', 'w': 'ü', 'X': 'Ş', 'x': 'ş', 'J': 'Ç', 'j': 'ç', 'Q': 'Ğ', 'q': 'ğ'};
+input.addEventListener('input', function() {
+  const replaced = this.value.replace(/[WwXxJjQq]/g, matched => charMap[matched]);
+  if (replaced !== this.value) {
+    const start = this.selectionStart;
+    const end = this.selectionEnd;
+    this.value = replaced;
+    if (typeof start === 'number' && typeof end === 'number') {
+      this.setSelectionRange(start, end);
+    }
+  }
+});
 </script> 
 
 <div style="font-size:1rem;">Yazı&nbsp;biçimi:
@@ -157,11 +167,11 @@ input.addEventListener('input', function() {this.value = this.value.replace(/[Ww
 
 <table border="0" class="fonttable">
 <tr>
-<td><button onclick="copyGokturk()">Kopyala</button></td>
-<td nowrap>&nbsp;<button onclick="downloadAsPng()">Kaydet&nbsp;/&nbsp;Paylaş</button></td>
+<td><button type="button" onclick="copyGokturk(this)">Kopyala</button></td>
+<td nowrap>&nbsp;<button type="button" onclick="downloadAsPng()">Kaydet</button></td>
 <td width="90%">&nbsp;</td>
-<td style="padding-left:6px;"><button id="copyButton" onclick="copyDifferentValues(this)" data-latin-text="Göktürk Alfabesi (38 harf)" data-gokturk-text="𐰀𐰃 𐰆𐰇 𐰉𐰋 𐰲𐰱 𐰑𐰓 𐰍𐰏 𐰴𐰚 𐰶𐰸𐰜 𐰞𐰠 𐰡 𐰢 𐰣𐰤 𐰭𐰦 𐰨𐰪 𐰯 𐰺𐰼 𐰽𐰾 𐱁 𐱃𐱅 𐰖𐰘 𐰔">Alfabe</button></td>
-<td nowrap>&nbsp;<button id="clearButton" onclick="clearText()">&nbsp;Sil&nbsp;</button></td>
+<td style="padding-left:6px;"><button type="button" id="copyButton" onclick="copyDifferentValues(this)" data-latin-text="Göktürk Alfabesi (38 harf)" data-gokturk-text="𐰀𐰃 𐰆𐰇 𐰉𐰋 𐰲𐰱 𐰑𐰓 𐰍𐰏 𐰴𐰚 𐰶𐰸𐰜 𐰞𐰠 𐰡 𐰢 𐰣𐰤 𐰭𐰦 𐰨𐰪 𐰯 𐰺𐰼 𐰽𐰾 𐱁 𐱃𐱅 𐰖𐰘 𐰔">Alfabe</button></td>
+<td nowrap>&nbsp;<button type="button" id="clearButton" onclick="clearText()" title="Metni sil ve ayarları sıfırla">&nbsp;Sil&nbsp;</button></td>
 </tr>
 </table>
 
@@ -179,37 +189,6 @@ input.addEventListener('input', function() {this.value = this.value.replace(/[Ww
 <script src="/assets/js/2ayarlar.js"></script>
 <script src="/assets/js/2downloader.js"></script>
 
-<div>
-<span style="font-family:kece;">&nbsp;</span>
-<span style="font-family:gezer;">&nbsp;</span>
-<span style="font-family:hazar;">&nbsp;</span>
-<span style="font-family:bala;">&nbsp;</span>
-<span style="font-family:balag;">&nbsp;</span>
-<span style="font-family:bediz;">&nbsp;</span>
-<span style="font-family:bilgekagan;">&nbsp;</span>
-<span style="font-family:firca;">&nbsp;</span>
-<span style="font-family:damga;">&nbsp;</span>
-<span style="font-family:damgaagir;">&nbsp;</span>
-<span style="font-family:roman;">&nbsp;</span>
-<span style="font-family:gokturkkalem;">&nbsp;</span>
-<span style="font-family:gokturkkalemg;">&nbsp;</span>
-<span style="font-family:gokturkkurgu;">&nbsp;</span>
-<span style="font-family:gokturkkurguk;">&nbsp;</span>
-<span style="font-family:irkbitig;">&nbsp;</span>
-<span style="font-family:karluk;">&nbsp;</span>
-<span style="font-family:kazak;">&nbsp;</span>
-<span style="font-family:kirgiz;">&nbsp;</span>
-<span style="font-family:koncuy;">&nbsp;</span>
-<span style="font-family:kultigink;">&nbsp;</span>
-<span style="font-family:oguzbold;">&nbsp;</span>
-<span style="font-family:tatarbold;">&nbsp;</span>
-<span style="font-family:tbldamga;">&nbsp;</span>
-<span style="font-family:tbldamga2;">&nbsp;</span>
-<span style="font-family:tonyukuk;">&nbsp;</span>
-<span style="font-family:uygur;">&nbsp;</span>
-<span style="font-family:yaksi;">&nbsp;</span>
-</div>
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -223,7 +202,7 @@ input.addEventListener('input', function() {this.value = this.value.replace(/[Ww
 </div>
 
 <footer>
-  <div class="footer"><a href="/icerik.html">içerik</a> | <a href="/iletisim.html">iletişim</a> | <a href="/ayarlar.html">ayarlar</a></div>
+  <div class="footer"><a href="/icerik.html">içerik</a> | <a href="/iletisim.html">iletişim</a></div>
 </footer>
 
 <!-- Google tag (gtag.js) -->
