@@ -13,31 +13,32 @@ const frontVowelMap = {
 };
 
 const replacements = {
-    'a':  ['â', 'а', 'ا', 'آ', 'ى'],                         // a as in car (Ah)
+    '':   ['ъ', 'ь', '\u0626'],                         // silent signs (Cyrillic ъ/ь, Uyghur hamza)
+    'a':  ['â', 'а', 'ا', 'آ'],                         // a as in car (Ah)
     'e':  ['ä', 'ə', 'э', 'ә', 'е', 'є', 'ە', 'ع', 'ې'], // e as in egg or bed
-    'ı':  ['ы'],                                        // i as in cousin (back throat i)
-    'i':  ['İ', 'і', 'î', 'ي', 'ئ', 'ى'],                     // i as in machine (ee)
-    'o':  ['u', 'û', 'ū', 'ұ', 'у', 'о', 'و', 'وُ'],               // o as in more (w) 
-    'ö':  ['ü', 'ү', 'ө', 'ۆ', 'ۈ'],                     // u as in fur 
-    'b':  ['v', 'w', 'б', 'в', 'ب',  'ۋ'],           // b as in boy (v)
-    'ç':  ['c', 'j', 'ч', 'ћ', 'چ', 'ج'],               // ch as in chip (j)
+    'ı':  ['ы', 'ؽ'],                                   // i as in cousin (back throat i)
+    'i':  ['і', 'î', 'ى'],                              // i as in machine (ee)
+    'o':  ['u', 'û', 'ū', 'ұ', 'у', 'о', 'و', 'وُ', 'ۇ'], // o as in more (w)
+    'ö':  ['ü', 'ү', 'ө', 'ۆ', 'ۈ'],                     // u as in fur
+    'b':  ['v', 'w', 'б', 'в', 'ب', 'ۋ'],               // b as in boy (v)
+    'ç':  ['c', 'j', 'ч', 'ћ', 'җ', 'چ', 'ج'],          // ch as in chip (j)
     'd':  ['д', 'ђ', 'د', 'ض'],                          // d as in dog
-    'g':  ['ğ', 'г', 'ғ', 'گ', 'غ'],                     // g as in gap 
-    'k':  ['h', 'x', 'q', 'қ', 'к', 'ќ', 'һ', 'х', 'ك', 'ک', 'ق', 'خ', 'ح', 'ه', 'ھ'], // k as in king (h)
+    'g':  ['ğ', 'г', 'ғ', 'گ', 'غ'],                     // g as in gap
+    'k':  ['h', 'x', 'q', 'қ', 'ҡ', 'к', 'ќ', 'һ', 'х', 'ك', 'ک', 'ق', 'خ', 'ح', 'ه', 'ھ'], // k as in king (h)
     'l':  ['л', 'љ', 'ل'],                              // l as in log
     'm':  ['м', 'م'],                                   // m as in man
     'n':  ['н', 'ن'],                                   // n as in no
     'ŋ':  ['ң', 'ň', 'ñ', 'ҥ', 'ڭ'],                    // ng as in king
     'p':  ['f', 'ф', 'п', 'پ', 'ف'],                    // p as in pan (f)
-    'r':  ['р', 'ر'],                                   // r as in run 
-    's':  ['с', 'ц', 'س', 'ص', 'ث'],                    // s as in sit
-    'ş':  ['ш', 'ش'],                                   // sh as in ship
+    'r':  ['р', 'ر'],                                   // r as in run
+    's':  ['с', 'ц', 'ҫ', 'س', 'ص', 'ث'],               // s as in sit
+    'ş':  ['ш', 'щ', 'ش'],                              // sh as in ship
     't':  ['т', 'ت', 'ط', 'ة'],                         // t as in top
-    'y':  ['ý', 'ж', 'й', 'ž', 'ي', 'ژ'],                // y as in yes (zh)
-    'z':  ['з', 'ز', 'ظ', 'ذ'],                          // z as in zoo
+    'y':  ['ý', 'ж', 'й', 'ž', 'ي', 'ی', 'ژ'],          // y as in yes (zh)
+    'z':  ['з', 'ҙ', 'ز', 'ظ', 'ذ'],                    // z as in zoo
     'iy': ['и'],                                        // ignored
-    'ya': ['я', 'û'],                                  // ignored
-    'yo': ['ё', 'ю', 'û']                              // ignored
+    'ya': ['я'],                                        // ignored
+    'yo': ['ё', 'ю']                                    // ignored
 };
 
 const replacementMap = {};
